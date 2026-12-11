@@ -581,3 +581,25 @@ dialog.pdfv { background: #0B1324; }
   .mini h3 { font-size: .82rem; min-height: 2.4em; }
   .mini .chip { font-size: .7rem; padding: .05rem .4rem; }
 }
+
+/* ---------- الواجهة: توازن بصري ---------- */
+.hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(1.5rem, 4vw, 3.5rem); padding-block: clamp(2.5rem, 7vw, 5.5rem); }
+.hero-school { margin: 0; font-size: clamp(.95rem, 1.5vw, 1.15rem); font-weight: 600; color: #99F6E4; letter-spacing: .1px; }
+.hero h1 { font-size: clamp(2.6rem, 6.5vw, 4.6rem); margin: .35rem 0 .5rem; }
+.hero p.lead { font-size: clamp(1.05rem, 1.8vw, 1.3rem); color: #CBD5E1; margin-bottom: 1.75rem; }
+.badge-stage { max-width: 720px; aspect-ratio: 16 / 8; }
+.badge-caption { font-size: 1rem; bottom: -.5rem; }
+@media (max-width: 760px) { .badge-stage { max-width: 100%; aspect-ratio: 16 / 9; } }
+
+/* ---------- بطاقات الأقسام أفقية: أيقونة كبيرة يمين والنص بجانبها ---------- */
+.sec-card { flex-direction: row; align-items: center; gap: 1rem; padding: 1.25rem 1.3rem; }
+.sec-card .ico { width: 68px; height: 68px; border-radius: 20px; flex: none; }
+.sec-txt { display: flex; flex-direction: column; align-items: flex-start; gap: .45rem; min-width: 0; }
+.sec-card h3 { margin: 0; font-size: 1.1rem; }
+.sec-card .soon { margin: 0; }
+@media (max-width: 760px) {
+  .hero .wrap { grid-template-columns: 1fr; padding-block: 1.5rem 2.5rem; gap: 1rem; }
+  .hero h1 { font-size: 2.6rem; }
+  .sec-card .ico { width: 56px; height: 56px; border-radius: 16px; }
+}
+.credit { font-family: "Readex Pro", sans-serif; font-weight: 200; letter-spacing: .38em; font-size: .72rem; color: #CBD5E1; text-transform: uppercase; }

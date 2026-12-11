@@ -34,7 +34,7 @@
     let finished = false;
 
     const isSmall = () => Math.min(window.innerWidth, window.innerHeight) < 600;
-    const maxParticles = () => (isSmall() ? 380 : 900);
+    const maxParticles = () => (isSmall() ? 520 : 1400);
 
     /* ---------- أخذ عينات النقاط من نص مرسوم ---------- */
     function sampleText(text) {
@@ -43,10 +43,10 @@
       off.height = Math.max(1, Math.floor(H));
       const o = off.getContext("2d", { willReadFrequently: true });
       // حجم الخط بحيث يملأ العرض بهامش
-      let size = H * 0.62;
+      let size = H * 0.82;
       o.font = font.replace("{size}", size);
       const measured = o.measureText(text).width;
-      if (measured > W * 0.9) size *= (W * 0.9) / measured;
+      if (measured > W * 0.96) size *= (W * 0.96) / measured;
       o.font = font.replace("{size}", Math.floor(size));
       o.direction = /[؀-ۿ]/.test(text) ? "rtl" : "ltr";
       o.textAlign = "center";
