@@ -1,0 +1,148 @@
+{
+ "sections": {
+  "indicators": "مؤشرات مدرستي",
+  "plc": "المجتمعات المهنية",
+  "plans": "الخطط والسجلات",
+  "dispatch": "التفويج والانصراف",
+  "gifted": "الموهوبين",
+  "digital": "المهارات الرقمية",
+  "facilities": "الفصول والمعامل",
+  "strategies": "استراتيجيات التدريس",
+  "equity": "تكافؤ فرص التعلم"
+ },
+ "files": [
+  {
+   "section": "indicators",
+   "title": "تقرير مؤشرات منصة مدرستي (13 أكتوبر 2026)",
+   "path": "files/indicators/madrasti-indicators-2026-10-13.pdf",
+   "pages": 1,
+   "size": 172367
+  },
+  {
+   "section": "plc",
+   "title": "المجتمعات المهنية: الإنجليزي 1448هـ",
+   "path": "files/plc/plc-english-1448.pdf",
+   "pages": 31,
+   "size": 1778175
+  },
+  {
+   "section": "plc",
+   "title": "المجتمعات المهنية: الصف الثالث (لغتي) 1448هـ",
+   "path": "files/plc/plc-grade3-1448.pdf",
+   "pages": 50,
+   "size": 1413878
+  },
+  {
+   "section": "plc",
+   "title": "المجتمعات المهنية: العلوم 1448هـ",
+   "path": "files/plc/plc-science-1448.pdf",
+   "pages": 39,
+   "size": 878949
+  },
+  {
+   "section": "plans",
+   "title": "خطة تعزيز العمل التعاوني 1447هـ",
+   "path": "files/plans/cooperative-work-plan-1447.pdf",
+   "pages": 9,
+   "size": 1320601
+  },
+  {
+   "section": "plans",
+   "title": "خطة متابعة السلوك الوظيفي 1447هـ",
+   "path": "files/plans/job-conduct-plan-1447.pdf",
+   "pages": 4,
+   "size": 909051
+  },
+  {
+   "section": "plans",
+   "title": "سجل متابعة السلوك الوظيفي 1447هـ",
+   "path": "files/plans/job-conduct-log-1447.pdf",
+   "pages": 8,
+   "size": 1241013
+  },
+  {
+   "section": "dispatch",
+   "title": "نموذج وسيلة الانصراف والمفوضين بالاستلام",
+   "path": "files/dispatch/dismissal-delegates-form.pdf",
+   "pages": 1,
+   "size": 208816
+  },
+  {
+   "section": "gifted",
+   "title": "سجل منسقة الموهوبات 1447هـ",
+   "path": "files/gifted/gifted-coordinator-register-1447.pdf",
+   "pages": 65,
+   "size": 10112524
+  },
+  {
+   "section": "gifted",
+   "title": "تقرير: إعلان وإذاعة عن الكشف عن الموهوبين",
+   "path": "files/gifted/report-gifted-announcement-broadcast.pdf",
+   "pages": 2,
+   "size": 408972
+  },
+  {
+   "section": "gifted",
+   "title": "تقرير: إعلان عن الكشف عن الموهوبين",
+   "path": "files/gifted/report-gifted-announcement.pdf",
+   "pages": 2,
+   "size": 364410
+  },
+  {
+   "section": "gifted",
+   "title": "تقرير: ورشة «كيف أستمتع بموهبتي»",
+   "path": "files/gifted/report-enjoy-my-talent-workshop.pdf",
+   "pages": 2,
+   "size": 300015
+  },
+  {
+   "section": "gifted",
+   "title": "تقرير: تدريبات الكشف عن الموهوبين",
+   "path": "files/gifted/report-gifted-detection-training.pdf",
+   "pages": 2,
+   "size": 331327
+  },
+  {
+   "section": "gifted",
+   "title": "تقرير: إذاعة وإعلان مسابقة سافي للتعلم باللعب",
+   "path": "files/gifted/report-savvy-competition.pdf",
+   "pages": 1,
+   "size": 510152
+  },
+  {
+   "section": "gifted",
+   "title": "تقرير: إذاعة وإعلان مسابقة بيبراس للمعلوماتية",
+   "path": "files/gifted/report-bebras-competition.pdf",
+   "pages": 2,
+   "size": 486342
+  },
+  {
+   "section": "strategies",
+   "title": "استراتيجية القطار السريع",
+   "path": "files/strategies/strategy-fast-train.pdf",
+   "pages": 1,
+   "size": 556830
+  },
+  {
+   "section": "strategies",
+   "title": "استراتيجية التصور الذهني",
+   "path": "files/strategies/strategy-mental-imagery.pdf",
+   "pages": 1,
+   "size": 716169
+  },
+  {
+   "section": "strategies",
+   "title": "استراتيجية التعلم باللعب",
+   "path": "files/strategies/strategy-learning-through-play.pdf",
+   "pages": 1,
+   "size": 685365
+  },
+  {
+   "section": "strategies",
+   "title": "استراتيجية الحواس المتعددة",
+   "path": "files/strategies/strategy-multiple-senses.pdf",
+   "pages": 1,
+   "size": 731102
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+/* =========================================================
+   مَدار الأول — عرض محتوى الأقسام (صور، رموز QR، فيديو، ملفات)
+   تقرأ data/files.json و data/media.json وتعرض ما يخص القسم
+   المحدد في <body data-section="..." data-root="../">.
+   صفحة الأرشيف: data-section="all".
+   ========================================================= */
+(function () {
+  "use strict";
+  const body = document.body;
+  const ROOT = body.dataset.root || "./";
+  const SECTION = body.dataset.section;
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const kb = (n) => (n > 1048576 ? (n / 1048576).toFixed(1) + " م.ب" : Math.max(1, Math.round(n / 1024)) + " ك.ب");
+  const url = (p) => ROOT + p.split("/").map(encodeURIComponent).join("/");
+
+  async function getJSON(p) {
+    try { const r = await fetch(ROOT + p, { cache: "no-cache" }); return r.ok ? r.json() : null; } catch (_) { return null; }
+  }
+
+  function fileItem(f) {
+    const href = url(f.path);
+    return `<article class="card file">
+      <span class="badge" aria-hidden="true">PDF</span>
+      <div class="meta"><h3>${esc(f.title)}</h3>
+        <small>${f.pages} ${f.pages > 10 ? "صفحة" : f.pages > 2 ? "صفحات" : f.pages === 2 ? "صفحتان" : "صفحة"} · ${kb(f.size)}</small></div>
+      <div class="acts">
+        <button type="button" class="btn btn-soft btn-sm" data-pdf="${esc(f.path)}" data-title="${esc(f.title)}">عرض</button>
+        <a class="btn btn-primary btn-sm" href="${href}" download>تنزيل</a>
+      </div></article>`;
+  }
+
+  function block(title, count, inner) {
+    return `<section class="block"><h2 class="block-title">${esc(title)} <span class="count">${count}</span></h2>${inner}</section>`;
+  }
+
+  /* ---------- عارض الصور ---------- */
+  let photos = [], cur = 0;
+  function openLb(i) {
+    cur = i;
+    const d = $("#lightbox"), p = photos[i];
+    $("#lb-img").src = url(p.full);
+    $("#lb-img").alt = p.alt;
+    $("#lb-cap").textContent = `${body.dataset.label || "صورة"} — ${i + 1} من ${photos.length}`;
+    if (!d.open) d.showModal();
+  }
+  function lightbox() {
+    if ($("#lightbox")) return;
+    document.body.insertAdjacentHTML("beforeend", `<dialog id="lightbox" aria-label="عارض الصور">
+      <div class="lb-bar"><span id="lb-cap"></span>
+        <button class="btn btn-soft btn-icon" type="button" data-lb="prev" aria-label="السابقة">→</button>
+        <button class="btn btn-soft btn-icon" type="button" data-lb="next" aria-label="التالية">←</button>
+        <button class="btn btn-soft btn-icon" type="button" data-lb="close" aria-label="إغلاق">✕</button></div>
+      <img id="lb-img" alt=""></dialog>`);
+    const d = $("#lightbox");
+    d.addEventListener("click", (e) => {
+      const a = e.target.closest("[data-lb]")?.dataset.lb;
+      if (a === "close" || e.target === d) d.close();
+      if (a === "next") openLb((cur + 1) % photos.length);
+      if (a === "prev") openLb((cur - 1 + photos.length) % photos.length);
+    });
+    d.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") openLb((cur + 1) % photos.length);
+      if (e.key === "ArrowRight") openLb((cur - 1 + photos.length) % photos.length);
+    });
+  }
+
+  function renderSection(files, media) {
+    const out = [];
+    const label = body.dataset.label || "صورة";
+    photos = media.filter((m) => m.type === "photo" && m.section === SECTION).map((m, i) => ({ ...m, alt: `${label} ${i + 1}` }));
+    if (photos.length) {
+      out.push(block("الصور", photos.length, `<div class="gallery">${photos.map((p, i) => {
+        const wide = p.w / p.h > 2.2;
+        return `<button type="button" class="ph${wide ? " wide" : ""}" data-photo="${i}" aria-label="تكبير ${esc(p.alt)}">
+          <img src="${url(p.sm)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"><span class="cap">${esc(p.alt)}</span></button>`;
+      }).join("")}</div>`));
+    }
+    const qrs = media.filter((m) => m.type === "qr" && m.section === SECTION);
+    if (qrs.length) {
+      out.push(block("رموز الاستجابة السريعة (QR)", qrs.length, `<div class="qr-grid">${qrs.map((q, i) =>
+        `<figure class="card qr" style="margin:0"><img src="${url(q.full)}" alt="رمز QR رقم ${i + 1}" loading="lazy"><span>رمز ${i + 1}</span></figure>`).join("")}</div>`));
+    }
+    const vids = media.filter((m) => m.type === "video" && m.section === SECTION);
+    if (vids.length) {
+      out.push(block("مقاطع الفيديو", vids.length, `<div class="videos">${vids.map((v, i) =>
+        `<figure class="card vid" style="margin:0"><video controls preload="none" playsinline poster="${url(v.poster)}" src="${url(v.full)}"></video>
+         <p>مقطع ${i + 1} · ${kb(v.size)}</p></figure>`).join("")}</div>`));
+    }
+    const fs = files.filter((f) => f.section === SECTION);
+    if (fs.length) out.push(block("الملفات", fs.length, `<div class="files">${fs.map(fileItem).join("")}</div>`));
+    const host = $("#section-content");
+    host.innerHTML = out.length ? `<div class="stack-blocks">${out.join("")}</div>`
+      : `<div class="empty"><p>لا توجد ملفات أو صور في هذا القسم بعد.</p></div>`;
+    if (photos.length) {
+      lightbox();
+      host.addEventListener("click", (e) => { const b = e.target.closest("[data-photo]"); if (b) openLb(+b.dataset.photo); });
+    }
+  }
+
+  function renderArchive(files, sections) {
+    const host = $("#section-content");
+    const keys = [...new Set(files.map((f) => f.section))];
+    let active = "all", q = "";
+    host.innerHTML = `<input class="search" type="search" id="arch-q" placeholder="ابحثي باسم الملف…" aria-label="بحث في الملفات">
+      <div class="filters" role="group" aria-label="تصفية حسب القسم">
+        <button type="button" data-f="all" aria-pressed="true">الكل (${files.length})</button>
+        ${keys.map((k) => `<button type="button" data-f="${esc(k)}" aria-pressed="false">${esc(sections[k] || k)} (${files.filter((f) => f.section === k).length})</button>`).join("")}
+      </div><div id="arch-list"></div>`;
+    const draw = () => {
+      const list = files.filter((f) => (active === "all" || f.section === active) && (!q || f.title.includes(q)));
+      const groups = keys.filter((k) => list.some((f) => f.section === k));
+      $("#arch-list").innerHTML = list.length ? groups.map((k) =>
+        `<h2 class="group-title">${esc(sections[k] || k)}</h2><div class="files">${list.filter((f) => f.section === k).map(fileItem).join("")}</div>`).join("")
+        : `<div class="empty"><p>لا توجد نتائج.</p></div>`;
+    };
+    host.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-f]"); if (!b) return;
+      active = b.dataset.f;
+      host.querySelectorAll("[data-f]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      draw();
+    });
+    $("#arch-q").addEventListener("input", (e) => { q = e.target.value.trim(); draw(); });
+    draw();
+  }
+
+  async function init() {
+    const [files, media] = await Promise.all([getJSON("data/files.json"), getJSON("data/media.json")]);
+    if (!files) {
+      $("#section-content").innerHTML = `<div class="notice">تعذّر تحميل قائمة الملفات. افتحي الموقع عبر الرابط المنشور أو خادم محلي (وليس بفتح الملف مباشرة).</div>`;
+      return;
+    }
+    if (SECTION === "all") renderArchive(files.files, files.sections);
+    else renderSection(files.files, media || []);
+  }
+  document.addEventListener("DOMContentLoaded", init);
+})();

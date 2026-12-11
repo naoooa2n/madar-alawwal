@@ -1,0 +1,164 @@
+[
+ {
+  "full": "assets/media/digital/photo-01.jpg",
+  "w": 1145,
+  "h": 2000,
+  "sm": "assets/media/digital/photo-01-sm.jpg",
+  "section": "digital",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/digital/photo-02.jpg",
+  "w": 1125,
+  "h": 2000,
+  "sm": "assets/media/digital/photo-02-sm.jpg",
+  "section": "digital",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/digital/photo-03.jpg",
+  "w": 2000,
+  "h": 1500,
+  "sm": "assets/media/digital/photo-03-sm.jpg",
+  "section": "digital",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/digital/photo-04.jpg",
+  "w": 1500,
+  "h": 2000,
+  "sm": "assets/media/digital/photo-04-sm.jpg",
+  "section": "digital",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/facilities/photo-01.jpg",
+  "w": 2800,
+  "h": 855,
+  "sm": "assets/media/facilities/photo-01-sm.jpg",
+  "section": "facilities",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/facilities/photo-02.jpg",
+  "w": 1500,
+  "h": 2000,
+  "sm": "assets/media/facilities/photo-02-sm.jpg",
+  "section": "facilities",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/facilities/photo-03.jpg",
+  "w": 1500,
+  "h": 2000,
+  "sm": "assets/media/facilities/photo-03-sm.jpg",
+  "section": "facilities",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/facilities/photo-04.jpg",
+  "w": 1500,
+  "h": 2000,
+  "sm": "assets/media/facilities/photo-04-sm.jpg",
+  "section": "facilities",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/facilities/photo-05.jpg",
+  "w": 1500,
+  "h": 2000,
+  "sm": "assets/media/facilities/photo-05-sm.jpg",
+  "section": "facilities",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/facilities/photo-06.jpg",
+  "w": 1500,
+  "h": 2000,
+  "sm": "assets/media/facilities/photo-06-sm.jpg",
+  "section": "facilities",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/facilities/photo-07.jpg",
+  "w": 1500,
+  "h": 2000,
+  "sm": "assets/media/facilities/photo-07-sm.jpg",
+  "section": "facilities",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/facilities/photo-08.jpg",
+  "w": 1500,
+  "h": 2000,
+  "sm": "assets/media/facilities/photo-08-sm.jpg",
+  "section": "facilities",
+  "type": "photo"
+ },
+ {
+  "full": "assets/media/facilities/photo-09.jpg",
+  "w": 1500,
+  "h": 2000,
+  "sm": "assets/media/facilities/photo-09-sm.jpg",
+  "section": "facilities",
+  "type": "photo"
+ },
+ {
+  "section": "gifted",
+  "type": "qr",
+  "full": "assets/media/gifted/qr-01.png"
+ },
+ {
+  "section": "gifted",
+  "type": "qr",
+  "full": "assets/media/gifted/qr-02.png"
+ },
+ {
+  "section": "gifted",
+  "type": "qr",
+  "full": "assets/media/gifted/qr-03.png"
+ },
+ {
+  "section": "gifted",
+  "type": "qr",
+  "full": "assets/media/gifted/qr-04.png"
+ },
+ {
+  "section": "gifted",
+  "type": "qr",
+  "full": "assets/media/gifted/qr-05.png"
+ },
+ {
+  "section": "gifted",
+  "type": "qr",
+  "full": "assets/media/gifted/qr-06.png"
+ },
+ {
+  "section": "digital",
+  "type": "video",
+  "full": "assets/media/digital/video-01.mp4",
+  "poster": "assets/media/digital/video-01.jpg",
+  "size": 833540
+ },
+ {
+  "section": "equity",
+  "type": "video",
+  "full": "assets/media/equity/video-01.mp4",
+  "poster": "assets/media/equity/video-01.jpg",
+  "size": 6649045
+ },
+ {
+  "section": "gifted",
+  "type": "video",
+  "full": "assets/media/gifted/video-01.mp4",
+  "poster": "assets/media/gifted/video-01.jpg",
+  "size": 1811547
+ },
+ {
+  "section": "gifted",
+  "type": "video",
+  "full": "assets/media/gifted/video-02.mp4",
+  "poster": "assets/media/gifted/video-02.jpg",
+  "size": 2600600
+ }
+]

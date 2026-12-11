@@ -1,0 +1,108 @@
+{
+  "version": 3,
+  "school": {
+    "id": "94058",
+    "name": "المدرسة الأولى الابتدائية",
+    "office": "تعليم نجران"
+  },
+  "overall": {
+    "label": "الأداء العام",
+    "value": 78.7,
+    "before": 78.1,
+    "delta": 0.6,
+    "updated": "2026-10-13",
+    "beforeDate": "2026-10-08",
+    "band": {
+      "label": "المتوسط",
+      "min": 71,
+      "max": 89.9
+    }
+  },
+  "bands": {
+    "green": 90,
+    "orangeMin": 71
+  },
+  "source": "تقارير منصة مدرستي",
+  "items": [
+    {
+      "id": "schedule",
+      "name": "إكمال الجدول",
+      "before": 99.9,
+      "value": 99.7,
+      "delta": -0.2,
+      "note": ""
+    },
+    {
+      "id": "principals",
+      "name": "دخول المديرين",
+      "before": 100,
+      "value": 100,
+      "delta": 0,
+      "note": ""
+    },
+    {
+      "id": "teachers",
+      "name": "دخول المعلمين",
+      "before": 100,
+      "value": 100,
+      "delta": 0,
+      "note": ""
+    },
+    {
+      "id": "teacher-tools",
+      "name": "وصول المعلمين للأدوات",
+      "before": 100,
+      "value": 100,
+      "delta": 0,
+      "note": ""
+    },
+    {
+      "id": "students",
+      "name": "دخول الطلاب",
+      "before": 75.7,
+      "value": 76,
+      "delta": 0.3,
+      "note": ""
+    },
+    {
+      "id": "student-tools",
+      "name": "وصول الطلاب للأدوات",
+      "before": 75.1,
+      "value": 76,
+      "delta": 0.8,
+      "note": ""
+    },
+    {
+      "id": "lessons",
+      "name": "إعداد الدروس",
+      "before": 99.5,
+      "value": 99.5,
+      "delta": 0,
+      "note": ""
+    },
+    {
+      "id": "assign",
+      "name": "إسناد العناصر التعليمية",
+      "before": 68.1,
+      "value": 72.6,
+      "delta": 4.6,
+      "note": ""
+    },
+    {
+      "id": "use",
+      "name": "استخدام العناصر التعليمية",
+      "before": 45.5,
+      "value": 47.7,
+      "delta": 2.2,
+      "note": ""
+    },
+    {
+      "id": "solve",
+      "name": "الحل للطالب",
+      "before": 17.2,
+      "value": 15.8,
+      "delta": -1.4,
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>مَدار الأول — المدرسة الأولى الابتدائية</title>
+  <meta name="description" content="مَدار الأول: منصة المدرسة الأولى الابتدائية بشرورة (94058) للمؤشرات والمجتمعات المهنية والخطط والشواهد والملفات.">
+  <meta name="theme-color" content="#070D1A">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="مَدار الأول — الصفحة الرئيسية">
+        <img src="assets/img/moe-logo-light.png" alt="شعار وزارة التعليم" width="480" height="257">
+        <span class="brand-text"><span class="brand-name">مَدار الأول</span><span class="brand-sub">المدرسة الأولى الابتدائية</span></span>
+      </a>
+      <nav class="main-nav" aria-label="الأقسام"><ul><li><a href="" aria-current="page">الرئيسية</a></li><li><a href="plc/">المجتمعات المهنية</a></li><li><a href="plans/">الخطط والسجلات</a></li><li><a href="evidence/">الشواهد</a></li><li><a href="dispatch/">التفويج والانصراف</a></li><li><a href="archive/">أرشيف الملفات</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- الواجهة -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">تعليم نجران · <bdi>94058</bdi></span>
+          <h1 id="hero-title">مَدار <span class="accent">الأول</span></h1>
+          <p class="lead">المدرسة الأولى الابتدائية · شرورة</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#indicators">عرض المؤشرات</a>
+            <a class="btn btn-ghost" href="#sections">أقسام المنصة</a>
+          </div>
+        </div>
+
+        <div class="badge-stage">
+          <canvas id="badge" aria-hidden="true"></canvas>
+          <p class="badge-caption" id="badge-caption" aria-hidden="true"></p>
+          <p class="sr-only" id="badge-sr">الأداء العام للمدرسة 78.7 بالمئة.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- الأرقام -->
+    <section aria-label="أرقام المدرسة" style="padding-block:0 2.5rem">
+      <div class="wrap">
+        <div class="stats">
+          <div class="stat"><b data-count="78.7" data-suffix="%">0%</b><span>الأداء العام</span></div>
+          <div class="stat"><b data-count="10">0</b><span>مؤشرات</span></div>
+          <div class="stat"><b data-count="19">0</b><span>ملفًا</span></div>
+          <div class="stat"><b data-count="13">0</b><span>صورة</span></div>
+          <div class="stat"><b data-count="4">0</b><span>مقاطع</span></div>
+          <div class="stat"><b data-count="5">0</b><span>معايير</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- بطاقة المؤشر العام -->
+    <section id="indicators" aria-labelledby="ic-school-name">
+      <div class="wrap">
+        <article class="card indicator-card">
+          <div>
+            <div class="ic-school">
+              <h2 id="ic-school-name">المدرسة الأولى الابتدائية</h2>
+              <span class="chip chip-id" title="الرقم الوزاري" id="ic-school-id">94058</span>
+            </div>
+            <p class="ic-label" id="ic-label">الأداء العام</p>
+            <div class="ic-value">
+              <span class="ic-number" id="ic-number" data-count="78.7" data-suffix="%">0%</span>
+              <span class="chip chip-up" id="ic-delta">▲ <bdi>+0.6</bdi> نقطة</span>
+              <span class="chip chip-band" id="ic-band">المتوسط <bdi>(71–89.9%)</bdi></span>
+            </div>
+            <p class="ic-meta">آخر تحديث: <time id="ic-updated" datetime="2026-10-13">2026-10-13</time> <span id="ic-updated-hijri"></span></p>
+          </div>
+
+          <div class="band">
+            <div class="band-title"><span></span><span id="band-band-label">نطاق «المتوسط»</span></div>
+            <div class="band-track" id="band-track" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78.1" aria-label="المؤشر العام">
+              <div class="band-range" id="band-range"></div>
+              <div class="band-fill" id="band-fill" style="width:0"></div>
+              <div class="band-marker" id="band-marker"></div>
+            </div>
+            <div class="band-scale"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+            <div class="band-legend"><span class="lg-you">موقع المدرسة</span><span class="lg-band">حدود النطاق الحالي</span></div>
+          </div>
+
+          <div class="ic-actions">
+            <button class="btn btn-soft btn-sm" type="button" data-open-editor>تحديث المؤشرات</button>
+            <button class="btn btn-soft btn-sm" type="button" onclick="window.print()">طباعة</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- مؤشرات مدرستي الأخرى -->
+    <section aria-labelledby="other-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="other-title">مؤشرات منصة مدرستي</h2>
+          <div class="hero-actions"><button class="btn btn-soft btn-sm" type="button" data-pdf="files/indicators/madrasti-indicators-2026-10-13.pdf" data-title="تقرير مؤشرات منصة مدرستي">التقرير</button><button class="btn btn-soft btn-sm" type="button" data-open-editor>تعديل</button></div>
+        </div>
+        <div class="band-key" aria-label="ألوان النطاقات"><span class="k-g"><bdi>90–100%</bdi></span><span class="k-o"><bdi>71–89.9%</bdi></span><span class="k-r"><bdi>0–70%</bdi></span></div>
+        <div class="indicators-grid" id="indicators-grid"></div>
+      </div>
+    </section>
+
+    <!-- الشواهد -->
+    <section id="evidence" aria-labelledby="ev-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="ev-title">الشواهد</h2><a class="btn btn-soft btn-sm" href="evidence/">كل الشواهد</a></div>
+        <div class="ev-grid" id="ev-home"><a class="ev-card" href="evidence/gifted/"><img src="assets/media/gifted/video-01.jpg" alt="" loading="lazy"><span class="in"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><h3>الموهوبين</h3></span></a><a class="ev-card" href="evidence/digital/"><img src="assets/media/digital/photo-03-sm.jpg" alt="" loading="lazy"><span class="in"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>تنمّي المدرسة المهارات الرقمية لدى المتعلمين</h3></span></a><a class="ev-card" href="evidence/facilities/"><img src="assets/media/facilities/photo-01-sm.jpg" alt="" loading="lazy"><span class="in"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12M9 21v-6h6v6"/></svg></span><h3>تتوافر فصول ومعامل ملائمة للعملية التعليمية تلبي احتياجات المتعلمين بمن فيهم ذوو الإعاقة</h3></span></a><a class="ev-card noimg" href="evidence/strategies/"><span class="in"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span><h3>تنوّع المدرسة استراتيجيات التدريس لتلبية حاجات المتعلمين</h3></span></a><a class="ev-card" href="evidence/equity/"><img src="assets/media/equity/video-01.jpg" alt="" loading="lazy"><span class="in"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/></svg></span><h3>توفر المدرسة فرصًا متكافئة للتعلم تلبي احتياجات المتعلمين بمن فيهم ذوو الإعاقة والموهوبون</h3></span></a></div>
+      </div>
+    </section>
+
+    <!-- أقسام المنصة -->
+    <section id="sections" aria-labelledby="sections-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="sections-title">أقسام المنصة</h2></div>
+        <div class="sections-grid">
+          <a class="card sec-card" href="plc/">
+            <span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg></span>
+            <h3>المجتمعات المهنية</h3>
+            <span class="chip soon">3 ملفات</span>
+          </a>
+          <a class="card sec-card" href="plans/">
+            <span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
+            <h3>الخطط والسجلات</h3>
+            <span class="chip soon">3 ملفات</span>
+          </a>
+          <a class="card sec-card" href="dispatch/">
+            <span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h2l2-6h8l2 6h2"/><circle cx="8" cy="18" r="2"/><circle cx="16" cy="18" r="2"/><path d="M9 7l3-3 3 3"/></svg></span>
+            <h3>التفويج والانصراف</h3>
+            <span class="chip soon">ملف واحد</span>
+          </a>
+          <a class="card sec-card" href="archive/">
+            <span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3zM3 7l2-3h14l2 3M10 12h4"/></svg></span>
+            <h3>أرشيف الملفات</h3>
+            <span class="chip soon">19 ملفًا</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="f-about">
+        <div class="f-brand"><span class="lg"><img src="assets/img/moe-logo-light.png" alt="شعار وزارة التعليم" width="480" height="257"></span>
+          <span><b>مَدار الأول</b>المدرسة الأولى الابتدائية · <bdi>94058</bdi></span></div>
+        <p style="margin:0">الإدارة العامة للتعليم بمنطقة نجران · شرورة<br>مديرة المدرسة: لطيفة الصيعري · وكيلة الشؤون التعليمية: طفلة الكربي</p>
+      </div>
+      <div><h2>الأقسام</h2><ul><li><a href="">الرئيسية</a></li><li><a href="plc/">المجتمعات المهنية</a></li><li><a href="plans/">الخطط والسجلات</a></li><li><a href="evidence/">الشواهد</a></li><li><a href="dispatch/">التفويج والانصراف</a></li><li><a href="archive/">أرشيف الملفات</a></li></ul></div>
+      <div><h2>الشواهد</h2><ul><li><a href="evidence/gifted/">الموهوبين</a></li><li><a href="evidence/digital/">المهارات الرقمية</a></li><li><a href="evidence/facilities/">الفصول والمعامل</a></li><li><a href="evidence/strategies/">استراتيجيات التدريس</a></li><li><a href="evidence/equity/">تكافؤ فرص التعلم</a></li></ul></div>
+      <div class="f-bottom"><span>© 1448هـ مَدار الأول<span class="f-dots" aria-hidden="true"><i></i><i></i><i></i></span></span><span>الإدارة العامة للتعليم بمنطقة نجران</span></div>
+    </div>
+  </footer>
+
+  <!-- نافذة تحديث المؤشرات -->
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="editor-form" method="dialog" novalidate>
+      <div class="dlg-head">
+        <h2 id="editor-title">تحديث المؤشرات</h2>
+        <button type="button" class="btn btn-soft btn-icon" id="editor-close" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="dlg-body">
+        <fieldset>
+          <legend>المؤشر العام</legend>
+          <div class="fields">
+            <div class="field"><label for="f-value">النسبة %</label><input id="f-value" name="value" type="number" step="0.1" min="0" max="100" inputmode="decimal" required></div>
+            <div class="field"><label for="f-delta">التغير (نقطة)</label><input id="f-delta" name="delta" type="number" step="0.1" inputmode="decimal"></div>
+            <div class="field"><label for="f-updated">تاريخ التحديث</label><input id="f-updated" name="updated" type="date" required></div>
+            <div class="field"><label for="f-bandLabel">اسم النطاق</label><input id="f-bandLabel" name="bandLabel"></div>
+            <div class="field"><label for="f-bandMin">بداية النطاق %</label><input id="f-bandMin" name="bandMin" type="number" step="0.1" inputmode="decimal"></div>
+            <div class="field"><label for="f-bandMax">نهاية النطاق %</label><input id="f-bandMax" name="bandMax" type="number" step="0.1" inputmode="decimal"></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>مؤشرات منصة مدرستي الأخرى</legend>
+          <div class="item-rows" id="item-rows"></div>
+          <p style="margin:.75rem 0 0"><button type="button" class="btn btn-soft btn-sm" id="add-item">＋ إضافة مؤشر</button></p>
+        </fieldset>
+      </div>
+      <div class="dlg-foot">
+        <button type="submit" class="btn btn-primary">حفظ</button>
+        <button type="button" class="btn btn-soft btn-sm" id="export-json" title="ينزّل indicators.json لرفعه في مجلد data بالمستودع">تصدير للنشر</button>
+        <label class="btn btn-soft btn-sm">استيراد<input type="file" id="import-json" accept="application/json,.json" hidden></label>
+        <span class="spacer"></span>
+        <button type="button" class="btn btn-danger btn-sm" id="reset-local">استعادة القيم المنشورة</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/particles.js" defer></script>
+  <script src="assets/js/indicators.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/pdf-viewer.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
+</body>
+</html>
