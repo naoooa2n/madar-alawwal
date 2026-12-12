@@ -574,5 +574,60 @@
   "w": 588,
   "h": 1280,
   "size": 70164
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية الأركان — عرض الطالبات في الاجتماع",
+  "full": "assets/media/strategies/ibtisam/photo-01.jpg",
+  "sm": "assets/media/strategies/ibtisam/photo-01-sm.jpg",
+  "w": 1000,
+  "h": 1600,
+  "size": 193007
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية الأسئلة الخمسة — عرض تفاعلي",
+  "full": "assets/media/strategies/ibtisam/photo-02.jpg",
+  "sm": "assets/media/strategies/ibtisam/photo-02-sm.jpg",
+  "w": 1000,
+  "h": 1600,
+  "size": 173146
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية تحليل النص الشعري — مشاركة الطالبات",
+  "full": "assets/media/strategies/ibtisam/photo-03.jpg",
+  "sm": "assets/media/strategies/ibtisam/photo-03-sm.jpg",
+  "w": 1000,
+  "h": 1600,
+  "size": 190739
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية قراءة التمثيل — درس المسجد النبوي",
+  "full": "assets/media/strategies/ibtisam/photo-04.jpg",
+  "sm": "assets/media/strategies/ibtisam/photo-04-sm.jpg",
+  "w": 1000,
+  "h": 1600,
+  "size": 185978
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية التعلم التعاوني — مشاركة الدفاتر",
+  "full": "assets/media/strategies/ibtisam/photo-05.jpg",
+  "sm": "assets/media/strategies/ibtisam/photo-05-sm.jpg",
+  "w": 1000,
+  "h": 1600,
+  "size": 159989
  }
 ]
