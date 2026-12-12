@@ -72,6 +72,13 @@
 
   function renderSection(files, media, teachers) {
     teachers = teachers || [];
+    /* صفحة معلمة واحدة: data-teacher="اسم المعلمة" */
+    const ONLY = body.dataset.teacher || "";
+    if (ONLY) {
+      teachers = [ONLY];
+      media = media.filter((m) => (m.teacher || "") === ONLY || m.section !== SECTION);
+      files = files.filter((f) => (f.teacher || "") === ONLY);
+    }
     const out = [];
     const label = body.dataset.label || "صورة";
     const allPhotos = media.filter((m) => m.type === "photo" && m.section === SECTION).map((m, i) => ({ ...m, alt: m.title || `${label} ${i + 1}` }));
@@ -96,9 +103,11 @@
           tp.length ? `<div class="gallery">${tp.map((p) => photoBtn(p, idxOf(p))).join("")}</div>` : "",
           tf.length ? `<div class="files">${tf.map(fileItem).join("")}</div>` : "",
         ].filter(Boolean).join("");
+        const ttl = ONLY ? "الصور" : `المعلمة: ${t}`;
         out.push(inner
-          ? block(`المعلمة: ${t}`, tp.length + tf.length, inner)
-          : block(`المعلمة: ${t}`, 0, `<p class="pending">لم تُرفع ملفات هذه المعلمة بعد.</p>`));
+          ? block(ONLY && !tp.length ? `ملفات المعلمة: ${t}` : ttl, tp.length + tf.length, inner)
+          : block(ONLY ? "الصور" : `المعلمة: ${t}`, 0,
+              `<p class="pending">لم تُرفع ملفات هذه المعلمة بعد — المجلد موجود لكنه فارغ حتى الآن.</p>`));
       }
     } else {
       if (allPhotos.length) out.push(block("الصور", allPhotos.length, `<div class="gallery">${allPhotos.map((p, i) => photoBtn(p, i)).join("")}</div>`));
@@ -120,7 +129,7 @@
         const vTeachers = [...new Set([...teachers, ...vids.map((v) => v.teacher || "بدون اسم معلمة")])];
         for (const t of vTeachers) {
           const tv = vids.filter((v) => (v.teacher || "بدون اسم معلمة") === t);
-          if (tv.length) out.push(block(`المعلمة: ${t} — مقاطع الفيديو`, tv.length, `<div class="videos">${tv.map(vidItem).join("")}</div>`));
+          if (tv.length) out.push(block(ONLY ? "مقاطع الفيديو" : `المعلمة: ${t} — مقاطع الفيديو`, tv.length, `<div class="videos">${tv.map(vidItem).join("")}</div>`));
         }
       } else {
         out.push(block("مقاطع الفيديو", vids.length, `<div class="videos">${vids.map(vidItem).join("")}</div>`));
@@ -147,6 +156,37 @@
       lightbox();
       host.addEventListener("click", (e) => { const b = e.target.closest("[data-photo]"); if (b) openLb(+b.dataset.photo); });
     }
+  }
+
+  /* ============ فهرس المجلدات: بطاقة لكل معلمة ============ */
+  function renderIndex() {
+    const host = $("#section-content");
+    getJSON("data/strategies-index.json").then((idx) => {
+      if (!idx || !idx.teachers) {
+        host.innerHTML = `<div class="notice">تعذّر تحميل فهرس المعلمات.</div>`;
+        return;
+      }
+      const AR = "٠١٢٣٤٥٦٧٨٩";
+      const ar = (n) => String(n).replace(/\d/g, (d) => AR[+d]);
+      const cards = idx.teachers.map((t) => {
+        const href = `teacher/?t=${encodeURIComponent(t.slug)}`;
+        const n = t.photos + t.videos;
+        const meta = n
+          ? `${t.photos ? ar(t.photos) + " صورة" : ""}${t.photos && t.videos ? " · " : ""}${t.videos ? ar(t.videos) + " مقطعًا" : ""}`
+          : "لم تُرفع ملفات بعد";
+        const img = t.cover
+          ? `<img src="${t.cover.startsWith("http") ? esc(t.cover) : url(t.cover)}" alt="" loading="lazy" decoding="async">`
+          : `<span class="fd-empty" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6l2 2h10v10H3z"/><path d="M12 12v4M10 14h4"/></svg></span>`;
+        return `<a class="folder-card${n ? "" : " is-empty"}" href="${href}">
+          <span class="fd-thumb">${img}</span>
+          <span class="fd-body"><h3>${esc(t.name)}</h3><small>${meta}</small></span>
+          <span class="fd-go" aria-hidden="true">←</span></a>`;
+      }).join("");
+      host.innerHTML = `<section class="block">
+        <h2 class="block-title">مجلدات المعلمات <span class="count">${ar(idx.teachers.length)}</span></h2>
+        <p class="folders-hint">اختاري المعلمة لعرض استراتيجياتها وصورها ومقاطعها.</p>
+        <div class="folders">${cards}</div></section>`;
+    });
   }
 
   function renderArchive(files, sections) {
@@ -181,7 +221,22 @@
       $("#section-content").innerHTML = `<div class="notice">تعذّر تحميل قائمة الملفات. افتحي الموقع عبر الرابط المنشور أو خادم محلي (وليس بفتح الملف مباشرة).</div>`;
       return;
     }
+    /* صفحة معلمة: نحوّل ?t=<slug> إلى اسم المعلمة */
+    if (SECTION === "strategies" && body.dataset.teacherSlug === "true") {
+      const slug = new URLSearchParams(location.search).get("t") || "";
+      const idx = await getJSON("data/strategies-index.json");
+      const t = ((idx && idx.teachers) || []).find((x) => x.slug === slug);
+      if (!t) {
+        $("#section-content").innerHTML = `<div class="notice">لم نجد هذه المعلمة. <a href="../">عودة إلى المجلدات</a></div>`;
+        return;
+      }
+      body.dataset.teacher = t.name;
+      const h1 = document.querySelector(".page-head h1");
+      if (h1) h1.textContent = `استراتيجيات التدريس — ${t.name}`;
+    }
+
     if (SECTION === "all") renderArchive(files.files, files.sections);
+    else if (SECTION === "strategies" && !body.dataset.teacher) renderIndex();
     else renderSection(files.files, media || [], (files.teachers || {})[SECTION] || []);
   }
   document.addEventListener("DOMContentLoaded", init);
