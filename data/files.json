@@ -8,7 +8,9 @@
   "digital": "المهارات الرقمية",
   "facilities": "الفصول والمعامل",
   "strategies": "استراتيجيات التدريس",
-  "equity": "تكافؤ فرص التعلم"
+  "equity": "تكافؤ فرص التعلم",
+  "remedial": "الخطط العلاجية للفترة الأولى 1448هـ",
+  "analysis": "تحليل نتائج اختبارات الفترة الأولى ١٤٤٨هـ"
  },
  "files": [
   {
@@ -143,6 +145,430 @@
    "path": "files/strategies/strategy-multiple-senses.pdf",
    "pages": 1,
    "size": 734602
+  },
+  {
+   "section": "remedial",
+   "title": "الخطة العلاجية: اللغة الإنجليزية — الصف الثالث (We Can 3 — الوحدات 1–6)",
+   "path": "files/remedial/remedial-english-grade3-we-can-3.pdf",
+   "pages": 15,
+   "size": 1128860,
+   "teacher": "Rawan Al-Juaid"
+  },
+  {
+   "section": "remedial",
+   "title": "الخطة العلاجية: اللغة الإنجليزية — الصف السادس (Top Goal 3 — الوحدات 1–4)",
+   "path": "files/remedial/remedial-english-grade6-top-goal-3.pdf",
+   "pages": 11,
+   "size": 665612,
+   "teacher": "Rawan Al-Juaid"
+  },
+  {
+   "section": "remedial",
+   "title": "برنامج الخطط العلاجية: اللغة الإنجليزية — الفصل الدراسي الأول",
+   "path": "files/remedial/remedial-english-term1.pdf",
+   "pages": 10,
+   "size": 901180,
+   "teacher": "أ.كريمة الصيعري"
+  },
+  {
+   "section": "remedial",
+   "title": "ملف الخطط العلاجية والإثرائية: اللغة الإنجليزية — الصف الخامس الابتدائي",
+   "path": "files/remedial/remedial-english-grade5.pdf",
+   "pages": 15,
+   "size": 3660560,
+   "teacher": "أ.كريمة الصيعري"
+  },
+  {
+   "section": "remedial",
+   "title": "الخطة العلاجية لمعالجة أخطاء الطالبات — الصف السادس الابتدائي (بناءً على تحليل نتائج الاختبار التشخيصي)",
+   "path": "files/remedial/remedial-grade6-language-errors.pdf",
+   "pages": 2,
+   "size": 154992,
+   "teacher": "ابتسام المجنوني"
+  },
+  {
+   "title": "ملف الفاقد التعليمي: لغتي — الصف الرابع الابتدائي 1448هـ (الخطة العلاجية والإثرائية ورعاية المتفوقات)",
+   "path": "files/remedial/remedial-lughati-grade4-learning-loss.pdf",
+   "section": "remedial",
+   "teacher": "نوير الحربي",
+   "pages": 23,
+   "size": 1464038
+  },
+  {
+   "section": "remedial",
+   "title": "البرنامج العلاجي لمهارات القراءة — الصف الثاني الابتدائي",
+   "path": "files/remedial/remedial-reading-grade2.pdf",
+   "pages": 6,
+   "size": 1668510,
+   "teacher": "ريم الشنبري"
+  },
+  {
+   "section": "remedial",
+   "title": "تقرير الخطة العلاجية: لغتي — الصف 2/2 بنين (ريم الشنبري، 19-11-2026)",
+   "path": "files/remedial/remedial-report-lughati-grade2.pdf",
+   "pages": 4,
+   "size": 1845363,
+   "teacher": "ريم الشنبري"
+  },
+  {
+   "section": "remedial",
+   "title": "الخطة العلاجية: لغتي — الصف الثالث الابتدائي (إعداد: ريم الصبحي)",
+   "path": "files/remedial/remedial-lughati-grade3.pdf",
+   "pages": 10,
+   "size": 3832737,
+   "teacher": "ريم الصبحي"
+  },
+  {
+   "section": "remedial",
+   "title": "الخطة العلاجية والإثرائية: الرياضيات — الصف الأول الابتدائي 1448هـ (علياء الحربي)",
+   "path": "files/remedial/remedial-math-grade1-1448.pdf",
+   "pages": 52,
+   "size": 6323160,
+   "teacher": "علياء الحربي"
+  },
+  {
+   "section": "remedial",
+   "title": "الخطة العلاجية: الرياضيات — الصف الخامس الابتدائي، الفصل الدراسي الأول (علياء الحربي)",
+   "path": "files/remedial/remedial-math-grade5.pdf",
+   "pages": 32,
+   "size": 3481711,
+   "teacher": "علياء الحربي"
+  },
+  {
+   "section": "remedial",
+   "title": "البرامج العلاجية لرياضيات الصفوف العليا (مهارات الحد الأدنى) — الصف الرابع الابتدائي، الفصل الدراسي الأول",
+   "path": "files/remedial/remedial-math-grade4-minimum-skills.pdf",
+   "pages": 13,
+   "size": 2882557,
+   "teacher": "فاطمة الشهري"
+  },
+  {
+   "section": "remedial",
+   "title": "تقرير الخطة العلاجية: الرياضيات — الصف الرابع (فاطمة الشهري، 25-10-2026)",
+   "path": "files/remedial/remedial-report-math-grade4.pdf",
+   "pages": 2,
+   "size": 598681,
+   "teacher": "فاطمة الشهري"
+  },
+  {
+   "section": "remedial",
+   "title": "الخطة العلاجية لتحسين القراءة والكتابة — الصف الثالث الابتدائي",
+   "path": "files/remedial/remedial-reading-writing-grade3.pdf",
+   "pages": 37,
+   "size": 2694612,
+   "teacher": "ماجدة"
+  },
+  {
+   "section": "remedial",
+   "title": "الخطة العلاجية: لغتي — حروف الوحدة الأولى «أسرتي» (أول ابتدائي)",
+   "path": "files/remedial/remedial-lughati-grade1-letters.pdf",
+   "pages": 18,
+   "size": 1873019,
+   "teacher": "مسعودة"
+  },
+  {
+   "section": "remedial",
+   "title": "الخطة العلاجية: لغتي — الصف الثالث الابتدائي",
+   "path": "files/remedial/remedial-lughati-grade3-rd.pdf",
+   "pages": 17,
+   "size": 996726,
+   "teacher": "نجوى الشهراني"
+  },
+  {
+   "title": "تحليل نتائج اختبار لغتي — الصف الثاني (2/1 بنين)",
+   "path": "files/analysis/analysis-lughati-grade2-1-banin.pdf",
+   "section": "analysis",
+   "teacher": "ابتسام الخالدي",
+   "pages": 1,
+   "size": 300341
+  },
+  {
+   "title": "تحليل نتائج اختبار اللغة الإنجليزية — الصف الثالث (بنات)",
+   "path": "files/analysis/analysis-english-grade3-girls.pdf",
+   "section": "analysis",
+   "teacher": "Rawan Al-juaid",
+   "pages": 1,
+   "size": 471042
+  },
+  {
+   "title": "تحليل نتائج اختبار اللغة الإنجليزية — الصف السادس (بنات)",
+   "path": "files/analysis/analysis-english-grade6-girls.pdf",
+   "section": "analysis",
+   "teacher": "Rawan Al-juaid",
+   "pages": 1,
+   "size": 464296
+  },
+  {
+   "title": "تحليل نتائج اختبار العلوم — الصف الرابع",
+   "path": "files/analysis/analysis-science-grade4.pdf",
+   "section": "analysis",
+   "teacher": "أ. سحر رميدان",
+   "pages": 1,
+   "size": 653357
+  },
+  {
+   "title": "تحليل نتائج اختبار العلوم — الصف الخامس",
+   "path": "files/analysis/analysis-science-grade5.pdf",
+   "section": "analysis",
+   "teacher": "أ. سحر رميدان",
+   "pages": 1,
+   "size": 649015
+  },
+  {
+   "title": "تقرير تحليل النتائج التفصيلي: لغتي — الفصول 1 و2",
+   "path": "files/analysis/analysis-lughati-grade6-report.pdf",
+   "section": "analysis",
+   "teacher": "أ. نوير",
+   "pages": 6,
+   "size": 3230703
+  },
+  {
+   "title": "تحليل نتائج اختبار لغتي — الصف الرابع (صفحة واحدة)",
+   "path": "files/analysis/analysis-lughati-grade4-one-page.pdf",
+   "section": "analysis",
+   "teacher": "أ. نوير",
+   "pages": 1,
+   "size": 704970
+  },
+  {
+   "title": "تحليل نتائج اختبار لغتي — الصف الخامس (٢)",
+   "path": "files/analysis/analysis-lughati-grade5-2.pdf",
+   "section": "analysis",
+   "teacher": "ابتسام المجنوني",
+   "pages": 1,
+   "size": 462023
+  },
+  {
+   "title": "تحليل نتائج اختبار لغتي — الصف السادس",
+   "path": "files/analysis/analysis-lughati-grade6.pdf",
+   "section": "analysis",
+   "teacher": "ابتسام المجنوني",
+   "pages": 1,
+   "size": 472774
+  },
+  {
+   "title": "تحليل نتائج اختبار التربية البدنية — الصف السادس",
+   "path": "files/analysis/analysis-pe-grade6.pdf",
+   "section": "analysis",
+   "teacher": "ابتسام المجنوني",
+   "pages": 1,
+   "size": 469629
+  },
+  {
+   "title": "تحليل نتائج اختبار المهارات الرقمية — الصف الرابع",
+   "path": "files/analysis/analysis-digital-grade4.pdf",
+   "section": "analysis",
+   "teacher": "جواهر الصيعري",
+   "pages": 1,
+   "size": 721346
+  },
+  {
+   "title": "تحليل نتائج اختبار المهارات الرقمية — الصف الخامس",
+   "path": "files/analysis/analysis-digital-grade5.pdf",
+   "section": "analysis",
+   "teacher": "جواهر الصيعري",
+   "pages": 1,
+   "size": 722507
+  },
+  {
+   "title": "تحليل نتائج اختبار المهارات الرقمية — الصف السادس",
+   "path": "files/analysis/analysis-digital-grade6.pdf",
+   "section": "analysis",
+   "teacher": "جواهر الصيعري",
+   "pages": 1,
+   "size": 724238
+  },
+  {
+   "title": "تحليل نتائج اختبار الرياضيات (فصل غير مسمى)",
+   "path": "files/analysis/analysis-math-unspecified.pdf",
+   "section": "analysis",
+   "teacher": "أسماء الحازمي — رياضيات",
+   "pages": 1,
+   "size": 677556
+  },
+  {
+   "title": "تحليل نتائج اختبار اللغة الإنجليزية — الصف الثالث (بنين)",
+   "path": "files/analysis/analysis-english-grade3-boys.pdf",
+   "section": "analysis",
+   "teacher": "Rawan Al-juaid",
+   "pages": 1,
+   "size": 467939
+  },
+  {
+   "title": "تحليل نتائج اختبار الرياضيات — الصف الرابع، الفترة الأولى",
+   "path": "files/analysis/analysis-math-grade4-term1.pdf",
+   "section": "analysis",
+   "teacher": "فاطمة الشهري — رياضيات رابع",
+   "pages": 2,
+   "size": 492857
+  },
+  {
+   "title": "تحليل نتائج اختبار العلوم — الصف الثالث (1)",
+   "path": "files/analysis/analysis-science-grade3-1.pdf",
+   "section": "analysis",
+   "teacher": "نجوى الشهراني",
+   "pages": 1,
+   "size": 676384
+  },
+  {
+   "title": "تحليل نتائج اختبار القرآن الكريم والدراسات الإسلامية — الصف الثالث (1)",
+   "path": "files/analysis/analysis-quran-grade3-1.pdf",
+   "section": "analysis",
+   "teacher": "نجوى الشهراني",
+   "pages": 1,
+   "size": 686001
+  },
+  {
+   "title": "تحليل نتائج اختبار لغتي — الصف الثالث (1)",
+   "path": "files/analysis/analysis-lughati-grade3-1.pdf",
+   "section": "analysis",
+   "teacher": "نجوى الشهراني",
+   "pages": 1,
+   "size": 680439
+  },
+  {
+   "title": "تحليل نتائج الاختبار — نموذج فارغ (بدون توقيع)",
+   "path": "files/analysis/analysis-blank-form.pdf",
+   "section": "analysis",
+   "teacher": "ماجدة",
+   "pages": 1,
+   "size": 297716
+  },
+  {
+   "title": "تحليل نتائج اختبار لغتي — الصف الثاني (2/1)",
+   "path": "files/analysis/analysis-lughati-grade2-2-one.pdf",
+   "section": "analysis",
+   "teacher": "ريم الشنبري",
+   "pages": 1,
+   "size": 299921
+  },
+  {
+   "title": "تحليل نتائج اختبار الرياضيات — الصف الثالث (2/1)",
+   "path": "files/analysis/analysis-math-grade3-2.pdf",
+   "section": "analysis",
+   "teacher": "عزة الخثعمي",
+   "pages": 1,
+   "size": 455806
+  },
+  {
+   "title": "تحليل نتائج اختبار الدراسات الاجتماعية — الصف الرابع",
+   "path": "files/analysis/analysis-social-grade4.pdf",
+   "section": "analysis",
+   "teacher": "عزة الخثعمي",
+   "pages": 1,
+   "size": 476340
+  },
+  {
+   "title": "تحليل نتائج اختبار الدراسات الاجتماعية — الصف الخامس",
+   "path": "files/analysis/analysis-social-grade5.pdf",
+   "section": "analysis",
+   "teacher": "عزة الخثعمي",
+   "pages": 1,
+   "size": 478390
+  },
+  {
+   "title": "تحليل نتائج اختبار الدراسات الاجتماعية — الصف السادس",
+   "path": "files/analysis/analysis-social-grade6.pdf",
+   "section": "analysis",
+   "teacher": "عزة الخثعمي",
+   "pages": 1,
+   "size": 472116
+  },
+  {
+   "title": "تحليل نتائج اختبار اللغة العربية — الصف الأول الابتدائي (1)",
+   "path": "files/analysis/analysis-arabic-grade1-masouda.pdf",
+   "section": "analysis",
+   "teacher": "مسعودة المنتشري",
+   "pages": 1,
+   "size": 697436
+  },
+  {
+   "title": "تحليل نتائج اختبار العلوم — الصف الثالث (بنات 1/1)",
+   "path": "files/analysis/analysis-science-grade3-girls-nouf.pdf",
+   "section": "analysis",
+   "teacher": "نوف",
+   "pages": 1,
+   "size": 299953
+  },
+  {
+   "title": "تحليل نتائج اختبار الدراسات الإسلامية — الصف الثالث (بنات 1/1)",
+   "path": "files/analysis/analysis-islamic-grade3-girls-nouf.pdf",
+   "section": "analysis",
+   "teacher": "نوف",
+   "pages": 1,
+   "size": 298115
+  },
+  {
+   "title": "تحليل نتائج اختبار لغتي — الصف الثالث (بنات 1/1)",
+   "path": "files/analysis/analysis-lughati-grade3-girls-nouf.pdf",
+   "section": "analysis",
+   "teacher": "نوف",
+   "pages": 1,
+   "size": 300530
+  },
+  {
+   "title": "تحليل نتائج اختبار القرآن الكريم والدراسات الإسلامية — الصف الرابع",
+   "path": "files/analysis/analysis-islamic-grade4-najwa.pdf",
+   "section": "analysis",
+   "teacher": "نجوى العنزي",
+   "pages": 1,
+   "size": 724318
+  },
+  {
+   "title": "تحليل نتائج اختبار العلوم — الصف السادس",
+   "path": "files/analysis/analysis-science-grade6-najwa.pdf",
+   "section": "analysis",
+   "teacher": "نجوى العنزي",
+   "pages": 1,
+   "size": 723608
+  },
+  {
+   "title": "تقرير تحليل النتائج التفصيلي: العلوم — الصف الثاني (الفصول 1 و2)",
+   "path": "files/analysis/analysis-science-grade2-report-najwa.pdf",
+   "section": "analysis",
+   "teacher": "نجوى العنزي",
+   "pages": 6,
+   "size": 3491582
+  },
+  {
+   "title": "تحليل نتائج اختبار لغتي — الصف الأول (1/1)",
+   "path": "files/analysis/analysis-lughati-grade1-1-rim.pdf",
+   "section": "analysis",
+   "teacher": "ريم الصبحي",
+   "pages": 1,
+   "size": 675159
+  },
+  {
+   "title": "تحليل نتائج اختبار لغتي — الصف الأول (١)",
+   "path": "files/analysis/analysis-lughati-grade1-fatimah.pdf",
+   "section": "analysis",
+   "teacher": "فاطمة عسيري",
+   "pages": 1,
+   "size": 300256
   }
- ]
+ ],
+ "teachers": {
+  "analysis": [
+   "شفياء القحطاني",
+   "Rawan Al-juaid",
+   "أ. سحر رميدان",
+   "أ. نوير",
+   "ابتسام الخالدي",
+   "ابتسام المجنوني",
+   "أسماء البارقي",
+   "أسماء الحازمي — رياضيات",
+   "جواهر الصيعري",
+   "ريم الشنبري",
+   "ريم الصبحي",
+   "عزة الخثعمي",
+   "علياء الحربي",
+   "فاطمة عسيري",
+   "فاطمة الشهري — رياضيات رابع",
+   "ماجدة",
+   "نجوى الشهراني",
+   "نجوى العنزي",
+   "نوف",
+   "مسعودة المنتشري"
+  ]
+ }
 }

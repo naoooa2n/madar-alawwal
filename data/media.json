@@ -160,5 +160,122 @@
   "full": "assets/media/gifted/video-02.mp4",
   "poster": "assets/media/gifted/video-02.jpg",
   "size": 2600600
+ },
+ {
+  "full": "assets/media/remedial/photo-01.jpg",
+  "w": 1024,
+  "h": 1536,
+  "sm": "assets/media/remedial/photo-01-sm.jpg",
+  "section": "remedial",
+  "type": "photo",
+  "teacher": "ابتسام المجنوني"
+ },
+ {
+  "full": "assets/media/remedial/photo-02.jpg",
+  "w": 1024,
+  "h": 1536,
+  "sm": "assets/media/remedial/photo-02-sm.jpg",
+  "section": "remedial",
+  "type": "photo",
+  "teacher": "ابتسام المجنوني"
+ },
+ {
+  "type": "photo",
+  "section": "analysis",
+  "teacher": "أسماء البارقي",
+  "title": "تحليل نتائج الرياضيات — الصف الثالث",
+  "full": "assets/media/analysis/photo-01.jpg",
+  "sm": "assets/media/analysis/photo-01-sm.jpg",
+  "w": 1206,
+  "h": 1669,
+  "size": 159972
+ },
+ {
+  "type": "photo",
+  "section": "analysis",
+  "teacher": "أ. نوير",
+  "title": "تحليل نتائج الرياضيات — جميع الصفوف",
+  "full": "assets/media/analysis/photo-02.jpg",
+  "sm": "assets/media/analysis/photo-02-sm.jpg",
+  "w": 1206,
+  "h": 1679,
+  "size": 160106
+ },
+ {
+  "type": "photo",
+  "section": "analysis",
+  "teacher": "أسماء الحازمي — رياضيات",
+  "title": "تحليل نتائج الرياضيات — الصف الثاني",
+  "full": "assets/media/analysis/photo-03.jpg",
+  "sm": "assets/media/analysis/photo-03-sm.jpg",
+  "w": 1290,
+  "h": 1178,
+  "size": 205994
+ },
+ {
+  "type": "photo",
+  "section": "analysis",
+  "teacher": "شفياء القحطاني",
+  "title": "تحليل نتائج القرآن الكريم والدراسات الإسلامية — الصف السادس",
+  "full": "assets/media/analysis/photo-04.jpg",
+  "sm": "assets/media/analysis/photo-04-sm.jpg",
+  "w": 1290,
+  "h": 2796,
+  "size": 226751
+ },
+ {
+  "type": "photo",
+  "section": "analysis",
+  "teacher": "شفياء القحطاني",
+  "title": "تحليل نتائج القرآن الكريم والدراسات الإسلامية — الصف الخامس",
+  "full": "assets/media/analysis/photo-05.jpg",
+  "sm": "assets/media/analysis/photo-05-sm.jpg",
+  "w": 1290,
+  "h": 2796,
+  "size": 225291
+ },
+ {
+  "type": "photo",
+  "section": "analysis",
+  "teacher": "ماجدة",
+  "title": "تحليل نتائج اختبار لغتي — الصف الثالث (2/1 بنين)",
+  "full": "assets/media/analysis/photo-06.jpg",
+  "sm": "assets/media/analysis/photo-06-sm.jpg",
+  "w": 1179,
+  "h": 2556,
+  "size": 214788
+ },
+ {
+  "type": "photo",
+  "section": "analysis",
+  "teacher": "علياء الحربي",
+  "title": "تحليل نتائج الرياضيات — الصف الأول الابتدائي (2) — الفصل الثاني",
+  "full": "assets/media/analysis/photo-07.jpg",
+  "sm": "assets/media/analysis/photo-07-sm.jpg",
+  "w": 1320,
+  "h": 1774,
+  "size": 165511
+ },
+ {
+  "type": "photo",
+  "section": "analysis",
+  "teacher": "علياء الحربي",
+  "title": "تحليل نتائج الرياضيات — الصف الخامس الابتدائي (مقارنة الفصول 1 و2)",
+  "full": "assets/media/analysis/photo-08.jpg",
+  "sm": "assets/media/analysis/photo-08-sm.jpg",
+  "w": 1320,
+  "h": 1783,
+  "size": 169545
+ },
+ {
+  "type": "photo",
+  "section": "analysis",
+  "teacher": "علياء الحربي",
+  "title": "تحليل نتائج الرياضيات — الصف الأول الابتدائي (2)",
+  "full": "assets/media/analysis/photo-09.jpg",
+  "sm": "assets/media/analysis/photo-09-sm.jpg",
+  "w": 1320,
+  "h": 1783,
+  "size": 165672
  }
 ]

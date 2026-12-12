@@ -65,17 +65,41 @@
     });
   }
 
-  function renderSection(files, media) {
+  function renderSection(files, media, teachers) {
+    teachers = teachers || [];
     const out = [];
     const label = body.dataset.label || "صورة";
-    photos = media.filter((m) => m.type === "photo" && m.section === SECTION).map((m, i) => ({ ...m, alt: `${label} ${i + 1}` }));
-    if (photos.length) {
-      out.push(block("الصور", photos.length, `<div class="gallery">${photos.map((p, i) => {
-        const wide = p.w / p.h > 2.2;
-        return `<button type="button" class="ph${wide ? " wide" : ""}" data-photo="${i}" aria-label="تكبير ${esc(p.alt)}">
-          <img src="${url(p.sm)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"><span class="cap">${esc(p.alt)}</span></button>`;
-      }).join("")}</div>`));
+    const allPhotos = media.filter((m) => m.type === "photo" && m.section === SECTION).map((m, i) => ({ ...m, alt: `${label} ${i + 1}` }));
+    photos = allPhotos;
+    const photoBtn = (p, i) => {
+      const wide = p.w / p.h > 2.2;
+      return `<button type="button" class="ph${wide ? " wide" : ""}" data-photo="${i}" aria-label="تكبير ${esc(p.alt)}">
+        <img src="${url(p.sm)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"><span class="cap">${esc(p.alt)}</span></button>`;
+    };
+    const idxOf = (p) => allPhotos.indexOf(p);
+    const fs = files.filter((f) => f.section === SECTION);
+    const grouped = fs.some((f) => f.teacher) || allPhotos.some((p) => p.teacher) || teachers.length;
+
+    if (grouped) {
+      const names = [...new Set([...teachers,
+        ...fs.map((f) => f.teacher || "بدون اسم معلمة"),
+        ...allPhotos.map((p) => p.teacher || "بدون اسم معلمة")])];
+      for (const t of names) {
+        const tp = allPhotos.filter((p) => (p.teacher || "بدون اسم معلمة") === t);
+        const tf = fs.filter((f) => (f.teacher || "بدون اسم معلمة") === t);
+        const inner = [
+          tp.length ? `<div class="gallery">${tp.map((p) => photoBtn(p, idxOf(p))).join("")}</div>` : "",
+          tf.length ? `<div class="files">${tf.map(fileItem).join("")}</div>` : "",
+        ].filter(Boolean).join("");
+        out.push(inner
+          ? block(`المعلمة: ${t}`, tp.length + tf.length, inner)
+          : block(`المعلمة: ${t}`, 0, `<p class="pending">لم تُرفع ملفات هذه المعلمة بعد.</p>`));
+      }
+    } else {
+      if (allPhotos.length) out.push(block("الصور", allPhotos.length, `<div class="gallery">${allPhotos.map((p, i) => photoBtn(p, i)).join("")}</div>`));
+      if (fs.length) out.push(block("الملفات", fs.length, `<div class="files">${fs.map(fileItem).join("")}</div>`));
     }
+
     const qrs = media.filter((m) => m.type === "qr" && m.section === SECTION);
     if (qrs.length) {
       out.push(block("رموز الاستجابة السريعة (QR)", qrs.length, `<div class="qr-grid">${qrs.map((q, i) =>
@@ -87,8 +111,7 @@
         `<figure class="card vid" style="margin:0"><video controls preload="none" playsinline poster="${url(v.poster)}" src="${url(v.full)}"></video>
          <p>مقطع ${i + 1} · ${kb(v.size)}</p></figure>`).join("")}</div>`));
     }
-    const fs = files.filter((f) => f.section === SECTION);
-    if (fs.length) out.push(block("الملفات", fs.length, `<div class="files">${fs.map(fileItem).join("")}</div>`));
+
     const host = $("#section-content");
     host.innerHTML = out.length ? `<div class="stack-blocks">${out.join("")}</div>`
       : `<div class="empty"><p>لا توجد ملفات أو صور في هذا القسم بعد.</p></div>`;
@@ -131,7 +154,7 @@
       return;
     }
     if (SECTION === "all") renderArchive(files.files, files.sections);
-    else renderSection(files.files, media || []);
+    else renderSection(files.files, media || [], (files.teachers || {})[SECTION] || []);
   }
   document.addEventListener("DOMContentLoaded", init);
 })();

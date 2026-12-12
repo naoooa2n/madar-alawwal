@@ -243,6 +243,10 @@ main section { padding-block: clamp(1.75rem, 4vw, 3rem); }
   border: 2px dashed var(--line); border-radius: var(--radius); padding: 2rem; text-align: center; color: var(--muted);
 }
 .empty p { margin: 0 0 1rem; }
+.pending {
+  margin: 0; padding: .85rem 1rem; border: 1px dashed var(--line); border-radius: var(--radius-sm);
+  color: var(--muted); font-size: .88rem; background: var(--surface);
+}
 
 /* ---------- بطاقات الأقسام ---------- */
 .sections-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
