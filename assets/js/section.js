@@ -14,6 +14,10 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const kb = (n) => (n > 1048576 ? (n / 1048576).toFixed(1) + " م.ب" : Math.max(1, Math.round(n / 1024)) + " ك.ب");
   const url = (p) => ROOT + p.split("/").map(encodeURIComponent).join("/");
+  /* صور Google Drive: تُعرض مباشرة من Drive (بلا نسخ داخل المستودع) */
+  const DRIVE_W = { full: "w1600", sm: "w640" };
+  const driveThumb = (id, size) => `https://drive.google.com/thumbnail?id=${id}&sz=${DRIVE_W[size] || "w640"}`;
+  const imgSrc = (p, size) => (p && p.drive ? driveThumb(p.drive, size) : url(p[size]));
 
   async function getJSON(p) {
     try { const r = await fetch(ROOT + p, { cache: "no-cache" }); return r.ok ? r.json() : null; } catch (_) { return null; }
@@ -40,7 +44,7 @@
   function openLb(i) {
     cur = i;
     const d = $("#lightbox"), p = photos[i];
-    $("#lb-img").src = url(p.full);
+    $("#lb-img").src = imgSrc(p, "full");
     $("#lb-img").alt = p.alt;
     $("#lb-cap").textContent = `${p.alt || body.dataset.label || "صورة"} — ${i + 1} من ${photos.length}`;
     if (!d.open) d.showModal();
@@ -75,7 +79,7 @@
     const photoBtn = (p, i) => {
       const wide = p.w / p.h > 2.2;
       return `<button type="button" class="ph${wide ? " wide" : ""}" data-photo="${i}" aria-label="تكبير ${esc(p.alt)}">
-        <img src="${url(p.sm)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"><span class="cap">${esc(p.alt)}</span></button>`;
+        <img src="${imgSrc(p, "sm")}" alt="${esc(p.alt)}" loading="lazy" decoding="async"${p.drive ? ` data-drive="${p.drive}"` : ""}><span class="cap">${esc(p.alt)}</span></button>`;
     };
     const idxOf = (p) => allPhotos.indexOf(p);
     const fs = PHOTOS_ONLY ? [] : files.filter((f) => f.section === SECTION);
@@ -127,6 +131,19 @@
     host.innerHTML = out.length ? `<div class="stack-blocks">${out.join("")}</div>`
       : `<div class="empty"><p>لا توجد ملفات أو صور في هذا القسم بعد.</p></div>`;
     if (photos.length) {
+      host.addEventListener("error", (e) => {
+        const im = e.target;
+        if (!im || im.tagName !== "IMG" || !im.dataset.drive) return;
+        if (!im.dataset.retried) {
+          im.dataset.retried = "1";
+          im.src = `https://lh3.googleusercontent.com/d/${im.dataset.drive}=w1600`;
+          return;
+        }
+        const wrap = im.closest(".ph") || im;
+        wrap.classList.add("ph-missing");
+        im.insertAdjacentHTML("afterend", `<span class="cap">تعذّر تحميل الصورة — <a href="https://drive.google.com/file/d/${im.dataset.drive}/view" target="_blank" rel="noopener">فتحها في Drive</a></span>`);
+        im.remove();
+      }, true);
       lightbox();
       host.addEventListener("click", (e) => { const b = e.target.closest("[data-photo]"); if (b) openLb(+b.dataset.photo); });
     }
