@@ -25,12 +25,19 @@
 
   function fileItem(f) {
     const href = url(f.path);
+    const isDoc = /\\.(docx?|xlsx?|pptx?)$/i.test(f.path) || f.type === "docx";
+    const label = isDoc ? "DOC" : "PDF";
+    const pages = f.pages
+      ? `${f.pages} ${f.pages > 10 ? "صفحة" : f.pages > 2 ? "صفحات" : f.pages === 2 ? "صفحتان" : "صفحة"} · `
+      : "";
+    /* Word/Excel لا تُعرض داخل الموقع — زر التنزيل وحده */
+    const viewBtn = isDoc ? ""
+      : `<button type="button" class="btn btn-soft btn-sm" data-pdf="${esc(f.path)}" data-title="${esc(f.title)}">عرض</button>`;
     return `<article class="card file">
-      <span class="badge" aria-hidden="true">PDF</span>
+      <span class="badge" aria-hidden="true">${label}</span>
       <div class="meta"><h3>${esc(f.title)}</h3>
-        <small>${f.pages} ${f.pages > 10 ? "صفحة" : f.pages > 2 ? "صفحات" : f.pages === 2 ? "صفحتان" : "صفحة"} · ${kb(f.size)}</small></div>
-      <div class="acts">
-        <button type="button" class="btn btn-soft btn-sm" data-pdf="${esc(f.path)}" data-title="${esc(f.title)}">عرض</button>
+        <small>${pages}${kb(f.size)}</small></div>
+      <div class="acts">${viewBtn}
         <a class="btn btn-primary btn-sm" href="${href}" download>تنزيل</a>
       </div></article>`;
   }

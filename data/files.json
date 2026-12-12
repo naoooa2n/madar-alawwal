@@ -545,6 +545,30 @@
    "teacher": "فاطمة عسيري",
    "pages": 1,
    "size": 300256
+  },
+  {
+   "path": "files/remedial/remedial-lughati-grade3-nouf.pdf",
+   "section": "remedial",
+   "teacher": "نوف",
+   "title": "الخطة العلاجية لمادة اللغة العربية — الصف الثالث الابتدائي، الفصل الدراسي الأول",
+   "size": 8167638,
+   "pages": 71
+  },
+  {
+   "path": "files/remedial/remedial-lughati-safia.pdf",
+   "section": "remedial",
+   "teacher": "صفية الحساني",
+   "title": "الخطة العلاجية — نسخة معتمدة",
+   "size": 989545,
+   "pages": 4
+  },
+  {
+   "path": "files/remedial/remedial-reading-comprehension-grade6.docx",
+   "section": "remedial",
+   "teacher": "ابتسام المجنوني",
+   "title": "نسخة الخطة العلاجية للقراءة والفهم القرائي — الصف السادس",
+   "size": 38481,
+   "type": "docx"
   }
  ],
  "teachers": {
