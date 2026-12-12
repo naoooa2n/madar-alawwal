@@ -610,3 +610,30 @@ dialog.pdfv { background: #0B1324; }
 
 /* فيديوهات مضمّنة (Google Drive / يوتيوب) */
 .vid iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; background: #0F172A; }
+
+/* ============ فهرس مجلدات المعلمات (استراتيجيات التدريس) ============ */
+.folders { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 1rem; }
+.folders-hint { margin: -0.35rem 0 1.4rem; color: var(--muted); font-size: .95rem; }
+.folder-card { display: flex; align-items: center; gap: .85rem; padding: .7rem; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--line); text-decoration: none; color: inherit;
+  transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .35s, box-shadow .35s; }
+.folder-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); box-shadow: 0 12px 28px -18px rgba(2,8,23,.55); }
+.fd-thumb { flex: 0 0 76px; width: 76px; height: 76px; border-radius: 14px; overflow: hidden; background: #CBD5E1;
+  display: grid; place-items: center; color: var(--muted); }
+.fd-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fd-empty { display: grid; place-items: center; width: 100%; height: 100%; background: var(--surface-2, #E8EDF4); }
+.fd-body { min-width: 0; flex: 1 1 auto; }
+.fd-body h3 { font-size: 1rem; margin: 0 0 .2rem; font-weight: 700; }
+.fd-body small { color: var(--muted); font-size: .82rem; }
+.fd-go { flex: 0 0 auto; color: var(--muted); font-size: 1.1rem; transition: transform .3s, color .3s; }
+.folder-card:hover .fd-go { color: var(--accent); transform: translateX(-4px); }
+.folder-card.is-empty { opacity: .72; }
+@media (prefers-reduced-motion: reduce) {
+  .folder-card, .fd-go { transition: none; }
+  .folder-card:hover { transform: none; }
+}
+.back-link { margin: 0 0 1.25rem; }
+.back-link a { display: inline-flex; align-items: center; gap: .4rem; font-size: .9rem; font-weight: 600;
+  color: var(--muted); text-decoration: none; padding: .4rem .8rem; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line); transition: color .3s, border-color .3s; }
+.back-link a:hover { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }

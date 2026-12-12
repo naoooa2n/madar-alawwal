@@ -1,0 +1,116 @@
+{
+ "teachers": [
+  {
+   "name": "نوف",
+   "slug": "nouf",
+   "photos": 27,
+   "videos": 0,
+   "cover": "assets/media/strategies/nouf/photo-01-sm.jpg"
+  },
+  {
+   "name": "ابتسام المجنوني",
+   "slug": "ibtisam-majnouni",
+   "photos": 5,
+   "videos": 5,
+   "cover": "assets/media/strategies/ibtisam/photo-01-sm.jpg"
+  },
+  {
+   "name": "أسماء البارقي",
+   "slug": "asmaa-bareqi",
+   "photos": 14,
+   "videos": 0,
+   "cover": "assets/media/strategies/asbaa/photo-01-sm.jpg"
+  },
+  {
+   "name": "أ. سحـر الصيعري",
+   "slug": "sahar-saieri",
+   "photos": 35,
+   "videos": 2,
+   "cover": "https://drive.google.com/thumbnail?id=1kETOJxw7IZVmGBOn6ctw7qtol1cyc-9O&sz=w640"
+  },
+  {
+   "name": "نوير الحربي",
+   "slug": "nuwair",
+   "photos": 7,
+   "videos": 17,
+   "cover": "https://drive.google.com/thumbnail?id=1_NvDAcbVq8xuqLObK2gsqSXRTw4QaEuM&sz=w640"
+  },
+  {
+   "name": "ابتسام الخالدي",
+   "slug": "ibtisam-khalidi",
+   "photos": 16,
+   "videos": 1,
+   "cover": "https://drive.google.com/thumbnail?id=1pZjLpjE7ip7ZZi6t2dLTpQ8z3xdtMuQw&sz=w640"
+  },
+  {
+   "name": "أسماء الحازمي",
+   "slug": "asmaa-hazmi",
+   "photos": 45,
+   "videos": 0,
+   "cover": "https://drive.google.com/thumbnail?id=1oOimyw5XSHCc_nMeUHzFbQQLlk74QXAO&sz=w640"
+  },
+  {
+   "name": "ريم الصبحي",
+   "slug": "reem-subhi",
+   "photos": 20,
+   "videos": 0,
+   "cover": "https://drive.google.com/thumbnail?id=1b0R7lEdAxsjn8AANibxdQY2sLa6UGQhl&sz=w640"
+  },
+  {
+   "name": "صفية الحساني",
+   "slug": "safia-hassani",
+   "photos": 10,
+   "videos": 2,
+   "cover": "https://drive.google.com/thumbnail?id=1jNCS_FNTTmGpL_9k1QjK6oselZUoz8gd&sz=w640"
+  },
+  {
+   "name": "علياء الحربي",
+   "slug": "alia",
+   "photos": 4,
+   "videos": 17,
+   "cover": "https://drive.google.com/thumbnail?id=143e9FZdZLXTeMNMzZGt3nzSnyPixYyTw&sz=w640"
+  },
+  {
+   "name": "فاطمة الشهري",
+   "slug": "fatima-shehri",
+   "photos": 5,
+   "videos": 6,
+   "cover": "https://drive.google.com/thumbnail?id=1F09vIUN5eLQKhHwccaXiZHLsWMWEYHpY&sz=w640"
+  },
+  {
+   "name": "فايزه",
+   "slug": "fayza",
+   "photos": 4,
+   "videos": 18,
+   "cover": "https://drive.google.com/thumbnail?id=1wVsQ8f-vc28XxMbSqDcI5W7Z9JfrHBWs&sz=w640"
+  },
+  {
+   "name": "مسعودة",
+   "slug": "masouda",
+   "photos": 9,
+   "videos": 0,
+   "cover": "https://drive.google.com/thumbnail?id=1ponScW6SjU8UZ3TqxMnyJvx1g3kCGHHG&sz=w640"
+  },
+  {
+   "name": "منيره",
+   "slug": "munira",
+   "photos": 9,
+   "videos": 0,
+   "cover": "https://drive.google.com/thumbnail?id=1PAyCJ7oHPaVOKMozfOqgUSBz-3Xxbhj4&sz=w640"
+  },
+  {
+   "name": "نجوى الشهراني",
+   "slug": "najwa",
+   "photos": 19,
+   "videos": 0,
+   "cover": "https://drive.google.com/thumbnail?id=1hFdMSWaII6njiFP9yab8Boj_ajOoDHjP&sz=w640"
+  },
+  {
+   "name": "ريم الشنبري",
+   "slug": "reem-shanbari",
+   "photos": 0,
+   "videos": 0,
+   "cover": null
+  }
+ ]
+}
