@@ -2489,5 +2489,145 @@
   "teacher": "نجوى الشهراني",
   "title": "لوحة ١٩",
   "drive": "1QJZZv0s7BS7ygpmUBf7VyRuiwCsHIWb3"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ١",
+  "full": "assets/media/strategies/asbaa/photo-01.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-01-sm.jpg",
+  "w": 1044,
+  "h": 718
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ٢",
+  "full": "assets/media/strategies/asbaa/photo-02.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-02-sm.jpg",
+  "w": 1206,
+  "h": 1062
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ٣",
+  "full": "assets/media/strategies/asbaa/photo-03.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-03-sm.jpg",
+  "w": 1206,
+  "h": 1036
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ٤",
+  "full": "assets/media/strategies/asbaa/photo-04.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-04-sm.jpg",
+  "w": 1206,
+  "h": 981
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ٥",
+  "full": "assets/media/strategies/asbaa/photo-05.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-05-sm.jpg",
+  "w": 589,
+  "h": 1280
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ٦",
+  "full": "assets/media/strategies/asbaa/photo-06.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-06-sm.jpg",
+  "w": 589,
+  "h": 1280
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ٧",
+  "full": "assets/media/strategies/asbaa/photo-07.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-07-sm.jpg",
+  "w": 621,
+  "h": 1280
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ٨",
+  "full": "assets/media/strategies/asbaa/photo-08.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-08-sm.jpg",
+  "w": 589,
+  "h": 1280
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ٩",
+  "full": "assets/media/strategies/asbaa/photo-09.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-09-sm.jpg",
+  "w": 589,
+  "h": 1280
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ١٠",
+  "full": "assets/media/strategies/asbaa/photo-10.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-10-sm.jpg",
+  "w": 589,
+  "h": 1280
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ١١",
+  "full": "assets/media/strategies/asbaa/photo-11.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-11-sm.jpg",
+  "w": 589,
+  "h": 1280
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ١٢",
+  "full": "assets/media/strategies/asbaa/photo-12.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-12-sm.jpg",
+  "w": 617,
+  "h": 1280
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ١٣",
+  "full": "assets/media/strategies/asbaa/photo-13.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-13-sm.jpg",
+  "w": 589,
+  "h": 1280
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "لوحة ١٤",
+  "full": "assets/media/strategies/asbaa/photo-14.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-14-sm.jpg",
+  "w": 591,
+  "h": 1280
  }
 ]
