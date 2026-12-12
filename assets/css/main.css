@@ -607,3 +607,6 @@ dialog.pdfv { background: #0B1324; }
   .sec-card .ico { width: 56px; height: 56px; border-radius: 16px; }
 }
 .credit { font-family: "Readex Pro", sans-serif; font-weight: 200; letter-spacing: .38em; font-size: .72rem; color: #CBD5E1; text-transform: uppercase; }
+
+/* فيديوهات مضمّنة (Google Drive / يوتيوب) */
+.vid iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; background: #0F172A; }

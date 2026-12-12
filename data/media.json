@@ -134,34 +134,6 @@
   "full": "assets/media/gifted/qr-06.png"
  },
  {
-  "section": "digital",
-  "type": "video",
-  "full": "assets/media/digital/video-01.mp4",
-  "poster": "assets/media/digital/video-01.jpg",
-  "size": 833540
- },
- {
-  "section": "equity",
-  "type": "video",
-  "full": "assets/media/equity/video-01.mp4",
-  "poster": "assets/media/equity/video-01.jpg",
-  "size": 6649045
- },
- {
-  "section": "gifted",
-  "type": "video",
-  "full": "assets/media/gifted/video-01.mp4",
-  "poster": "assets/media/gifted/video-01.jpg",
-  "size": 1811547
- },
- {
-  "section": "gifted",
-  "type": "video",
-  "full": "assets/media/gifted/video-02.mp4",
-  "poster": "assets/media/gifted/video-02.jpg",
-  "size": 2600600
- },
- {
   "full": "assets/media/remedial/photo-01.jpg",
   "w": 1024,
   "h": 1536,
@@ -629,5 +601,45 @@
   "w": 1000,
   "h": 1600,
   "size": 159989
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية الأركان — عرض الطالبات (١)",
+  "embed": "https://drive.google.com/file/d/1LOOmNqvnqNA-kTSY_5znbh0s8s8O_jcx/preview",
+  "src_id": "1LOOmNqvnqNA-kTSY_5znbh0s8s8O_jcx"
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية الأركان — عرض الطالبات (٢)",
+  "embed": "https://drive.google.com/file/d/1EdfUv36QOa2m_kQiKD81fhw0SFmgSve4/preview",
+  "src_id": "1EdfUv36QOa2m_kQiKD81fhw0SFmgSve4"
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية قراءة التمثيل — درس المسجد النبوي",
+  "embed": "https://drive.google.com/file/d/1JLeB2uj4UN2c6diIq0JE6Sp6ryGAn2Le/preview",
+  "src_id": "1JLeB2uj4UN2c6diIq0JE6Sp6ryGAn2Le"
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية التعلم التعاوني — مشاركة الدفاتر",
+  "embed": "https://drive.google.com/file/d/1bhFk-KAh9my4O0AjpinqKINGk3Iu_Jn6/preview",
+  "src_id": "1bhFk-KAh9my4O0AjpinqKINGk3Iu_Jn6"
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "ابتسام المجنوني",
+  "title": "استراتيجية تحليل النص الشعري",
+  "embed": "https://drive.google.com/file/d/1DcThkw9JdiLGsas1J5AHSliQi1blHc6O/preview",
+  "src_id": "1DcThkw9JdiLGsas1J5AHSliQi1blHc6O"
  }
 ]

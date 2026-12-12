@@ -108,9 +108,19 @@
     }
     const vids = media.filter((m) => m.type === "video" && m.section === SECTION);
     if (vids.length) {
-      out.push(block("مقاطع الفيديو", vids.length, `<div class="videos">${vids.map((v, i) =>
-        `<figure class="card vid" style="margin:0"><video controls preload="none" playsinline poster="${url(v.poster)}" src="${url(v.full)}"></video>
-         <p>مقطع ${i + 1} · ${kb(v.size)}</p></figure>`).join("")}</div>`));
+      const vidItem = (v, i) => `<figure class="card vid" style="margin:0">${v.embed
+        ? `<iframe src="${esc(v.embed)}" title="${esc(v.title || "فيديو")}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>`
+        : `<video controls preload="none" playsinline${v.poster ? ` poster="${url(v.poster)}"` : ""} src="${url(v.full)}"></video>`}
+        <p>${esc(v.title || `مقطع ${i + 1}`)}${v.size ? ` · ${kb(v.size)}` : ""}</p></figure>`;
+      if (vids.some((v) => v.teacher)) {
+        const vTeachers = [...new Set([...teachers, ...vids.map((v) => v.teacher || "بدون اسم معلمة")])];
+        for (const t of vTeachers) {
+          const tv = vids.filter((v) => (v.teacher || "بدون اسم معلمة") === t);
+          if (tv.length) out.push(block(`المعلمة: ${t} — مقاطع الفيديو`, tv.length, `<div class="videos">${tv.map(vidItem).join("")}</div>`));
+        }
+      } else {
+        out.push(block("مقاطع الفيديو", vids.length, `<div class="videos">${vids.map(vidItem).join("")}</div>`));
+      }
     }
 
     const host = $("#section-content");
