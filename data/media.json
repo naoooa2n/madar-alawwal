@@ -486,5 +486,93 @@
   "w": 1206,
   "h": 1591,
   "size": 180148
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "استراتيجية بطاقات التعلم التفاعلية — اختر الرقم",
+  "full": "assets/media/strategies/nouf/photo-20.jpg",
+  "sm": "assets/media/strategies/nouf/photo-20-sm.jpg",
+  "w": 735,
+  "h": 1600,
+  "size": 22895
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "استراتيجية البحث عن الجملة وربطها بالأسلوب المناسب",
+  "full": "assets/media/strategies/nouf/photo-21.jpg",
+  "sm": "assets/media/strategies/nouf/photo-21-sm.jpg",
+  "w": 735,
+  "h": 1600,
+  "size": 90359
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "استراتيجية الأخلاق الحسنة والسيئة — التهيئة",
+  "full": "assets/media/strategies/nouf/photo-22.jpg",
+  "sm": "assets/media/strategies/nouf/photo-22-sm.jpg",
+  "w": 735,
+  "h": 1600,
+  "size": 81017
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "استراتيجية الطاولة الرقمية — بطاقة كلمة «دقيق»",
+  "full": "assets/media/strategies/nouf/photo-23.jpg",
+  "sm": "assets/media/strategies/nouf/photo-23-sm.jpg",
+  "w": 735,
+  "h": 1600,
+  "size": 111499
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "استراتيجية الأركان — ركن الأبحاث والابتكار",
+  "full": "assets/media/strategies/nouf/photo-24.jpg",
+  "sm": "assets/media/strategies/nouf/photo-24-sm.jpg",
+  "w": 1199,
+  "h": 1600,
+  "size": 213995
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "استراتيجية جدول التعلم — ماذا أعرف / تعلمت",
+  "full": "assets/media/strategies/nouf/photo-25.jpg",
+  "sm": "assets/media/strategies/nouf/photo-25-sm.jpg",
+  "w": 591,
+  "h": 1280,
+  "size": 68060
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "استراتيجية أوراق النبات — نشاط عملي",
+  "full": "assets/media/strategies/nouf/photo-26.jpg",
+  "sm": "assets/media/strategies/nouf/photo-26-sm.jpg",
+  "w": 735,
+  "h": 1600,
+  "size": 101804
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "استراتيجية اختيار عنوان آخر للنص — التفكير الإبداعي",
+  "full": "assets/media/strategies/nouf/photo-27.jpg",
+  "sm": "assets/media/strategies/nouf/photo-27-sm.jpg",
+  "w": 588,
+  "h": 1280,
+  "size": 70164
  }
 ]
