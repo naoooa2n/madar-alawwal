@@ -9,6 +9,7 @@
   const body = document.body;
   const ROOT = body.dataset.root || "./";
   const SECTION = body.dataset.section;
+  const PHOTOS_ONLY = body.dataset.photosOnly === "true";
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const kb = (n) => (n > 1048576 ? (n / 1048576).toFixed(1) + " م.ب" : Math.max(1, Math.round(n / 1024)) + " ك.ب");
@@ -41,7 +42,7 @@
     const d = $("#lightbox"), p = photos[i];
     $("#lb-img").src = url(p.full);
     $("#lb-img").alt = p.alt;
-    $("#lb-cap").textContent = `${body.dataset.label || "صورة"} — ${i + 1} من ${photos.length}`;
+    $("#lb-cap").textContent = `${p.alt || body.dataset.label || "صورة"} — ${i + 1} من ${photos.length}`;
     if (!d.open) d.showModal();
   }
   function lightbox() {
@@ -69,7 +70,7 @@
     teachers = teachers || [];
     const out = [];
     const label = body.dataset.label || "صورة";
-    const allPhotos = media.filter((m) => m.type === "photo" && m.section === SECTION).map((m, i) => ({ ...m, alt: `${label} ${i + 1}` }));
+    const allPhotos = media.filter((m) => m.type === "photo" && m.section === SECTION).map((m, i) => ({ ...m, alt: m.title || `${label} ${i + 1}` }));
     photos = allPhotos;
     const photoBtn = (p, i) => {
       const wide = p.w / p.h > 2.2;
@@ -77,7 +78,7 @@
         <img src="${url(p.sm)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"><span class="cap">${esc(p.alt)}</span></button>`;
     };
     const idxOf = (p) => allPhotos.indexOf(p);
-    const fs = files.filter((f) => f.section === SECTION);
+    const fs = PHOTOS_ONLY ? [] : files.filter((f) => f.section === SECTION);
     const grouped = fs.some((f) => f.teacher) || allPhotos.some((p) => p.teacher) || teachers.length;
 
     if (grouped) {
