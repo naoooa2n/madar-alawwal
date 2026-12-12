@@ -140,7 +140,8 @@
   "sm": "assets/media/remedial/photo-01-sm.jpg",
   "section": "remedial",
   "type": "photo",
-  "teacher": "ابتسام المجنوني"
+  "teacher": "ابتسام المجنوني",
+  "title": "صورة من الخطة العلاجية"
  },
  {
   "full": "assets/media/remedial/photo-02.jpg",
@@ -149,7 +150,8 @@
   "sm": "assets/media/remedial/photo-02-sm.jpg",
   "section": "remedial",
   "type": "photo",
-  "teacher": "ابتسام المجنوني"
+  "teacher": "ابتسام المجنوني",
+  "title": "صورة من الخطة العلاجية"
  },
  {
   "type": "photo",
