@@ -2631,5 +2631,95 @@
   "sm": "assets/media/strategies/asbaa/photo-14-sm.jpg",
   "w": 591,
   "h": 1280
+ },
+ {
+  "full": "assets/media/enrichment/photo-01.jpg",
+  "w": 1024,
+  "h": 1536,
+  "sm": "assets/media/enrichment/photo-01-sm.jpg",
+  "section": "enrichment",
+  "type": "photo",
+  "teacher": "Rawan Al-Juaid",
+  "title": "الخطة الإثرائية: اللغة الإنجليزية — الصف السادس الابتدائي (Top Goal 3) — الوصول إلى المحتوى الإثرائي عبر رمز QR"
+ },
+ {
+  "full": "assets/media/enrichment/photo-02.jpg",
+  "w": 1178,
+  "h": 1243,
+  "sm": "assets/media/enrichment/photo-02-sm.jpg",
+  "section": "enrichment",
+  "type": "photo",
+  "teacher": "علياء الحربي",
+  "title": "ورقة عمل الرياضيات — الصف الخامس الابتدائي (إعداد أ/ سعاد الغامدي) — ١"
+ },
+ {
+  "full": "assets/media/enrichment/photo-03.jpg",
+  "w": 1320,
+  "h": 2104,
+  "sm": "assets/media/enrichment/photo-03-sm.jpg",
+  "section": "enrichment",
+  "type": "photo",
+  "teacher": "علياء الحربي",
+  "title": "ورقة عمل الرياضيات — الصف الخامس الابتدائي (إعداد أ/ سعاد الغامدي) — ٢"
+ },
+ {
+  "full": "assets/media/enrichment/photo-04.jpg",
+  "w": 1320,
+  "h": 1735,
+  "sm": "assets/media/enrichment/photo-04-sm.jpg",
+  "section": "enrichment",
+  "type": "photo",
+  "teacher": "علياء الحربي",
+  "title": "ورقة عمل الرياضيات — الصف الخامس الابتدائي (إعداد أ/ سعاد الغامدي) — ٣"
+ },
+ {
+  "full": "assets/media/enrichment/photo-05.jpg",
+  "w": 1320,
+  "h": 1906,
+  "sm": "assets/media/enrichment/photo-05-sm.jpg",
+  "section": "enrichment",
+  "type": "photo",
+  "teacher": "علياء الحربي",
+  "title": "ورقة عمل الرياضيات — الصف الخامس الابتدائي (إعداد أ/ سعاد الغامدي) — ٤"
+ },
+ {
+  "full": "assets/media/enrichment/photo-06.jpg",
+  "w": 1320,
+  "h": 1748,
+  "sm": "assets/media/enrichment/photo-06-sm.jpg",
+  "section": "enrichment",
+  "type": "photo",
+  "teacher": "علياء الحربي",
+  "title": "ورقة عمل الرياضيات — الصف الخامس الابتدائي (إعداد أ/ سعاد الغامدي) — ٥"
+ },
+ {
+  "full": "assets/media/enrichment/photo-07.jpg",
+  "w": 1320,
+  "h": 1784,
+  "sm": "assets/media/enrichment/photo-07-sm.jpg",
+  "section": "enrichment",
+  "type": "photo",
+  "teacher": "علياء الحربي",
+  "title": "ورقة عمل الرياضيات — الصف الخامس الابتدائي (إعداد أ/ سعاد الغامدي) — ٦"
+ },
+ {
+  "full": "assets/media/enrichment/photo-08.jpg",
+  "w": 1320,
+  "h": 1745,
+  "sm": "assets/media/enrichment/photo-08-sm.jpg",
+  "section": "enrichment",
+  "type": "photo",
+  "teacher": "علياء الحربي",
+  "title": "ورقة عمل الرياضيات — الصف الخامس الابتدائي (إعداد أ/ سعاد الغامدي) — ٧"
+ },
+ {
+  "full": "assets/media/enrichment/photo-09.jpg",
+  "w": 1320,
+  "h": 1734,
+  "sm": "assets/media/enrichment/photo-09-sm.jpg",
+  "section": "enrichment",
+  "type": "photo",
+  "teacher": "علياء الحربي",
+  "title": "ورقة عمل الرياضيات — الصف الخامس الابتدائي (إعداد أ/ سعاد الغامدي) — ٨"
  }
 ]

@@ -10,7 +10,8 @@
   "strategies": "استراتيجيات التدريس",
   "equity": "تكافؤ فرص التعلم",
   "remedial": "الخطط العلاجية للفترة الأولى 1448هـ",
-  "analysis": "تحليل نتائج اختبارات الفترة الأولى ١٤٤٨هـ"
+  "analysis": "تحليل نتائج اختبارات الفترة الأولى ١٤٤٨هـ",
+  "enrichment": "الخطط الإثرائية 1448هـ"
  },
  "files": [
   {
@@ -272,6 +273,134 @@
    "path": "files/remedial/remedial-lughati-grade3-rd.pdf",
    "pages": 17,
    "size": 996726,
+   "teacher": "نجوى الشهراني"
+  },
+  {
+   "section": "enrichment",
+   "title": "الخطة الإثرائية: اللغة العربية (لغتي) — الصف الثالث الابتدائي 1448هـ",
+   "path": "files/enrichment/enrichment-lughati-grade3-nouf.pdf",
+   "pages": 12,
+   "size": 2400802,
+   "teacher": "نوف"
+  },
+  {
+   "section": "enrichment",
+   "title": "الخطة الإثرائية: لغتي — الصف السادس الابتدائي",
+   "path": "files/enrichment/enrichment-lughati-grade6-ibtisam.pdf",
+   "pages": 8,
+   "size": 5661783,
+   "teacher": "ابتسام المجنوني"
+  },
+  {
+   "section": "enrichment",
+   "title": "ملف الخطط الإثرائية: الرياضيات — الصف السادس الابتدائي 1447هـ",
+   "path": "files/enrichment/enrichment-math-grade6-asma.pdf",
+   "pages": 36,
+   "size": 4860124,
+   "teacher": "أسماء الحازمي"
+  },
+  {
+   "section": "enrichment",
+   "title": "الخطة الإثرائية: اللغة الإنجليزية — الفصل الدراسي الأول 1448هـ (إعداد أ/ كريمة عامر الصيعري)",
+   "path": "files/enrichment/enrichment-english-karima.pdf",
+   "pages": 3,
+   "size": 1842702,
+   "teacher": "كريمة عامر الصيعري"
+  },
+  {
+   "section": "enrichment",
+   "title": "ملف الإثراء: خطط وأنشطة إثرائية (إعداد أ/ فايزة سعيد الصيعري)",
+   "path": "files/enrichment/enrichment-faiza.pdf",
+   "pages": 59,
+   "size": 11425431,
+   "teacher": "فايزة سعيد الصيعري"
+  },
+  {
+   "section": "enrichment",
+   "title": "أوراق عمل إثرائية: اللغة الإنجليزية — الصفوف الأولية (قراءة وكتابة ومفردات)",
+   "path": "files/enrichment/enrichment-english-worksheets-alanoud.pdf",
+   "pages": 4,
+   "size": 1472108,
+   "teacher": "العنود آل فهاد"
+  },
+  {
+   "section": "enrichment",
+   "title": "ملف الخطط الإثرائية: لغتي — الصف الثاني الابتدائي 1448هـ",
+   "path": "files/enrichment/enrichment-lughati-grade2-reem-sabhi.pdf",
+   "pages": 12,
+   "size": 309492,
+   "teacher": "ريم الصبحي"
+  },
+  {
+   "section": "enrichment",
+   "title": "الخطة الإثرائية: لغتي — الصف الثاني الابتدائي (٢/ بنين)",
+   "path": "files/enrichment/enrichment-lughati-grade2-reem-shanbari.pdf",
+   "pages": 5,
+   "size": 3683541,
+   "teacher": "ريم الشنبري"
+  },
+  {
+   "section": "enrichment",
+   "title": "الخطة الإثرائية: الرياضيات — الصف الخامس الابتدائي",
+   "path": "files/enrichment/enrichment-math-grade5-olia.pdf",
+   "pages": 7,
+   "size": 3943989,
+   "teacher": "علياء الحربي"
+  },
+  {
+   "section": "enrichment",
+   "title": "الخطة الإثرائية: الرياضيات — الصف الرابع الابتدائي",
+   "path": "files/enrichment/enrichment-math-grade4-fatma-shehri.pdf",
+   "pages": 4,
+   "size": 2172618,
+   "teacher": "فاطمة الشهري"
+  },
+  {
+   "section": "enrichment",
+   "title": "ورقة عمل الرياضيات — اختبار الفترة الأولى 1448هـ (الصف الخامس)",
+   "path": "files/enrichment/enrichment-worksheet-math.pdf",
+   "pages": 3,
+   "size": 1220727,
+   "teacher": "فاطمة الشهري"
+  },
+  {
+   "section": "enrichment",
+   "title": "ورقة عمل الرياضيات — اختبار الفترة الأولى 1448هـ (الصف الخامس) — مع الإجابات النموذجية",
+   "path": "files/enrichment/enrichment-worksheet-math-answers.pdf",
+   "pages": 4,
+   "size": 1420908,
+   "teacher": "فاطمة الشهري"
+  },
+  {
+   "section": "enrichment",
+   "title": "خطة إثرائية: لغتي — الصف الأول والثاني الابتدائي 1447هـ — نص «نظافة الأسنان» (إعداد أ/ منيرة العمري)",
+   "path": "files/enrichment/enrichment-lughati-grade1-2-fatma-asiri-teeth.pdf",
+   "pages": 3,
+   "size": 242752,
+   "teacher": "فاطمة عسيري"
+  },
+  {
+   "section": "enrichment",
+   "title": "خطة إثرائية: لغتي — الصف الأول الابتدائي 1447هـ — نص «فوائد الماء» (إعداد أ/ منيرة العمري)",
+   "path": "files/enrichment/enrichment-lughati-grade1-2-fatma-asiri-water.pdf",
+   "pages": 3,
+   "size": 248508,
+   "teacher": "فاطمة عسيري"
+  },
+  {
+   "section": "enrichment",
+   "title": "ملف الخطط الإثرائية لمادة لغتي (إعداد أ/ مسعودة صالح المنتشري)",
+   "path": "files/enrichment/enrichment-masouda.pdf",
+   "pages": 9,
+   "size": 701808,
+   "teacher": "مسعودة المنتشري"
+  },
+  {
+   "section": "enrichment",
+   "title": "الكراسة الإثرائية: لغتي — الصف الثالث الابتدائي (الفصل الدراسي الأول) — إعداد أ/ غريبة عبدة العقيلي",
+   "path": "files/enrichment/enrichment-workbook-lughati-grade3.pdf",
+   "pages": 33,
+   "size": 4498939,
    "teacher": "نجوى الشهراني"
   },
   {
@@ -625,6 +754,24 @@
    "منيره",
    "نجوى الشهراني",
    "ريم الشنبري"
+  ],
+  "enrichment": [
+   "نوف",
+   "ابتسام المجنوني",
+   "أسماء الحازمي",
+   "أسماء البارقي",
+   "كريمة عامر الصيعري",
+   "فايزة سعيد الصيعري",
+   "العنود آل فهاد",
+   "ريم الصبحي",
+   "ريم الشنبري",
+   "علياء الحربي",
+   "فاطمة الشهري",
+   "فاطمة عسيري",
+   "مسعودة المنتشري",
+   "نجوى الشهراني",
+   "نوير الحربي",
+   "Rawan Al-Juaid"
   ]
  }
 }
