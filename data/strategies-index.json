@@ -3,7 +3,7 @@
   {
    "name": "نوف",
    "slug": "nouf",
-   "photos": 27,
+   "photos": 31,
    "videos": 0,
    "cover": "assets/media/strategies/nouf/photo-01-sm.jpg"
   },
@@ -17,7 +17,7 @@
   {
    "name": "أسماء البارقي",
    "slug": "asmaa-bareqi",
-   "photos": 14,
+   "photos": 24,
    "videos": 0,
    "cover": "assets/media/strategies/asbaa/photo-01-sm.jpg"
   },
@@ -66,14 +66,14 @@
   {
    "name": "علياء الحربي",
    "slug": "alia",
-   "photos": 4,
-   "videos": 17,
+   "photos": 16,
+   "videos": 23,
    "cover": "https://drive.google.com/thumbnail?id=143e9FZdZLXTeMNMzZGt3nzSnyPixYyTw&sz=w640"
   },
   {
    "name": "فاطمة الشهري",
    "slug": "fatima-shehri",
-   "photos": 5,
+   "photos": 8,
    "videos": 6,
    "cover": "https://drive.google.com/thumbnail?id=1F09vIUN5eLQKhHwccaXiZHLsWMWEYHpY&sz=w640"
   },
@@ -94,7 +94,7 @@
   {
    "name": "منيره",
    "slug": "munira",
-   "photos": 9,
+   "photos": 12,
    "videos": 0,
    "cover": "https://drive.google.com/thumbnail?id=1PAyCJ7oHPaVOKMozfOqgUSBz-3Xxbhj4&sz=w640"
   },
@@ -108,9 +108,9 @@
   {
    "name": "ريم الشنبري",
    "slug": "reem-shanbari",
-   "photos": 0,
+   "photos": 8,
    "videos": 0,
-   "cover": null
+   "cover": "https://drive.google.com/thumbnail?id=1LxL2i_6JYA7aMwuz1RqF977TyrsDyHr6&sz=w640"
   }
  ]
 }

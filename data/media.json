@@ -465,12 +465,12 @@
   "type": "photo",
   "section": "strategies",
   "teacher": "نوف",
-  "title": "استراتيجية بطاقات التعلم التفاعلية — اختر الرقم",
+  "title": "استراتيجية بطاقات التعلم التفاعلية — دفاتر الطالبات",
   "full": "assets/media/strategies/nouf/photo-20.jpg",
   "sm": "assets/media/strategies/nouf/photo-20-sm.jpg",
   "w": 735,
-  "h": 1600,
-  "size": 22895
+  "h": 1598,
+  "size": 225319
  },
  {
   "type": "photo",
@@ -548,6 +548,54 @@
   "w": 588,
   "h": 1280,
   "size": 70164
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "استراتيجية التعلم باللعب — لعبة المتاهة",
+  "full": "assets/media/strategies/nouf/photo-28.jpg",
+  "sm": "assets/media/strategies/nouf/photo-28-sm.jpg",
+  "w": 1148,
+  "h": 1280,
+  "size": 86086,
+  "src_id": "1RRKrk0sZq9sn8u-p5FaQIgH8sIz0ftE7"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "نشاط «إتقان الزكاة» — مشاركات الطالبات",
+  "full": "assets/media/strategies/nouf/photo-29.jpg",
+  "sm": "assets/media/strategies/nouf/photo-29-sm.jpg",
+  "w": 588,
+  "h": 1280,
+  "size": 51585,
+  "src_id": "1S7ZmcNSQ2xaqLK8qWVyNWO0FbikRslVd"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "نشاط «حج بيت الله الحرام» — مشاركات الطالبات",
+  "full": "assets/media/strategies/nouf/photo-30.jpg",
+  "sm": "assets/media/strategies/nouf/photo-30-sm.jpg",
+  "w": 591,
+  "h": 1280,
+  "size": 64709,
+  "src_id": "1ai_3O5QIP5AyIyArf207g3zXgJ_EPd5K"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "نوف",
+  "title": "تجربة علمية — ملاحظة تغيّر لون الماء (سكر/ملح)",
+  "full": "assets/media/strategies/nouf/photo-31.jpg",
+  "sm": "assets/media/strategies/nouf/photo-31-sm.jpg",
+  "w": 735,
+  "h": 1598,
+  "size": 154543,
+  "src_id": "1aGrQBUmF2VXC5Z-hxwtk4XaXvBSABJ_y"
  },
  {
   "type": "photo",
@@ -2046,6 +2094,48 @@
  {
   "type": "photo",
   "section": "strategies",
+  "teacher": "فاطمة الشهري",
+  "title": "الأعداد والجمل العددية — منصة تحضيري (١)",
+  "drive": "1nqxLhdbNJX9Gvo8FAwOweVWfwIeLt5Wi"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "فاطمة الشهري",
+  "title": "الأعداد والجمل العددية — منصة تحضيري (٢)",
+  "drive": "1oEPBxksZrXgZsuqW9369KAkmzuGvGaZj"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "فاطمة الشهري",
+  "title": "الأعداد والجمل العددية — منصة تحضيري (٣)",
+  "drive": "147RZ9LkyNz2_E_x_PkVyvLD_B4R63bx5"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "السؤال الذهبي — أوراق عمل (١)",
+  "drive": "14hfjbNkVfUzrbc5v6btNupXk5kzw8bpc"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "السؤال الذهبي — أوراق عمل (٢)",
+  "drive": "1yXforDSVABrurlDXCiEVJliClArcYHW_"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "السؤال الذهبي — أوراق عمل (٣)",
+  "drive": "1hL_UTAyH_-TrjcIRZvRmUw_p2_qzGX-z"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
   "teacher": "فايزه",
   "title": "لوحة ١",
   "drive": "1wVsQ8f-vc28XxMbSqDcI5W7Z9JfrHBWs"
@@ -2286,15 +2376,15 @@
   "type": "photo",
   "section": "strategies",
   "teacher": "مسعودة",
-  "title": "لوحة ٨",
-  "drive": "1uIzgsz3VBZgi8QKudPfczEbx2e5sD2yl"
+  "title": "نشاط «بشرى حسن بالعقل» — مفردات ومثنى",
+  "drive": "115GtK1vB0dIOtLov33jTIr-7NMnrIo-P"
  },
  {
   "type": "photo",
   "section": "strategies",
   "teacher": "مسعودة",
-  "title": "لوحة ٩",
-  "drive": "1cqA1Wvy_Pjtmln81Chw1XqCTrCP_BPRN"
+  "title": "نشاط «أحبّتي الصغيرة» — رسم وتعبير",
+  "drive": "1XqSpo_IEan4agfniDGi0MFTH6NmR10hq"
  },
  {
   "type": "photo",
@@ -2358,6 +2448,27 @@
   "teacher": "منيره",
   "title": "لوحة ٩",
   "drive": "1WJkktBln-U6ONGPHUJWn3fiVKEkM8rNE"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "منيره",
+  "title": "عرض درس — الكلمات المنتهية بحروف المد (ألف/واو/ياء)",
+  "drive": "1x0IfN6mLXlpIfSgqdvqyZk3MUTdRxCxZ"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "منيره",
+  "title": "عرض درس «التربة» — الثاني الابتدائي",
+  "drive": "1aSxzGc4Hh6wD2wrBJUumEbIXXrsQXzR9"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "منيره",
+  "title": "عرض درس «التربة» — الثاني الابتدائي (٢)",
+  "drive": "1fJiIYyTGyR_oIkO3o-znW7Mf6S9Sp444"
  },
  {
   "type": "photo",
@@ -2633,6 +2744,126 @@
   "h": 1280
  },
  {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "نشاط قطار القيمة المنزلية — عرض على الشاشة",
+  "full": "assets/media/strategies/asbaa/photo-15.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-15-sm.jpg",
+  "w": 1206,
+  "h": 1612,
+  "size": 245731,
+  "src_id": "1CcaSpF0JIKCqbXUZg7XsaRueTDVRXEg7"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "مراجعة جدول الضرب ٣ — تقدّم خطوة عند الإجابة الصحيحة",
+  "full": "assets/media/strategies/asbaa/photo-16.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-16-sm.jpg",
+  "w": 1206,
+  "h": 618,
+  "size": 120548,
+  "src_id": "1zaHoJ3XHQDvkp6nlOGHCH49qYy_bo7SJ"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "استراتيجية البالون — اختر بالونك لاكتشاف الدرس",
+  "full": "assets/media/strategies/asbaa/photo-17.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-17-sm.jpg",
+  "w": 1206,
+  "h": 631,
+  "size": 77589,
+  "src_id": "1C1qz64DdK0M13ZqBFivmbl7bYCFC1o2Q"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "استراتيجية نصفه ونصفه الآخر — الضرب في ٢ و٤ و٥",
+  "full": "assets/media/strategies/asbaa/photo-18.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-18-sm.jpg",
+  "w": 1206,
+  "h": 651,
+  "size": 116054,
+  "src_id": "11EfZD5F2PX4eXdEczjD91tVsJ-fqlCG3"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "استراتيجية التصفح",
+  "full": "assets/media/strategies/asbaa/photo-19.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-19-sm.jpg",
+  "w": 1206,
+  "h": 669,
+  "size": 211978,
+  "src_id": "1mcx5S7Ul131pC8mxxw8Q2hCBVLFfGx1g"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "استراتيجية المفاهيم الإلكترونية — أتحقق: جدول ضرب ٢",
+  "full": "assets/media/strategies/asbaa/photo-20.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-20-sm.jpg",
+  "w": 1206,
+  "h": 1358,
+  "size": 502828,
+  "src_id": "1y8Y-lv4eNxXHvkNYyUHBGfpjaWTOIAf7"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "استراتيجية اكتشف الخطأ",
+  "full": "assets/media/strategies/asbaa/photo-21.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-21-sm.jpg",
+  "w": 1206,
+  "h": 587,
+  "size": 183967,
+  "src_id": "1CzSa8cpaeuoEhU7VkdL63WlootT4LgHH"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "تذكرة دخول — مراجعة جدول الضرب في ٤",
+  "full": "assets/media/strategies/asbaa/photo-22.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-22-sm.jpg",
+  "w": 1206,
+  "h": 625,
+  "size": 86734,
+  "src_id": "1IZK7bxPwvTDZzEOKGLGkKktcrl6yi4_h"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "أتحقق — إيجاد نصف البيضة الآخر (جدول الضرب)",
+  "full": "assets/media/strategies/asbaa/photo-23.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-23-sm.jpg",
+  "w": 1206,
+  "h": 600,
+  "size": 83546,
+  "src_id": "1o5lgiyAnbmLxoyuIGFv9L0sMWU9o6OAT"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أسماء البارقي",
+  "title": "بطاقات أرقام الطالبات (١–٤)",
+  "full": "assets/media/strategies/asbaa/photo-24.jpg",
+  "sm": "assets/media/strategies/asbaa/photo-24-sm.jpg",
+  "w": 1206,
+  "h": 677,
+  "size": 115367,
+  "src_id": "1ut_rcy3kHfX9Pv5Uc2Omc9HPB_hZ2mY3"
+ },
+ {
   "full": "assets/media/enrichment/photo-01.jpg",
   "w": 1024,
   "h": 1536,
@@ -2721,5 +2952,178 @@
   "type": "photo",
   "teacher": "علياء الحربي",
   "title": "ورقة عمل الرياضيات — الصف الخامس الابتدائي (إعداد أ/ سعاد الغامدي) — ٨"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ريم الشنبري",
+  "title": "التقويم التشخيصي — الألف الممدودة والمقصورة",
+  "drive": "1LxL2i_6JYA7aMwuz1RqF977TyrsDyHr6"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ريم الشنبري",
+  "title": "التمييز بين الألف الممدودة والمقصورة — عرض",
+  "drive": "1vwlwMjgWHktz4D0WIezgehdbc86IenSf"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ريم الشنبري",
+  "title": "تقويم تكويني — الألف الممدودة والمقصورة",
+  "drive": "1xcNuEOuhsEOm7VmLea0X7ua1nCZEwxvy"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ريم الشنبري",
+  "title": "استراتيجية «فكّر» — ماذا لو كانت الجذور ضعيفة؟",
+  "drive": "1oUn_PGMQXBV2xu2PTwkG6RkSsGHnk8Px"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ريم الشنبري",
+  "title": "خريطة شبه الجزيرة العربية — الإنتاج الزراعي",
+  "drive": "1KF0x5bG9TrN87lJgC7VUHUJ9ROwdpfD8"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ريم الشنبري",
+  "title": "استراتيجية «أفكّر» — أساليب النص",
+  "drive": "1vcViVJeBaZj__zhMTQxrCgRcCHupJa4s"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ريم الشنبري",
+  "title": "ماذا سيحدث لو أن العالم خالي من الأشجار؟",
+  "drive": "14-MKMTwKilxGQNcCqs86-WXUfBLqZcSx"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "ريم الشنبري",
+  "title": "استراتيجية فكّر زاوج شارك — اقترح عنوانًا آخر للدرس",
+  "drive": "1WmjOOi4GSSKLYe51b52xtMPBB6UKNrrc"
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "السؤال الذهبي",
+  "embed": "https://drive.google.com/file/d/19QLBElaMrm0l869TiT8SybJ-Noc4B24w/preview",
+  "src_id": "19QLBElaMrm0l869TiT8SybJ-Noc4B24w",
+  "size": 2174756
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "اتجهي مع الإجابة الصحيحة",
+  "embed": "https://drive.google.com/file/d/1wgvKqWg676j16exgj3brtiY6nxCX4znb/preview",
+  "src_id": "1wgvKqWg676j16exgj3brtiY6nxCX4znb",
+  "size": 1478918
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "نشاط ماكينة الألعاب",
+  "embed": "https://drive.google.com/file/d/1V2ww_YTs-sDXI91Jwvrl1pnpmNDoBKPT/preview",
+  "src_id": "1V2ww_YTs-sDXI91Jwvrl1pnpmNDoBKPT",
+  "size": 6684749
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "التعلم باللعب",
+  "embed": "https://drive.google.com/file/d/1iVk15r_I6uF_Y6C2Twj6sMGrzyhKxuQ8/preview",
+  "src_id": "1iVk15r_I6uF_Y6C2Twj6sMGrzyhKxuQ8",
+  "size": 8291708
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "نشاط البالونات",
+  "embed": "https://drive.google.com/file/d/1elJgO2jJIkYOk6yQmhw4-C2kZOPk55-F/preview",
+  "src_id": "1elJgO2jJIkYOk6yQmhw4-C2kZOPk55-F",
+  "size": 120185470
+ },
+ {
+  "type": "video",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "مقاطع مصورة — الكشط",
+  "embed": "https://drive.google.com/file/d/1HqFyxT54koFqTMvJvESIEqpDCu2focr4/preview",
+  "src_id": "1HqFyxT54koFqTMvJvESIEqpDCu2focr4",
+  "size": 174420244
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "جدار النوافذ — اختاري سؤالًا وأجيبي",
+  "drive": "12KY4kMSRs6ZOpYHwOqQEtM777MFHSHog"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "السؤال الخامس — قطع النقود الورقية",
+  "drive": "11HBLn31yFdQPTne0LNOQyKE3BezM9deD"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "استراتيجية اتجهي مع الإجابة — عرض",
+  "drive": "1NY-7E9PRE2hlkVn11lTd0IEvWPRoYw-f"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "استراتيجية لوح الرسائل — توصيل الرسائل للطالبات",
+  "drive": "1wXodugCxVITZhbV0tiocfq0QLRqPfMZ0"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "اختاري مع سالتي تكهنات … وأجيبي",
+  "drive": "1vlV3M-8HiL64Oody8liPBUHKzAHyDvgV"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "السؤال الذهبي — مسائل مهارات التفكير العليا (عرض)",
+  "drive": "1OyknRlzM8jnhULJ_zHKXCt19LNC0bgDf"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "السؤال الذهبي — لوحة الدرس",
+  "drive": "1R_A_yavxbyVY2TnS9Adx3ewD3yAbKQge"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "السؤال الذهبي — عرض المسائل على السبورة",
+  "drive": "1Il3oizzGiW7AsIjztxzScgCc01OcWxKc"
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "علياء الحربي",
+  "title": "نشاط لاصفي تطبيق القسمة باستعمال النماذج — خامس",
+  "drive": "1G7AQupRszonvqK1SPgKsalNY6IVLByay"
  }
 ]
