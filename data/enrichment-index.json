@@ -1,0 +1,126 @@
+{
+ "teachers": [
+  {
+   "name": "Rawan Al-Juaid",
+   "slug": "rawan-al-juaid",
+   "files": 0,
+   "photos": 1,
+   "cover": "assets/media/enrichment/photo-01-sm.jpg"
+  },
+  {
+   "name": "كريمة عامر الصيعري",
+   "slug": "karima-saeeri",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/karima-saeeri.jpg"
+  },
+  {
+   "name": "ابتسام المجنوني",
+   "slug": "ibtisam-majnouni",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/ibtisam-majnouni.jpg"
+  },
+  {
+   "name": "أسماء البارقي",
+   "slug": "asmaa-bareqi",
+   "files": 0,
+   "photos": 0,
+   "cover": null
+  },
+  {
+   "name": "أسماء الحازمي",
+   "slug": "asmaa-hazmi",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/asmaa-hazmi.jpg"
+  },
+  {
+   "name": "العنود آل فهاد",
+   "slug": "alanoud-alfahad",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/alanoud-alfahad.jpg"
+  },
+  {
+   "name": "ريم الشنبري",
+   "slug": "reem-shanbari",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/reem-shanbari.jpg"
+  },
+  {
+   "name": "ريم الصبحي",
+   "slug": "reem-sabhi",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/reem-sabhi.jpg"
+  },
+  {
+   "name": "علياء الحربي",
+   "slug": "olia-harbi",
+   "files": 1,
+   "photos": 8,
+   "cover": "assets/media/enrichment/photo-02-sm.jpg"
+  },
+  {
+   "name": "فاطمة عسيري",
+   "slug": "fatma-aseeri",
+   "files": 2,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/fatma-aseeri.jpg"
+  },
+  {
+   "name": "فاطمة الشهري",
+   "slug": "fatma-shehri",
+   "files": 3,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/fatma-shehri.jpg"
+  },
+  {
+   "name": "فايزة سعيد الصيعري",
+   "slug": "faiza",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/faiza.jpg"
+  },
+  {
+   "name": "ماجدة",
+   "slug": "majda",
+   "files": 0,
+   "photos": 0,
+   "cover": null,
+   "note": "الملف الموجود في المجلد (خطة علاجية) منشور ضمن قسم الخطط العلاجية للفترة الأولى 1448هـ.",
+   "link": "../remedial/",
+   "linkLabel": "عرض الخطط العلاجية"
+  },
+  {
+   "name": "مسعودة المنتشري",
+   "slug": "masouda",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/masouda.jpg"
+  },
+  {
+   "name": "نجوى الشهراني",
+   "slug": "najwa-shahrani",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/najwa-shahrani.jpg"
+  },
+  {
+   "name": "نوف",
+   "slug": "nouf",
+   "files": 1,
+   "photos": 0,
+   "cover": "assets/media/enrichment/covers/nouf.jpg"
+  },
+  {
+   "name": "نوير الحربي",
+   "slug": "nuwair-harbi",
+   "files": 0,
+   "photos": 0,
+   "cover": null
+  }
+ ]
+}

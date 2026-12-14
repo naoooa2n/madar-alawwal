@@ -110,10 +110,14 @@
           tp.length ? `<div class="gallery">${tp.map((p) => photoBtn(p, idxOf(p))).join("")}</div>` : "",
           tf.length ? `<div class="files">${tf.map(fileItem).join("")}</div>` : "",
         ].filter(Boolean).join("");
-        const ttl = ONLY ? "الصور" : `المعلمة: ${t}`;
+        const ttl = ONLY
+          ? (SECTION === "enrichment"
+              ? (tp.length && tf.length ? `ملفات وصور المعلمة: ${t}` : tp.length ? `صور المعلمة: ${t}` : `ملفات المعلمة: ${t}`)
+              : (tp.length && tf.length ? `ملفات وصور المعلمة: ${t}` : tp.length ? "الصور" : `ملفات المعلمة: ${t}`))
+          : `المعلمة: ${t}`;
         out.push(inner
-          ? block(ONLY && !tp.length ? `ملفات المعلمة: ${t}` : ttl, tp.length + tf.length, inner)
-          : block(ONLY ? "الصور" : `المعلمة: ${t}`, 0,
+          ? block(ttl, tp.length + tf.length, inner)
+          : block(ONLY ? (SECTION === "enrichment" ? `المعلمة: ${t}` : "الصور") : `المعلمة: ${t}`, 0,
               `<p class="pending">لم تُرفع ملفات هذه المعلمة بعد — المجلد موجود لكنه فارغ حتى الآن.</p>`));
       }
     } else {
@@ -166,32 +170,60 @@
   }
 
   /* ============ فهرس المجلدات: بطاقة لكل معلمة ============ */
-  function renderIndex() {
+  const AR = "٠١٢٣٤٥٦٧٨٩";
+  const ar = (n) => String(n).replace(/\d/g, (d) => AR[+d]);
+  const INDEX_CFG = {
+    strategies: {
+      src: "data/strategies-index.json",
+      title: "مجلدات المعلمات",
+      hint: "اختاري المعلمة لعرض استراتيجياتها وصورها ومقاطعها.",
+      heading: (name) => `استراتيجيات التدريس — ${name}`,
+      meta: (t) => {
+        const n = t.photos + t.videos;
+        return n
+          ? `${t.photos ? ar(t.photos) + " صورة" : ""}${t.photos && t.videos ? " · " : ""}${t.videos ? ar(t.videos) + " مقطعًا" : ""}`
+          : "لم تُرفع ملفات بعد";
+      },
+      empty: () => true,
+    },
+    enrichment: {
+      src: "data/enrichment-index.json",
+      title: "مجلدات المعلمات",
+      hint: "اختاري المعلمة لعرض خططها الإثرائية وأوراق عملها وصورها.",
+      heading: (name) => `الخطط الإثرائية 1448هـ — ${name}`,
+      meta: (t) => {
+        const n = (t.files || 0) + (t.photos || 0);
+        if (!n) return "لم تُرفع ملفات بعد";
+        const parts = [];
+        if (t.files) parts.push(`${ar(t.files)} ${t.files > 10 ? "ملفًا" : t.files > 2 ? "ملفات" : "ملف"}`);
+        if (t.photos) parts.push(`${ar(t.photos)} ${t.photos > 10 ? "صورة" : t.photos > 2 ? "صور" : "صورة"}`);
+        return parts.join(" · ");
+      },
+      empty: (t) => !((t.files || 0) + (t.photos || 0)),
+    },
+  };
+
+  function renderIndex(cfg) {
     const host = $("#section-content");
-    getJSON("data/strategies-index.json").then((idx) => {
+    getJSON(cfg.src).then((idx) => {
       if (!idx || !idx.teachers) {
         host.innerHTML = `<div class="notice">تعذّر تحميل فهرس المعلمات.</div>`;
         return;
       }
-      const AR = "٠١٢٣٤٥٦٧٨٩";
-      const ar = (n) => String(n).replace(/\d/g, (d) => AR[+d]);
       const cards = idx.teachers.map((t) => {
+        const n = cfg.empty(t) ? 0 : 1;
         const href = `teacher/?t=${encodeURIComponent(t.slug)}`;
-        const n = t.photos + t.videos;
-        const meta = n
-          ? `${t.photos ? ar(t.photos) + " صورة" : ""}${t.photos && t.videos ? " · " : ""}${t.videos ? ar(t.videos) + " مقطعًا" : ""}`
-          : "لم تُرفع ملفات بعد";
         const img = t.cover
           ? `<img src="${t.cover.startsWith("http") ? esc(t.cover) : url(t.cover)}" alt="" loading="lazy" decoding="async">`
           : `<span class="fd-empty" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6l2 2h10v10H3z"/><path d="M12 12v4M10 14h4"/></svg></span>`;
         return `<a class="folder-card${n ? "" : " is-empty"}" href="${href}">
           <span class="fd-thumb">${img}</span>
-          <span class="fd-body"><h3>${esc(t.name)}</h3><small>${meta}</small></span>
+          <span class="fd-body"><h3>${esc(t.name)}</h3><small>${cfg.meta(t)}</small></span>
           <span class="fd-go" aria-hidden="true">←</span></a>`;
       }).join("");
       host.innerHTML = `<section class="block">
-        <h2 class="block-title">مجلدات المعلمات <span class="count">${ar(idx.teachers.length)}</span></h2>
-        <p class="folders-hint">اختاري المعلمة لعرض استراتيجياتها وصورها ومقاطعها.</p>
+        <h2 class="block-title">${esc(cfg.title)} <span class="count">${ar(idx.teachers.length)}</span></h2>
+        <p class="folders-hint">${esc(cfg.hint)}</p>
         <div class="folders">${cards}</div></section>`;
     });
   }
@@ -229,9 +261,10 @@
       return;
     }
     /* صفحة معلمة: نحوّل ?t=<slug> إلى اسم المعلمة */
-    if (SECTION === "strategies" && body.dataset.teacherSlug === "true") {
+    const cfg = INDEX_CFG[SECTION];
+    if (cfg && body.dataset.teacherSlug === "true") {
       const slug = new URLSearchParams(location.search).get("t") || "";
-      const idx = await getJSON("data/strategies-index.json");
+      const idx = await getJSON(cfg.src);
       const t = ((idx && idx.teachers) || []).find((x) => x.slug === slug);
       if (!t) {
         $("#section-content").innerHTML = `<div class="notice">لم نجد هذه المعلمة. <a href="../">عودة إلى المجلدات</a></div>`;
@@ -239,11 +272,16 @@
       }
       body.dataset.teacher = t.name;
       const h1 = document.querySelector(".page-head h1");
-      if (h1) h1.textContent = `استراتيجيات التدريس — ${t.name}`;
+      if (h1) h1.textContent = cfg.heading(t.name);
+      /* معلمة مجلدها في Drive يحتوي ملفًا منشورًا في قسم آخر (غير مكرر) */
+      if (t.note) {
+        $("#section-content").innerHTML = `<div class="notice">${esc(t.note)}${t.link ? ` <a href="${esc(t.link)}">${esc(t.linkLabel || "عرض")}</a>` : ""}</div>`;
+        return;
+      }
     }
 
     if (SECTION === "all") renderArchive(files.files, files.sections);
-    else if (SECTION === "strategies" && !body.dataset.teacher) renderIndex();
+    else if (cfg && !body.dataset.teacher) renderIndex(cfg);
     else renderSection(files.files, media || [], (files.teachers || {})[SECTION] || []);
   }
   document.addEventListener("DOMContentLoaded", init);
