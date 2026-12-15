@@ -747,6 +747,14 @@
    "path": "files/strategies/ijaada-presentation.pdf",
    "pages": 32,
    "size": 6411494
+  },
+  {
+   "section": "enrichment",
+   "title": "الخطة الإثرائية: لغتي — الصف الثالث الابتدائي (إعداد أ/ ماجدة المهداوي)",
+   "path": "files/enrichment/enrichment-majda-lughati-grade3.pdf",
+   "pages": 3,
+   "size": 1796045,
+   "teacher": "ماجدة"
   }
  ],
  "teachers": {
@@ -806,7 +814,8 @@
    "مسعودة المنتشري",
    "نجوى الشهراني",
    "نوير الحربي",
-   "Rawan Al-Juaid"
+   "Rawan Al-Juaid",
+   "ماجدة"
   ]
  }
 }
