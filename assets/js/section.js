@@ -97,27 +97,29 @@
     };
     const idxOf = (p) => allPhotos.indexOf(p);
     const fs = PHOTOS_ONLY ? [] : files.filter((f) => f.section === SECTION);
-    const grouped = fs.some((f) => f.teacher) || allPhotos.some((p) => p.teacher) || teachers.length;
+    const groupField = SECTION === "digital" ? "category" : "teacher";
+    const groupName = (item) => item[groupField] || (groupField === "category" ? "شواهد المهارات الرقمية" : "بدون اسم معلمة");
+    const grouped = fs.some((f) => f.teacher) || allPhotos.some((p) => p[groupField]) || teachers.length;
 
     if (grouped) {
       const names = [...new Set([...teachers,
-        ...fs.map((f) => f.teacher || "بدون اسم معلمة"),
-        ...allPhotos.map((p) => p.teacher || "بدون اسم معلمة")])];
+        ...fs.map((f) => groupName(f)),
+        ...allPhotos.map((p) => groupName(p))])];
       for (const t of names) {
-        const tp = allPhotos.filter((p) => (p.teacher || "بدون اسم معلمة") === t);
-        const tf = fs.filter((f) => (f.teacher || "بدون اسم معلمة") === t);
+        const tp = allPhotos.filter((p) => groupName(p) === t);
+        const tf = fs.filter((f) => groupName(f) === t);
         const inner = [
           tp.length ? `<div class="gallery">${tp.map((p) => photoBtn(p, idxOf(p))).join("")}</div>` : "",
           tf.length ? `<div class="files">${tf.map(fileItem).join("")}</div>` : "",
         ].filter(Boolean).join("");
-        const ttl = ONLY
+        const ttl = groupField === "category" ? t : ONLY
           ? (SECTION === "enrichment"
               ? (tp.length && tf.length ? `ملفات وصور المعلمة: ${t}` : tp.length ? `صور المعلمة: ${t}` : `ملفات المعلمة: ${t}`)
               : (tp.length && tf.length ? `ملفات وصور المعلمة: ${t}` : tp.length ? "الصور" : `ملفات المعلمة: ${t}`))
           : `المعلمة: ${t}`;
         out.push(inner
           ? block(ttl, tp.length + tf.length, inner)
-          : block(ONLY ? (SECTION === "enrichment" ? `المعلمة: ${t}` : "الصور") : `المعلمة: ${t}`, 0,
+          : block(ONLY ? (SECTION === "enrichment" ? `المعلمة: ${t}` : "الصور") : (groupField === "category" ? t : `المعلمة: ${t}`), 0,
               `<p class="pending">لم تُرفع ملفات هذه المعلمة بعد — المجلد موجود لكنه فارغ حتى الآن.</p>`));
       }
     } else {
