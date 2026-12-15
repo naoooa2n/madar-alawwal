@@ -97,7 +97,7 @@
     };
     const idxOf = (p) => allPhotos.indexOf(p);
     const fs = PHOTOS_ONLY ? [] : files.filter((f) => f.section === SECTION);
-    const groupField = SECTION === "digital" ? "category" : "teacher";
+    const groupField = SECTION === "platform-thanks" ? "category" : "teacher";
     const groupName = (item) => item[groupField] || (groupField === "category" ? "شواهد المهارات الرقمية" : "بدون اسم معلمة");
     const grouped = fs.some((f) => f.teacher) || allPhotos.some((p) => p[groupField]) || teachers.length;
 
