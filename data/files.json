@@ -1,829 +1,851 @@
 {
- "sections": {
-  "indicators": "مؤشرات مدرستي",
-  "plc": "المجتمعات المهنية",
-  "plans": "الخطط والسجلات",
-  "dispatch": "التفويج والانصراف",
-  "gifted": "الموهوبين",
-  "digital": "المهارات الرقمية",
-  "facilities": "الفصول والمعامل",
-  "strategies": "استراتيجيات التدريس",
-  "equity": "تكافؤ فرص التعلم",
-  "remedial": "الخطط العلاجية للفترة الأولى 1448هـ",
-  "analysis": "تحليل نتائج اختبارات الفترة الأولى ١٤٤٨هـ",
-  "enrichment": "الخطط الإثرائية 1448هـ"
- },
- "files": [
-  {
-   "section": "indicators",
-   "title": "تقرير مؤشرات منصة مدرستي (13 أكتوبر 2026)",
-   "path": "files/indicators/madrasti-indicators-2026-10-13.pdf",
-   "pages": 1,
-   "size": 175867
-  },
-  {
-   "section": "plc",
-   "title": "المجتمعات المهنية: الإنجليزي 1448هـ",
-   "path": "files/plc/plc-english-1448.pdf",
-   "pages": 31,
-   "size": 1781677
-  },
-  {
-   "section": "plc",
-   "title": "المجتمعات المهنية: الصف الثالث (لغتي) 1448هـ",
-   "path": "files/plc/plc-grade3-1448.pdf",
-   "pages": 50,
-   "size": 1417380
-  },
-  {
-   "section": "plc",
-   "title": "المجتمعات المهنية: العلوم 1448هـ",
-   "path": "files/plc/plc-science-1448.pdf",
-   "pages": 39,
-   "size": 882451
-  },
-  {
-   "section": "plans",
-   "title": "خطة تعزيز العمل التعاوني 1447هـ",
-   "path": "files/plans/cooperative-work-plan-1447.pdf",
-   "pages": 9,
-   "size": 1324103
-  },
-  {
-   "section": "plans",
-   "title": "خطة متابعة السلوك الوظيفي 1447هـ",
-   "path": "files/plans/job-conduct-plan-1447.pdf",
-   "pages": 4,
-   "size": 912551
-  },
-  {
-   "section": "plans",
-   "title": "سجل متابعة السلوك الوظيفي 1447هـ",
-   "path": "files/plans/job-conduct-log-1447.pdf",
-   "pages": 8,
-   "size": 1244515
-  },
-  {
-   "section": "dispatch",
-   "title": "نموذج وسيلة الانصراف والمفوضين بالاستلام",
-   "path": "files/dispatch/dismissal-delegates-form.pdf",
-   "pages": 1,
-   "size": 212316
-  },
-  {
-   "section": "gifted",
-   "title": "سجل منسقة الموهوبات 1447هـ",
-   "path": "files/gifted/gifted-coordinator-register-1447.pdf",
-   "pages": 65,
-   "size": 10122857
-  },
-  {
-   "section": "gifted",
-   "title": "تقرير: إعلان وإذاعة عن الكشف عن الموهوبين",
-   "path": "files/gifted/report-gifted-announcement-broadcast.pdf",
-   "pages": 2,
-   "size": 412472
-  },
-  {
-   "section": "gifted",
-   "title": "تقرير: إعلان عن الكشف عن الموهوبين",
-   "path": "files/gifted/report-gifted-announcement.pdf",
-   "pages": 2,
-   "size": 367910
-  },
-  {
-   "section": "gifted",
-   "title": "تقرير: ورشة «كيف أستمتع بموهبتي»",
-   "path": "files/gifted/report-enjoy-my-talent-workshop.pdf",
-   "pages": 2,
-   "size": 303515
-  },
-  {
-   "section": "gifted",
-   "title": "تقرير: تدريبات الكشف عن الموهوبين",
-   "path": "files/gifted/report-gifted-detection-training.pdf",
-   "pages": 2,
-   "size": 334828
-  },
-  {
-   "section": "gifted",
-   "title": "تقرير: إذاعة وإعلان مسابقة سافي للتعلم باللعب",
-   "path": "files/gifted/report-savvy-competition.pdf",
-   "pages": 1,
-   "size": 518062
-  },
-  {
-   "section": "gifted",
-   "title": "تقرير: إذاعة وإعلان مسابقة بيبراس للمعلوماتية",
-   "path": "files/gifted/report-bebras-competition.pdf",
-   "pages": 2,
-   "size": 494252
-  },
-  {
-   "section": "strategies",
-   "title": "استراتيجية القطار السريع",
-   "path": "files/strategies/strategy-fast-train.pdf",
-   "pages": 1,
-   "size": 560330
-  },
-  {
-   "section": "strategies",
-   "title": "استراتيجية التصور الذهني",
-   "path": "files/strategies/strategy-mental-imagery.pdf",
-   "pages": 1,
-   "size": 719669
-  },
-  {
-   "section": "strategies",
-   "title": "استراتيجية التعلم باللعب",
-   "path": "files/strategies/strategy-learning-through-play.pdf",
-   "pages": 1,
-   "size": 688865
-  },
-  {
-   "section": "strategies",
-   "title": "استراتيجية الحواس المتعددة",
-   "path": "files/strategies/strategy-multiple-senses.pdf",
-   "pages": 1,
-   "size": 734602
-  },
-  {
-   "section": "remedial",
-   "title": "الخطة العلاجية: اللغة الإنجليزية — الصف الثالث (We Can 3 — الوحدات 1–6)",
-   "path": "files/remedial/remedial-english-grade3-we-can-3.pdf",
-   "pages": 15,
-   "size": 1128860,
-   "teacher": "Rawan Al-Juaid"
-  },
-  {
-   "section": "remedial",
-   "title": "الخطة العلاجية: اللغة الإنجليزية — الصف السادس (Top Goal 3 — الوحدات 1–4)",
-   "path": "files/remedial/remedial-english-grade6-top-goal-3.pdf",
-   "pages": 11,
-   "size": 665612,
-   "teacher": "Rawan Al-Juaid"
-  },
-  {
-   "section": "remedial",
-   "title": "برنامج الخطط العلاجية: اللغة الإنجليزية — الفصل الدراسي الأول",
-   "path": "files/remedial/remedial-english-term1.pdf",
-   "pages": 10,
-   "size": 901180,
-   "teacher": "أ.كريمة الصيعري"
-  },
-  {
-   "section": "remedial",
-   "title": "ملف الخطط العلاجية والإثرائية: اللغة الإنجليزية — الصف الخامس الابتدائي",
-   "path": "files/remedial/remedial-english-grade5.pdf",
-   "pages": 15,
-   "size": 3660560,
-   "teacher": "أ.كريمة الصيعري"
-  },
-  {
-   "section": "remedial",
-   "title": "الخطة العلاجية لمعالجة أخطاء الطالبات — الصف السادس الابتدائي (بناءً على تحليل نتائج الاختبار التشخيصي)",
-   "path": "files/remedial/remedial-grade6-language-errors.pdf",
-   "pages": 2,
-   "size": 154992,
-   "teacher": "ابتسام المجنوني"
-  },
-  {
-   "title": "ملف الفاقد التعليمي: لغتي — الصف الرابع الابتدائي 1448هـ (الخطة العلاجية والإثرائية ورعاية المتفوقات)",
-   "path": "files/remedial/remedial-lughati-grade4-learning-loss.pdf",
-   "section": "remedial",
-   "teacher": "نوير الحربي",
-   "pages": 23,
-   "size": 1464038
-  },
-  {
-   "section": "remedial",
-   "title": "البرنامج العلاجي لمهارات القراءة — الصف الثاني الابتدائي",
-   "path": "files/remedial/remedial-reading-grade2.pdf",
-   "pages": 6,
-   "size": 1668510,
-   "teacher": "ريم الشنبري"
-  },
-  {
-   "section": "remedial",
-   "title": "تقرير الخطة العلاجية: لغتي — الصف 2/2 بنين (ريم الشنبري، 19-11-2026)",
-   "path": "files/remedial/remedial-report-lughati-grade2.pdf",
-   "pages": 4,
-   "size": 1845363,
-   "teacher": "ريم الشنبري"
-  },
-  {
-   "section": "remedial",
-   "title": "الخطة العلاجية: لغتي — الصف الثالث الابتدائي (إعداد: ريم الصبحي)",
-   "path": "files/remedial/remedial-lughati-grade3.pdf",
-   "pages": 10,
-   "size": 3832737,
-   "teacher": "ريم الصبحي"
-  },
-  {
-   "section": "remedial",
-   "title": "الخطة العلاجية والإثرائية: الرياضيات — الصف الأول الابتدائي 1448هـ (علياء الحربي)",
-   "path": "files/remedial/remedial-math-grade1-1448.pdf",
-   "pages": 52,
-   "size": 6323160,
-   "teacher": "علياء الحربي"
-  },
-  {
-   "section": "remedial",
-   "title": "الخطة العلاجية: الرياضيات — الصف الخامس الابتدائي، الفصل الدراسي الأول (علياء الحربي)",
-   "path": "files/remedial/remedial-math-grade5.pdf",
-   "pages": 32,
-   "size": 3481711,
-   "teacher": "علياء الحربي"
-  },
-  {
-   "section": "remedial",
-   "title": "البرامج العلاجية لرياضيات الصفوف العليا (مهارات الحد الأدنى) — الصف الرابع الابتدائي، الفصل الدراسي الأول",
-   "path": "files/remedial/remedial-math-grade4-minimum-skills.pdf",
-   "pages": 13,
-   "size": 2882557,
-   "teacher": "فاطمة الشهري"
-  },
-  {
-   "section": "remedial",
-   "title": "تقرير الخطة العلاجية: الرياضيات — الصف الرابع (فاطمة الشهري، 25-10-2026)",
-   "path": "files/remedial/remedial-report-math-grade4.pdf",
-   "pages": 2,
-   "size": 598681,
-   "teacher": "فاطمة الشهري"
-  },
-  {
-   "section": "remedial",
-   "title": "الخطة العلاجية لتحسين القراءة والكتابة — الصف الثالث الابتدائي",
-   "path": "files/remedial/remedial-reading-writing-grade3.pdf",
-   "pages": 37,
-   "size": 2694612,
-   "teacher": "ماجدة"
-  },
-  {
-   "section": "remedial",
-   "title": "الخطة العلاجية: لغتي — حروف الوحدة الأولى «أسرتي» (أول ابتدائي)",
-   "path": "files/remedial/remedial-lughati-grade1-letters.pdf",
-   "pages": 18,
-   "size": 1873019,
-   "teacher": "مسعودة"
-  },
-  {
-   "section": "remedial",
-   "title": "الخطة العلاجية: لغتي — الصف الثالث الابتدائي",
-   "path": "files/remedial/remedial-lughati-grade3-rd.pdf",
-   "pages": 17,
-   "size": 996726,
-   "teacher": "نجوى الشهراني"
-  },
-  {
-   "section": "enrichment",
-   "title": "الخطة الإثرائية: اللغة العربية (لغتي) — الصف الثالث الابتدائي 1448هـ",
-   "path": "files/enrichment/enrichment-lughati-grade3-nouf.pdf",
-   "pages": 12,
-   "size": 2400802,
-   "teacher": "نوف"
-  },
-  {
-   "section": "enrichment",
-   "title": "الخطة الإثرائية: لغتي — الصف السادس الابتدائي",
-   "path": "files/enrichment/enrichment-lughati-grade6-ibtisam.pdf",
-   "pages": 8,
-   "size": 5661783,
-   "teacher": "ابتسام المجنوني"
-  },
-  {
-   "section": "enrichment",
-   "title": "ملف الخطط الإثرائية: الرياضيات — الصف السادس الابتدائي 1447هـ",
-   "path": "files/enrichment/enrichment-math-grade6-asma.pdf",
-   "pages": 36,
-   "size": 4860124,
-   "teacher": "أسماء الحازمي"
-  },
-  {
-   "section": "enrichment",
-   "title": "الخطة الإثرائية: اللغة الإنجليزية — الفصل الدراسي الأول 1448هـ (إعداد أ/ كريمة عامر الصيعري)",
-   "path": "files/enrichment/enrichment-english-karima.pdf",
-   "pages": 3,
-   "size": 1842702,
-   "teacher": "كريمة عامر الصيعري"
-  },
-  {
-   "section": "enrichment",
-   "title": "ملف الإثراء: خطط وأنشطة إثرائية (إعداد أ/ فايزة سعيد الصيعري)",
-   "path": "files/enrichment/enrichment-faiza.pdf",
-   "pages": 59,
-   "size": 11425431,
-   "teacher": "فايزة سعيد الصيعري"
-  },
-  {
-   "section": "enrichment",
-   "title": "أوراق عمل إثرائية: اللغة الإنجليزية — الصفوف الأولية (قراءة وكتابة ومفردات)",
-   "path": "files/enrichment/enrichment-english-worksheets-alanoud.pdf",
-   "pages": 4,
-   "size": 1472108,
-   "teacher": "العنود آل فهاد"
-  },
-  {
-   "section": "enrichment",
-   "title": "ملف الخطط الإثرائية: لغتي — الصف الثاني الابتدائي 1448هـ",
-   "path": "files/enrichment/enrichment-lughati-grade2-reem-sabhi.pdf",
-   "pages": 12,
-   "size": 309492,
-   "teacher": "ريم الصبحي"
-  },
-  {
-   "section": "enrichment",
-   "title": "الخطة الإثرائية: لغتي — الصف الثاني الابتدائي (٢/ بنين)",
-   "path": "files/enrichment/enrichment-lughati-grade2-reem-shanbari.pdf",
-   "pages": 5,
-   "size": 3683541,
-   "teacher": "ريم الشنبري"
-  },
-  {
-   "section": "enrichment",
-   "title": "الخطة الإثرائية: الرياضيات — الصف الخامس الابتدائي",
-   "path": "files/enrichment/enrichment-math-grade5-olia.pdf",
-   "pages": 7,
-   "size": 3943989,
-   "teacher": "علياء الحربي"
-  },
-  {
-   "section": "enrichment",
-   "title": "الخطة الإثرائية: الرياضيات — الصف الرابع الابتدائي",
-   "path": "files/enrichment/enrichment-math-grade4-fatma-shehri.pdf",
-   "pages": 4,
-   "size": 2172618,
-   "teacher": "فاطمة الشهري"
-  },
-  {
-   "section": "enrichment",
-   "title": "ورقة عمل الرياضيات — اختبار الفترة الأولى 1448هـ (الصف الخامس)",
-   "path": "files/enrichment/enrichment-worksheet-math.pdf",
-   "pages": 3,
-   "size": 1220727,
-   "teacher": "فاطمة الشهري"
-  },
-  {
-   "section": "enrichment",
-   "title": "ورقة عمل الرياضيات — اختبار الفترة الأولى 1448هـ (الصف الخامس) — مع الإجابات النموذجية",
-   "path": "files/enrichment/enrichment-worksheet-math-answers.pdf",
-   "pages": 4,
-   "size": 1420908,
-   "teacher": "فاطمة الشهري"
-  },
-  {
-   "section": "enrichment",
-   "title": "خطة إثرائية: لغتي — الصف الأول والثاني الابتدائي 1447هـ — نص «نظافة الأسنان» (إعداد أ/ منيرة العمري)",
-   "path": "files/enrichment/enrichment-lughati-grade1-2-fatma-asiri-teeth.pdf",
-   "pages": 3,
-   "size": 242752,
-   "teacher": "فاطمة عسيري"
-  },
-  {
-   "section": "enrichment",
-   "title": "خطة إثرائية: لغتي — الصف الأول الابتدائي 1447هـ — نص «فوائد الماء» (إعداد أ/ منيرة العمري)",
-   "path": "files/enrichment/enrichment-lughati-grade1-2-fatma-asiri-water.pdf",
-   "pages": 3,
-   "size": 248508,
-   "teacher": "فاطمة عسيري"
-  },
-  {
-   "section": "enrichment",
-   "title": "ملف الخطط الإثرائية لمادة لغتي (إعداد أ/ مسعودة صالح المنتشري)",
-   "path": "files/enrichment/enrichment-masouda.pdf",
-   "pages": 9,
-   "size": 701808,
-   "teacher": "مسعودة المنتشري"
-  },
-  {
-   "section": "enrichment",
-   "title": "الكراسة الإثرائية: لغتي — الصف الثالث الابتدائي (الفصل الدراسي الأول) — إعداد أ/ غريبة عبدة العقيلي",
-   "path": "files/enrichment/enrichment-workbook-lughati-grade3.pdf",
-   "pages": 33,
-   "size": 4498939,
-   "teacher": "نجوى الشهراني"
-  },
-  {
-   "title": "تحليل نتائج اختبار لغتي — الصف الثاني (2/1 بنين)",
-   "path": "files/analysis/analysis-lughati-grade2-1-banin.pdf",
-   "section": "analysis",
-   "teacher": "ابتسام الخالدي",
-   "pages": 1,
-   "size": 300341
-  },
-  {
-   "title": "تحليل نتائج اختبار اللغة الإنجليزية — الصف الثالث (بنات)",
-   "path": "files/analysis/analysis-english-grade3-girls.pdf",
-   "section": "analysis",
-   "teacher": "Rawan Al-juaid",
-   "pages": 1,
-   "size": 471042
-  },
-  {
-   "title": "تحليل نتائج اختبار اللغة الإنجليزية — الصف السادس (بنات)",
-   "path": "files/analysis/analysis-english-grade6-girls.pdf",
-   "section": "analysis",
-   "teacher": "Rawan Al-juaid",
-   "pages": 1,
-   "size": 464296
-  },
-  {
-   "title": "تحليل نتائج اختبار العلوم — الصف الرابع",
-   "path": "files/analysis/analysis-science-grade4.pdf",
-   "section": "analysis",
-   "teacher": "أ. سحر رميدان",
-   "pages": 1,
-   "size": 653357
-  },
-  {
-   "title": "تحليل نتائج اختبار العلوم — الصف الخامس",
-   "path": "files/analysis/analysis-science-grade5.pdf",
-   "section": "analysis",
-   "teacher": "أ. سحر رميدان",
-   "pages": 1,
-   "size": 649015
-  },
-  {
-   "title": "تقرير تحليل النتائج التفصيلي: لغتي — الفصول 1 و2",
-   "path": "files/analysis/analysis-lughati-grade6-report.pdf",
-   "section": "analysis",
-   "teacher": "أ. نوير",
-   "pages": 6,
-   "size": 3230703
-  },
-  {
-   "title": "تحليل نتائج اختبار لغتي — الصف الرابع (صفحة واحدة)",
-   "path": "files/analysis/analysis-lughati-grade4-one-page.pdf",
-   "section": "analysis",
-   "teacher": "أ. نوير",
-   "pages": 1,
-   "size": 704970
-  },
-  {
-   "title": "تحليل نتائج اختبار لغتي — الصف الخامس (٢)",
-   "path": "files/analysis/analysis-lughati-grade5-2.pdf",
-   "section": "analysis",
-   "teacher": "ابتسام المجنوني",
-   "pages": 1,
-   "size": 462023
-  },
-  {
-   "title": "تحليل نتائج اختبار لغتي — الصف السادس",
-   "path": "files/analysis/analysis-lughati-grade6.pdf",
-   "section": "analysis",
-   "teacher": "ابتسام المجنوني",
-   "pages": 1,
-   "size": 472774
-  },
-  {
-   "title": "تحليل نتائج اختبار التربية البدنية — الصف السادس",
-   "path": "files/analysis/analysis-pe-grade6.pdf",
-   "section": "analysis",
-   "teacher": "ابتسام المجنوني",
-   "pages": 1,
-   "size": 469629
-  },
-  {
-   "title": "تحليل نتائج اختبار المهارات الرقمية — الصف الرابع",
-   "path": "files/analysis/analysis-digital-grade4.pdf",
-   "section": "analysis",
-   "teacher": "جواهر الصيعري",
-   "pages": 1,
-   "size": 721346
-  },
-  {
-   "title": "تحليل نتائج اختبار المهارات الرقمية — الصف الخامس",
-   "path": "files/analysis/analysis-digital-grade5.pdf",
-   "section": "analysis",
-   "teacher": "جواهر الصيعري",
-   "pages": 1,
-   "size": 722507
-  },
-  {
-   "title": "تحليل نتائج اختبار المهارات الرقمية — الصف السادس",
-   "path": "files/analysis/analysis-digital-grade6.pdf",
-   "section": "analysis",
-   "teacher": "جواهر الصيعري",
-   "pages": 1,
-   "size": 724238
-  },
-  {
-   "title": "تحليل نتائج اختبار الرياضيات (فصل غير مسمى)",
-   "path": "files/analysis/analysis-math-unspecified.pdf",
-   "section": "analysis",
-   "teacher": "أسماء الحازمي — رياضيات",
-   "pages": 1,
-   "size": 677556
-  },
-  {
-   "title": "تحليل نتائج اختبار اللغة الإنجليزية — الصف الثالث (بنين)",
-   "path": "files/analysis/analysis-english-grade3-boys.pdf",
-   "section": "analysis",
-   "teacher": "Rawan Al-juaid",
-   "pages": 1,
-   "size": 467939
-  },
-  {
-   "title": "تحليل نتائج اختبار الرياضيات — الصف الرابع، الفترة الأولى",
-   "path": "files/analysis/analysis-math-grade4-term1.pdf",
-   "section": "analysis",
-   "teacher": "فاطمة الشهري — رياضيات رابع",
-   "pages": 2,
-   "size": 492857
-  },
-  {
-   "title": "تحليل نتائج اختبار العلوم — الصف الثالث (1)",
-   "path": "files/analysis/analysis-science-grade3-1.pdf",
-   "section": "analysis",
-   "teacher": "نجوى الشهراني",
-   "pages": 1,
-   "size": 676384
-  },
-  {
-   "title": "تحليل نتائج اختبار القرآن الكريم والدراسات الإسلامية — الصف الثالث (1)",
-   "path": "files/analysis/analysis-quran-grade3-1.pdf",
-   "section": "analysis",
-   "teacher": "نجوى الشهراني",
-   "pages": 1,
-   "size": 686001
-  },
-  {
-   "title": "تحليل نتائج اختبار لغتي — الصف الثالث (1)",
-   "path": "files/analysis/analysis-lughati-grade3-1.pdf",
-   "section": "analysis",
-   "teacher": "نجوى الشهراني",
-   "pages": 1,
-   "size": 680439
-  },
-  {
-   "title": "تحليل نتائج الاختبار — نموذج فارغ (بدون توقيع)",
-   "path": "files/analysis/analysis-blank-form.pdf",
-   "section": "analysis",
-   "teacher": "ماجدة",
-   "pages": 1,
-   "size": 297716
-  },
-  {
-   "title": "تحليل نتائج اختبار لغتي — الصف الثاني (2/1)",
-   "path": "files/analysis/analysis-lughati-grade2-2-one.pdf",
-   "section": "analysis",
-   "teacher": "ريم الشنبري",
-   "pages": 1,
-   "size": 299921
-  },
-  {
-   "title": "تحليل نتائج اختبار الرياضيات — الصف الثالث (2/1)",
-   "path": "files/analysis/analysis-math-grade3-2.pdf",
-   "section": "analysis",
-   "teacher": "عزة الخثعمي",
-   "pages": 1,
-   "size": 455806
-  },
-  {
-   "title": "تحليل نتائج اختبار الدراسات الاجتماعية — الصف الرابع",
-   "path": "files/analysis/analysis-social-grade4.pdf",
-   "section": "analysis",
-   "teacher": "عزة الخثعمي",
-   "pages": 1,
-   "size": 476340
-  },
-  {
-   "title": "تحليل نتائج اختبار الدراسات الاجتماعية — الصف الخامس",
-   "path": "files/analysis/analysis-social-grade5.pdf",
-   "section": "analysis",
-   "teacher": "عزة الخثعمي",
-   "pages": 1,
-   "size": 478390
-  },
-  {
-   "title": "تحليل نتائج اختبار الدراسات الاجتماعية — الصف السادس",
-   "path": "files/analysis/analysis-social-grade6.pdf",
-   "section": "analysis",
-   "teacher": "عزة الخثعمي",
-   "pages": 1,
-   "size": 472116
-  },
-  {
-   "title": "تحليل نتائج اختبار اللغة العربية — الصف الأول الابتدائي (1)",
-   "path": "files/analysis/analysis-arabic-grade1-masouda.pdf",
-   "section": "analysis",
-   "teacher": "مسعودة المنتشري",
-   "pages": 1,
-   "size": 697436
-  },
-  {
-   "title": "تحليل نتائج اختبار العلوم — الصف الثالث (بنات 1/1)",
-   "path": "files/analysis/analysis-science-grade3-girls-nouf.pdf",
-   "section": "analysis",
-   "teacher": "نوف",
-   "pages": 1,
-   "size": 299953
-  },
-  {
-   "title": "تحليل نتائج اختبار الدراسات الإسلامية — الصف الثالث (بنات 1/1)",
-   "path": "files/analysis/analysis-islamic-grade3-girls-nouf.pdf",
-   "section": "analysis",
-   "teacher": "نوف",
-   "pages": 1,
-   "size": 298115
-  },
-  {
-   "title": "تحليل نتائج اختبار لغتي — الصف الثالث (بنات 1/1)",
-   "path": "files/analysis/analysis-lughati-grade3-girls-nouf.pdf",
-   "section": "analysis",
-   "teacher": "نوف",
-   "pages": 1,
-   "size": 300530
-  },
-  {
-   "title": "تحليل نتائج اختبار القرآن الكريم والدراسات الإسلامية — الصف الرابع",
-   "path": "files/analysis/analysis-islamic-grade4-najwa.pdf",
-   "section": "analysis",
-   "teacher": "نجوى العنزي",
-   "pages": 1,
-   "size": 724318
-  },
-  {
-   "title": "تحليل نتائج اختبار العلوم — الصف السادس",
-   "path": "files/analysis/analysis-science-grade6-najwa.pdf",
-   "section": "analysis",
-   "teacher": "نجوى العنزي",
-   "pages": 1,
-   "size": 723608
-  },
-  {
-   "title": "تقرير تحليل النتائج التفصيلي: العلوم — الصف الثاني (الفصول 1 و2)",
-   "path": "files/analysis/analysis-science-grade2-report-najwa.pdf",
-   "section": "analysis",
-   "teacher": "نجوى العنزي",
-   "pages": 6,
-   "size": 3491582
-  },
-  {
-   "title": "تحليل نتائج اختبار لغتي — الصف الأول (1/1)",
-   "path": "files/analysis/analysis-lughati-grade1-1-rim.pdf",
-   "section": "analysis",
-   "teacher": "ريم الصبحي",
-   "pages": 1,
-   "size": 675159
-  },
-  {
-   "title": "تحليل نتائج اختبار لغتي — الصف الأول (١)",
-   "path": "files/analysis/analysis-lughati-grade1-fatimah.pdf",
-   "section": "analysis",
-   "teacher": "فاطمة عسيري",
-   "pages": 1,
-   "size": 300256
-  },
-  {
-   "path": "files/remedial/remedial-lughati-grade3-nouf.pdf",
-   "section": "remedial",
-   "teacher": "نوف",
-   "title": "الخطة العلاجية لمادة اللغة العربية — الصف الثالث الابتدائي، الفصل الدراسي الأول",
-   "size": 8167638,
-   "pages": 71
-  },
-  {
-   "path": "files/remedial/remedial-lughati-safia.pdf",
-   "section": "remedial",
-   "teacher": "صفية الحساني",
-   "title": "الخطة العلاجية — نسخة معتمدة",
-   "size": 989545,
-   "pages": 4
-  },
-  {
-   "path": "files/remedial/remedial-reading-comprehension-grade6.docx",
-   "section": "remedial",
-   "teacher": "ابتسام المجنوني",
-   "title": "نسخة الخطة العلاجية للقراءة والفهم القرائي — الصف السادس",
-   "size": 38481,
-   "type": "docx"
-  },
-  {
-   "path": "files/plc/plc-math-1448.pdf",
-   "section": "plc",
-   "title": "المجتمعات المهنية: الرياضيات 1448هـ",
-   "size": 4935734,
-   "pages": 57
-  },
-  {
-   "path": "files/plc/plc-grade1-1448.pdf",
-   "section": "plc",
-   "title": "المجتمعات المهنية: الصف الأول 1448هـ",
-   "size": 2307070,
-   "pages": 48
-  },
-  {
-   "section": "strategies",
-   "title": "نافس — نماذج اختبارات ثالث ابتدائي (رياضيات)",
-   "path": "files/strategies/nafs-grade3-math.pdf",
-   "pages": 1,
-   "size": 1119362
-  },
-  {
-   "section": "strategies",
-   "title": "نافس — دليل أولياء الأمور",
-   "path": "files/strategies/nafs-parents-guide.pdf",
-   "pages": 1,
-   "size": 1398851
-  },
-  {
-   "section": "strategies",
-   "title": "نافس — تدريبات",
-   "path": "files/strategies/nafs-training-worksheets.pdf",
-   "pages": 6,
-   "size": 4403370
-  },
-  {
-   "section": "strategies",
-   "title": "شواهد مبادرة «معادلة وطن»",
-   "path": "files/strategies/initiative-evidence.pdf",
-   "pages": 15,
-   "size": 2203545
-  },
-  {
-   "section": "strategies",
-   "title": "عرض مبادرة الرياضيات الممتعة",
-   "path": "files/strategies/ijaada-presentation.pdf",
-   "pages": 32,
-   "size": 6411494
-  },
-  {
-   "section": "enrichment",
-   "title": "الخطة الإثرائية: لغتي — الصف الثالث الابتدائي (إعداد أ/ ماجدة المهداوي)",
-   "path": "files/enrichment/enrichment-majda-lughati-grade3.pdf",
-   "pages": 3,
-   "size": 1796045,
-   "teacher": "ماجدة"
-  },
-  {
-   "section": "enrichment",
-   "title": "الخطة الإثرائية: لغتي — الصف الرابع الابتدائي (إعداد أ/ نوير الحربي)",
-   "path": "files/enrichment/enrichment-nuwair-harbi-lughati-grade4.pdf",
-   "pages": 3,
-   "size": 2157051,
-   "teacher": "نوير الحربي"
+  "sections": {
+    "indicators": "مؤشرات مدرستي",
+    "kindergarten": "روضتي تتقدّم",
+    "plc": "المجتمعات المهنية",
+    "plans": "الخطط والسجلات",
+    "dispatch": "التفويج والانصراف",
+    "gifted": "الموهوبين",
+    "digital": "المهارات الرقمية",
+    "facilities": "الفصول والمعامل",
+    "strategies": "استراتيجيات التدريس",
+    "equity": "تكافؤ فرص التعلم",
+    "remedial": "الخطط العلاجية للفترة الأولى 1448هـ",
+    "analysis": "تحليل نتائج اختبارات الفترة الأولى ١٤٤٨هـ",
+    "enrichment": "الخطط الإثرائية 1448هـ"
+  },
+  "files": [
+    {
+      "section": "indicators",
+      "title": "تقرير مؤشرات منصة مدرستي (13 أكتوبر 2026)",
+      "path": "files/indicators/madrasti-indicators-2026-10-13.pdf",
+      "pages": 1,
+      "size": 175867
+    },
+    {
+      "section": "kindergarten",
+      "title": "تقرير روضتي تتقدّم (13 ديسمبر 2026)",
+      "path": "files/kindergarten/rawdati-report-2026-12-13.pdf",
+      "pages": 2,
+      "size": 59544
+    },
+    {
+      "section": "kindergarten",
+      "title": "تقرير روضتي تتقدّم (1 ديسمبر 2026)",
+      "path": "files/kindergarten/rawdati-report-2026-12-01.pdf",
+      "pages": 2,
+      "size": 64272
+    },
+    {
+      "section": "kindergarten",
+      "title": "تقرير روضتي تتقدّم (18 أكتوبر 2026)",
+      "path": "files/kindergarten/rawdati-report-2026-10-18.pdf",
+      "pages": 2,
+      "size": 63531
+    },
+    {
+      "section": "plc",
+      "title": "المجتمعات المهنية: الإنجليزي 1448هـ",
+      "path": "files/plc/plc-english-1448.pdf",
+      "pages": 31,
+      "size": 1781677
+    },
+    {
+      "section": "plc",
+      "title": "المجتمعات المهنية: الصف الثالث (لغتي) 1448هـ",
+      "path": "files/plc/plc-grade3-1448.pdf",
+      "pages": 50,
+      "size": 1417380
+    },
+    {
+      "section": "plc",
+      "title": "المجتمعات المهنية: العلوم 1448هـ",
+      "path": "files/plc/plc-science-1448.pdf",
+      "pages": 39,
+      "size": 882451
+    },
+    {
+      "section": "plans",
+      "title": "خطة تعزيز العمل التعاوني 1447هـ",
+      "path": "files/plans/cooperative-work-plan-1447.pdf",
+      "pages": 9,
+      "size": 1324103
+    },
+    {
+      "section": "plans",
+      "title": "خطة متابعة السلوك الوظيفي 1447هـ",
+      "path": "files/plans/job-conduct-plan-1447.pdf",
+      "pages": 4,
+      "size": 912551
+    },
+    {
+      "section": "plans",
+      "title": "سجل متابعة السلوك الوظيفي 1447هـ",
+      "path": "files/plans/job-conduct-log-1447.pdf",
+      "pages": 8,
+      "size": 1244515
+    },
+    {
+      "section": "dispatch",
+      "title": "نموذج وسيلة الانصراف والمفوضين بالاستلام",
+      "path": "files/dispatch/dismissal-delegates-form.pdf",
+      "pages": 1,
+      "size": 212316
+    },
+    {
+      "section": "gifted",
+      "title": "سجل منسقة الموهوبات 1447هـ",
+      "path": "files/gifted/gifted-coordinator-register-1447.pdf",
+      "pages": 65,
+      "size": 10122857
+    },
+    {
+      "section": "gifted",
+      "title": "تقرير: إعلان وإذاعة عن الكشف عن الموهوبين",
+      "path": "files/gifted/report-gifted-announcement-broadcast.pdf",
+      "pages": 2,
+      "size": 412472
+    },
+    {
+      "section": "gifted",
+      "title": "تقرير: إعلان عن الكشف عن الموهوبين",
+      "path": "files/gifted/report-gifted-announcement.pdf",
+      "pages": 2,
+      "size": 367910
+    },
+    {
+      "section": "gifted",
+      "title": "تقرير: ورشة «كيف أستمتع بموهبتي»",
+      "path": "files/gifted/report-enjoy-my-talent-workshop.pdf",
+      "pages": 2,
+      "size": 303515
+    },
+    {
+      "section": "gifted",
+      "title": "تقرير: تدريبات الكشف عن الموهوبين",
+      "path": "files/gifted/report-gifted-detection-training.pdf",
+      "pages": 2,
+      "size": 334828
+    },
+    {
+      "section": "gifted",
+      "title": "تقرير: إذاعة وإعلان مسابقة سافي للتعلم باللعب",
+      "path": "files/gifted/report-savvy-competition.pdf",
+      "pages": 1,
+      "size": 518062
+    },
+    {
+      "section": "gifted",
+      "title": "تقرير: إذاعة وإعلان مسابقة بيبراس للمعلوماتية",
+      "path": "files/gifted/report-bebras-competition.pdf",
+      "pages": 2,
+      "size": 494252
+    },
+    {
+      "section": "strategies",
+      "title": "استراتيجية القطار السريع",
+      "path": "files/strategies/strategy-fast-train.pdf",
+      "pages": 1,
+      "size": 560330
+    },
+    {
+      "section": "strategies",
+      "title": "استراتيجية التصور الذهني",
+      "path": "files/strategies/strategy-mental-imagery.pdf",
+      "pages": 1,
+      "size": 719669
+    },
+    {
+      "section": "strategies",
+      "title": "استراتيجية التعلم باللعب",
+      "path": "files/strategies/strategy-learning-through-play.pdf",
+      "pages": 1,
+      "size": 688865
+    },
+    {
+      "section": "strategies",
+      "title": "استراتيجية الحواس المتعددة",
+      "path": "files/strategies/strategy-multiple-senses.pdf",
+      "pages": 1,
+      "size": 734602
+    },
+    {
+      "section": "remedial",
+      "title": "الخطة العلاجية: اللغة الإنجليزية — الصف الثالث (We Can 3 — الوحدات 1–6)",
+      "path": "files/remedial/remedial-english-grade3-we-can-3.pdf",
+      "pages": 15,
+      "size": 1128860,
+      "teacher": "Rawan Al-Juaid"
+    },
+    {
+      "section": "remedial",
+      "title": "الخطة العلاجية: اللغة الإنجليزية — الصف السادس (Top Goal 3 — الوحدات 1–4)",
+      "path": "files/remedial/remedial-english-grade6-top-goal-3.pdf",
+      "pages": 11,
+      "size": 665612,
+      "teacher": "Rawan Al-Juaid"
+    },
+    {
+      "section": "remedial",
+      "title": "برنامج الخطط العلاجية: اللغة الإنجليزية — الفصل الدراسي الأول",
+      "path": "files/remedial/remedial-english-term1.pdf",
+      "pages": 10,
+      "size": 901180,
+      "teacher": "أ.كريمة الصيعري"
+    },
+    {
+      "section": "remedial",
+      "title": "ملف الخطط العلاجية والإثرائية: اللغة الإنجليزية — الصف الخامس الابتدائي",
+      "path": "files/remedial/remedial-english-grade5.pdf",
+      "pages": 15,
+      "size": 3660560,
+      "teacher": "أ.كريمة الصيعري"
+    },
+    {
+      "section": "remedial",
+      "title": "الخطة العلاجية لمعالجة أخطاء الطالبات — الصف السادس الابتدائي (بناءً على تحليل نتائج الاختبار التشخيصي)",
+      "path": "files/remedial/remedial-grade6-language-errors.pdf",
+      "pages": 2,
+      "size": 154992,
+      "teacher": "ابتسام المجنوني"
+    },
+    {
+      "title": "ملف الفاقد التعليمي: لغتي — الصف الرابع الابتدائي 1448هـ (الخطة العلاجية والإثرائية ورعاية المتفوقات)",
+      "path": "files/remedial/remedial-lughati-grade4-learning-loss.pdf",
+      "section": "remedial",
+      "teacher": "نوير الحربي",
+      "pages": 23,
+      "size": 1464038
+    },
+    {
+      "section": "remedial",
+      "title": "البرنامج العلاجي لمهارات القراءة — الصف الثاني الابتدائي",
+      "path": "files/remedial/remedial-reading-grade2.pdf",
+      "pages": 6,
+      "size": 1668510,
+      "teacher": "ريم الشنبري"
+    },
+    {
+      "section": "remedial",
+      "title": "تقرير الخطة العلاجية: لغتي — الصف 2/2 بنين (ريم الشنبري، 19-11-2026)",
+      "path": "files/remedial/remedial-report-lughati-grade2.pdf",
+      "pages": 4,
+      "size": 1845363,
+      "teacher": "ريم الشنبري"
+    },
+    {
+      "section": "remedial",
+      "title": "الخطة العلاجية: لغتي — الصف الثالث الابتدائي (إعداد: ريم الصبحي)",
+      "path": "files/remedial/remedial-lughati-grade3.pdf",
+      "pages": 10,
+      "size": 3832737,
+      "teacher": "ريم الصبحي"
+    },
+    {
+      "section": "remedial",
+      "title": "الخطة العلاجية والإثرائية: الرياضيات — الصف الأول الابتدائي 1448هـ (علياء الحربي)",
+      "path": "files/remedial/remedial-math-grade1-1448.pdf",
+      "pages": 52,
+      "size": 6323160,
+      "teacher": "علياء الحربي"
+    },
+    {
+      "section": "remedial",
+      "title": "الخطة العلاجية: الرياضيات — الصف الخامس الابتدائي، الفصل الدراسي الأول (علياء الحربي)",
+      "path": "files/remedial/remedial-math-grade5.pdf",
+      "pages": 32,
+      "size": 3481711,
+      "teacher": "علياء الحربي"
+    },
+    {
+      "section": "remedial",
+      "title": "البرامج العلاجية لرياضيات الصفوف العليا (مهارات الحد الأدنى) — الصف الرابع الابتدائي، الفصل الدراسي الأول",
+      "path": "files/remedial/remedial-math-grade4-minimum-skills.pdf",
+      "pages": 13,
+      "size": 2882557,
+      "teacher": "فاطمة الشهري"
+    },
+    {
+      "section": "remedial",
+      "title": "تقرير الخطة العلاجية: الرياضيات — الصف الرابع (فاطمة الشهري، 25-10-2026)",
+      "path": "files/remedial/remedial-report-math-grade4.pdf",
+      "pages": 2,
+      "size": 598681,
+      "teacher": "فاطمة الشهري"
+    },
+    {
+      "section": "remedial",
+      "title": "الخطة العلاجية لتحسين القراءة والكتابة — الصف الثالث الابتدائي",
+      "path": "files/remedial/remedial-reading-writing-grade3.pdf",
+      "pages": 37,
+      "size": 2694612,
+      "teacher": "ماجدة"
+    },
+    {
+      "section": "remedial",
+      "title": "الخطة العلاجية: لغتي — حروف الوحدة الأولى «أسرتي» (أول ابتدائي)",
+      "path": "files/remedial/remedial-lughati-grade1-letters.pdf",
+      "pages": 18,
+      "size": 1873019,
+      "teacher": "مسعودة"
+    },
+    {
+      "section": "remedial",
+      "title": "الخطة العلاجية: لغتي — الصف الثالث الابتدائي",
+      "path": "files/remedial/remedial-lughati-grade3-rd.pdf",
+      "pages": 17,
+      "size": 996726,
+      "teacher": "نجوى الشهراني"
+    },
+    {
+      "section": "enrichment",
+      "title": "الخطة الإثرائية: اللغة العربية (لغتي) — الصف الثالث الابتدائي 1448هـ",
+      "path": "files/enrichment/enrichment-lughati-grade3-nouf.pdf",
+      "pages": 12,
+      "size": 2400802,
+      "teacher": "نوف"
+    },
+    {
+      "section": "enrichment",
+      "title": "الخطة الإثرائية: لغتي — الصف السادس الابتدائي",
+      "path": "files/enrichment/enrichment-lughati-grade6-ibtisam.pdf",
+      "pages": 8,
+      "size": 5661783,
+      "teacher": "ابتسام المجنوني"
+    },
+    {
+      "section": "enrichment",
+      "title": "ملف الخطط الإثرائية: الرياضيات — الصف السادس الابتدائي 1447هـ",
+      "path": "files/enrichment/enrichment-math-grade6-asma.pdf",
+      "pages": 36,
+      "size": 4860124,
+      "teacher": "أسماء الحازمي"
+    },
+    {
+      "section": "enrichment",
+      "title": "الخطة الإثرائية: اللغة الإنجليزية — الفصل الدراسي الأول 1448هـ (إعداد أ/ كريمة عامر الصيعري)",
+      "path": "files/enrichment/enrichment-english-karima.pdf",
+      "pages": 3,
+      "size": 1842702,
+      "teacher": "كريمة عامر الصيعري"
+    },
+    {
+      "section": "enrichment",
+      "title": "ملف الإثراء: خطط وأنشطة إثرائية (إعداد أ/ فايزة سعيد الصيعري)",
+      "path": "files/enrichment/enrichment-faiza.pdf",
+      "pages": 59,
+      "size": 11425431,
+      "teacher": "فايزة سعيد الصيعري"
+    },
+    {
+      "section": "enrichment",
+      "title": "أوراق عمل إثرائية: اللغة الإنجليزية — الصفوف الأولية (قراءة وكتابة ومفردات)",
+      "path": "files/enrichment/enrichment-english-worksheets-alanoud.pdf",
+      "pages": 4,
+      "size": 1472108,
+      "teacher": "العنود آل فهاد"
+    },
+    {
+      "section": "enrichment",
+      "title": "ملف الخطط الإثرائية: لغتي — الصف الثاني الابتدائي 1448هـ",
+      "path": "files/enrichment/enrichment-lughati-grade2-reem-sabhi.pdf",
+      "pages": 12,
+      "size": 309492,
+      "teacher": "ريم الصبحي"
+    },
+    {
+      "section": "enrichment",
+      "title": "الخطة الإثرائية: لغتي — الصف الثاني الابتدائي (٢/ بنين)",
+      "path": "files/enrichment/enrichment-lughati-grade2-reem-shanbari.pdf",
+      "pages": 5,
+      "size": 3683541,
+      "teacher": "ريم الشنبري"
+    },
+    {
+      "section": "enrichment",
+      "title": "الخطة الإثرائية: الرياضيات — الصف الخامس الابتدائي",
+      "path": "files/enrichment/enrichment-math-grade5-olia.pdf",
+      "pages": 7,
+      "size": 3943989,
+      "teacher": "علياء الحربي"
+    },
+    {
+      "section": "enrichment",
+      "title": "الخطة الإثرائية: الرياضيات — الصف الرابع الابتدائي",
+      "path": "files/enrichment/enrichment-math-grade4-fatma-shehri.pdf",
+      "pages": 4,
+      "size": 2172618,
+      "teacher": "فاطمة الشهري"
+    },
+    {
+      "section": "enrichment",
+      "title": "ورقة عمل الرياضيات — اختبار الفترة الأولى 1448هـ (الصف الخامس)",
+      "path": "files/enrichment/enrichment-worksheet-math.pdf",
+      "pages": 3,
+      "size": 1220727,
+      "teacher": "فاطمة الشهري"
+    },
+    {
+      "section": "enrichment",
+      "title": "ورقة عمل الرياضيات — اختبار الفترة الأولى 1448هـ (الصف الخامس) — مع الإجابات النموذجية",
+      "path": "files/enrichment/enrichment-worksheet-math-answers.pdf",
+      "pages": 4,
+      "size": 1420908,
+      "teacher": "فاطمة الشهري"
+    },
+    {
+      "section": "enrichment",
+      "title": "خطة إثرائية: لغتي — الصف الأول والثاني الابتدائي 1447هـ — نص «نظافة الأسنان» (إعداد أ/ منيرة العمري)",
+      "path": "files/enrichment/enrichment-lughati-grade1-2-fatma-asiri-teeth.pdf",
+      "pages": 3,
+      "size": 242752,
+      "teacher": "فاطمة عسيري"
+    },
+    {
+      "section": "enrichment",
+      "title": "خطة إثرائية: لغتي — الصف الأول الابتدائي 1447هـ — نص «فوائد الماء» (إعداد أ/ منيرة العمري)",
+      "path": "files/enrichment/enrichment-lughati-grade1-2-fatma-asiri-water.pdf",
+      "pages": 3,
+      "size": 248508,
+      "teacher": "فاطمة عسيري"
+    },
+    {
+      "section": "enrichment",
+      "title": "ملف الخطط الإثرائية لمادة لغتي (إعداد أ/ مسعودة صالح المنتشري)",
+      "path": "files/enrichment/enrichment-masouda.pdf",
+      "pages": 9,
+      "size": 701808,
+      "teacher": "مسعودة المنتشري"
+    },
+    {
+      "section": "enrichment",
+      "title": "الكراسة الإثرائية: لغتي — الصف الثالث الابتدائي (الفصل الدراسي الأول) — إعداد أ/ غريبة عبدة العقيلي",
+      "path": "files/enrichment/enrichment-workbook-lughati-grade3.pdf",
+      "pages": 33,
+      "size": 4498939,
+      "teacher": "نجوى الشهراني"
+    },
+    {
+      "title": "تحليل نتائج اختبار لغتي — الصف الثاني (2/1 بنين)",
+      "path": "files/analysis/analysis-lughati-grade2-1-banin.pdf",
+      "section": "analysis",
+      "teacher": "ابتسام الخالدي",
+      "pages": 1,
+      "size": 300341
+    },
+    {
+      "title": "تحليل نتائج اختبار اللغة الإنجليزية — الصف الثالث (بنات)",
+      "path": "files/analysis/analysis-english-grade3-girls.pdf",
+      "section": "analysis",
+      "teacher": "Rawan Al-juaid",
+      "pages": 1,
+      "size": 471042
+    },
+    {
+      "title": "تحليل نتائج اختبار اللغة الإنجليزية — الصف السادس (بنات)",
+      "path": "files/analysis/analysis-english-grade6-girls.pdf",
+      "section": "analysis",
+      "teacher": "Rawan Al-juaid",
+      "pages": 1,
+      "size": 464296
+    },
+    {
+      "title": "تحليل نتائج اختبار العلوم — الصف الرابع",
+      "path": "files/analysis/analysis-science-grade4.pdf",
+      "section": "analysis",
+      "teacher": "أ. سحر رميدان",
+      "pages": 1,
+      "size": 653357
+    },
+    {
+      "title": "تحليل نتائج اختبار العلوم — الصف الخامس",
+      "path": "files/analysis/analysis-science-grade5.pdf",
+      "section": "analysis",
+      "teacher": "أ. سحر رميدان",
+      "pages": 1,
+      "size": 649015
+    },
+    {
+      "title": "تقرير تحليل النتائج التفصيلي: لغتي — الفصول 1 و2",
+      "path": "files/analysis/analysis-lughati-grade6-report.pdf",
+      "section": "analysis",
+      "teacher": "أ. نوير",
+      "pages": 6,
+      "size": 3230703
+    },
+    {
+      "title": "تحليل نتائج اختبار لغتي — الصف الرابع (صفحة واحدة)",
+      "path": "files/analysis/analysis-lughati-grade4-one-page.pdf",
+      "section": "analysis",
+      "teacher": "أ. نوير",
+      "pages": 1,
+      "size": 704970
+    },
+    {
+      "title": "تحليل نتائج اختبار لغتي — الصف الخامس (٢)",
+      "path": "files/analysis/analysis-lughati-grade5-2.pdf",
+      "section": "analysis",
+      "teacher": "ابتسام المجنوني",
+      "pages": 1,
+      "size": 462023
+    },
+    {
+      "title": "تحليل نتائج اختبار لغتي — الصف السادس",
+      "path": "files/analysis/analysis-lughati-grade6.pdf",
+      "section": "analysis",
+      "teacher": "ابتسام المجنوني",
+      "pages": 1,
+      "size": 472774
+    },
+    {
+      "title": "تحليل نتائج اختبار التربية البدنية — الصف السادس",
+      "path": "files/analysis/analysis-pe-grade6.pdf",
+      "section": "analysis",
+      "teacher": "ابتسام المجنوني",
+      "pages": 1,
+      "size": 469629
+    },
+    {
+      "title": "تحليل نتائج اختبار المهارات الرقمية — الصف الرابع",
+      "path": "files/analysis/analysis-digital-grade4.pdf",
+      "section": "analysis",
+      "teacher": "جواهر الصيعري",
+      "pages": 1,
+      "size": 721346
+    },
+    {
+      "title": "تحليل نتائج اختبار المهارات الرقمية — الصف الخامس",
+      "path": "files/analysis/analysis-digital-grade5.pdf",
+      "section": "analysis",
+      "teacher": "جواهر الصيعري",
+      "pages": 1,
+      "size": 722507
+    },
+    {
+      "title": "تحليل نتائج اختبار المهارات الرقمية — الصف السادس",
+      "path": "files/analysis/analysis-digital-grade6.pdf",
+      "section": "analysis",
+      "teacher": "جواهر الصيعري",
+      "pages": 1,
+      "size": 724238
+    },
+    {
+      "title": "تحليل نتائج اختبار الرياضيات (فصل غير مسمى)",
+      "path": "files/analysis/analysis-math-unspecified.pdf",
+      "section": "analysis",
+      "teacher": "أسماء الحازمي — رياضيات",
+      "pages": 1,
+      "size": 677556
+    },
+    {
+      "title": "تحليل نتائج اختبار اللغة الإنجليزية — الصف الثالث (بنين)",
+      "path": "files/analysis/analysis-english-grade3-boys.pdf",
+      "section": "analysis",
+      "teacher": "Rawan Al-juaid",
+      "pages": 1,
+      "size": 467939
+    },
+    {
+      "title": "تحليل نتائج اختبار الرياضيات — الصف الرابع، الفترة الأولى",
+      "path": "files/analysis/analysis-math-grade4-term1.pdf",
+      "section": "analysis",
+      "teacher": "فاطمة الشهري — رياضيات رابع",
+      "pages": 2,
+      "size": 492857
+    },
+    {
+      "title": "تحليل نتائج اختبار العلوم — الصف الثالث (1)",
+      "path": "files/analysis/analysis-science-grade3-1.pdf",
+      "section": "analysis",
+      "teacher": "نجوى الشهراني",
+      "pages": 1,
+      "size": 676384
+    },
+    {
+      "title": "تحليل نتائج اختبار القرآن الكريم والدراسات الإسلامية — الصف الثالث (1)",
+      "path": "files/analysis/analysis-quran-grade3-1.pdf",
+      "section": "analysis",
+      "teacher": "نجوى الشهراني",
+      "pages": 1,
+      "size": 686001
+    },
+    {
+      "title": "تحليل نتائج اختبار لغتي — الصف الثالث (1)",
+      "path": "files/analysis/analysis-lughati-grade3-1.pdf",
+      "section": "analysis",
+      "teacher": "نجوى الشهراني",
+      "pages": 1,
+      "size": 680439
+    },
+    {
+      "title": "تحليل نتائج الاختبار — نموذج فارغ (بدون توقيع)",
+      "path": "files/analysis/analysis-blank-form.pdf",
+      "section": "analysis",
+      "teacher": "ماجدة",
+      "pages": 1,
+      "size": 297716
+    },
+    {
+      "title": "تحليل نتائج اختبار لغتي — الصف الثاني (2/1)",
+      "path": "files/analysis/analysis-lughati-grade2-2-one.pdf",
+      "section": "analysis",
+      "teacher": "ريم الشنبري",
+      "pages": 1,
+      "size": 299921
+    },
+    {
+      "title": "تحليل نتائج اختبار الرياضيات — الصف الثالث (2/1)",
+      "path": "files/analysis/analysis-math-grade3-2.pdf",
+      "section": "analysis",
+      "teacher": "عزة الخثعمي",
+      "pages": 1,
+      "size": 455806
+    },
+    {
+      "title": "تحليل نتائج اختبار الدراسات الاجتماعية — الصف الرابع",
+      "path": "files/analysis/analysis-social-grade4.pdf",
+      "section": "analysis",
+      "teacher": "عزة الخثعمي",
+      "pages": 1,
+      "size": 476340
+    },
+    {
+      "title": "تحليل نتائج اختبار الدراسات الاجتماعية — الصف الخامس",
+      "path": "files/analysis/analysis-social-grade5.pdf",
+      "section": "analysis",
+      "teacher": "عزة الخثعمي",
+      "pages": 1,
+      "size": 478390
+    },
+    {
+      "title": "تحليل نتائج اختبار الدراسات الاجتماعية — الصف السادس",
+      "path": "files/analysis/analysis-social-grade6.pdf",
+      "section": "analysis",
+      "teacher": "عزة الخثعمي",
+      "pages": 1,
+      "size": 472116
+    },
+    {
+      "title": "تحليل نتائج اختبار اللغة العربية — الصف الأول الابتدائي (1)",
+      "path": "files/analysis/analysis-arabic-grade1-masouda.pdf",
+      "section": "analysis",
+      "teacher": "مسعودة المنتشري",
+      "pages": 1,
+      "size": 697436
+    },
+    {
+      "title": "تحليل نتائج اختبار العلوم — الصف الثالث (بنات 1/1)",
+      "path": "files/analysis/analysis-science-grade3-girls-nouf.pdf",
+      "section": "analysis",
+      "teacher": "نوف",
+      "pages": 1,
+      "size": 299953
+    },
+    {
+      "title": "تحليل نتائج اختبار الدراسات الإسلامية — الصف الثالث (بنات 1/1)",
+      "path": "files/analysis/analysis-islamic-grade3-girls-nouf.pdf",
+      "section": "analysis",
+      "teacher": "نوف",
+      "pages": 1,
+      "size": 298115
+    },
+    {
+      "title": "تحليل نتائج اختبار لغتي — الصف الثالث (بنات 1/1)",
+      "path": "files/analysis/analysis-lughati-grade3-girls-nouf.pdf",
+      "section": "analysis",
+      "teacher": "نوف",
+      "pages": 1,
+      "size": 300530
+    },
+    {
+      "title": "تحليل نتائج اختبار القرآن الكريم والدراسات الإسلامية — الصف الرابع",
+      "path": "files/analysis/analysis-islamic-grade4-najwa.pdf",
+      "section": "analysis",
+      "teacher": "نجوى العنزي",
+      "pages": 1,
+      "size": 724318
+    },
+    {
+      "title": "تحليل نتائج اختبار العلوم — الصف السادس",
+      "path": "files/analysis/analysis-science-grade6-najwa.pdf",
+      "section": "analysis",
+      "teacher": "نجوى العنزي",
+      "pages": 1,
+      "size": 723608
+    },
+    {
+      "title": "تقرير تحليل النتائج التفصيلي: العلوم — الصف الثاني (الفصول 1 و2)",
+      "path": "files/analysis/analysis-science-grade2-report-najwa.pdf",
+      "section": "analysis",
+      "teacher": "نجوى العنزي",
+      "pages": 6,
+      "size": 3491582
+    },
+    {
+      "title": "تحليل نتائج اختبار لغتي — الصف الأول (1/1)",
+      "path": "files/analysis/analysis-lughati-grade1-1-rim.pdf",
+      "section": "analysis",
+      "teacher": "ريم الصبحي",
+      "pages": 1,
+      "size": 675159
+    },
+    {
+      "title": "تحليل نتائج اختبار لغتي — الصف الأول (١)",
+      "path": "files/analysis/analysis-lughati-grade1-fatimah.pdf",
+      "section": "analysis",
+      "teacher": "فاطمة عسيري",
+      "pages": 1,
+      "size": 300256
+    },
+    {
+      "path": "files/remedial/remedial-lughati-grade3-nouf.pdf",
+      "section": "remedial",
+      "teacher": "نوف",
+      "title": "الخطة العلاجية لمادة اللغة العربية — الصف الثالث الابتدائي، الفصل الدراسي الأول",
+      "size": 8167638,
+      "pages": 71
+    },
+    {
+      "path": "files/remedial/remedial-lughati-safia.pdf",
+      "section": "remedial",
+      "teacher": "صفية الحساني",
+      "title": "الخطة العلاجية — نسخة معتمدة",
+      "size": 989545,
+      "pages": 4
+    },
+    {
+      "path": "files/remedial/remedial-reading-comprehension-grade6.docx",
+      "section": "remedial",
+      "teacher": "ابتسام المجنوني",
+      "title": "نسخة الخطة العلاجية للقراءة والفهم القرائي — الصف السادس",
+      "size": 38481,
+      "type": "docx"
+    },
+    {
+      "path": "files/plc/plc-math-1448.pdf",
+      "section": "plc",
+      "title": "المجتمعات المهنية: الرياضيات 1448هـ",
+      "size": 4935734,
+      "pages": 57
+    },
+    {
+      "path": "files/plc/plc-grade1-1448.pdf",
+      "section": "plc",
+      "title": "المجتمعات المهنية: الصف الأول 1448هـ",
+      "size": 2307070,
+      "pages": 48
+    },
+    {
+      "section": "strategies",
+      "title": "نافس — نماذج اختبارات ثالث ابتدائي (رياضيات)",
+      "path": "files/strategies/nafs-grade3-math.pdf",
+      "pages": 1,
+      "size": 1119362
+    },
+    {
+      "section": "strategies",
+      "title": "نافس — دليل أولياء الأمور",
+      "path": "files/strategies/nafs-parents-guide.pdf",
+      "pages": 1,
+      "size": 1398851
+    },
+    {
+      "section": "strategies",
+      "title": "نافس — تدريبات",
+      "path": "files/strategies/nafs-training-worksheets.pdf",
+      "pages": 6,
+      "size": 4403370
+    },
+    {
+      "section": "strategies",
+      "title": "شواهد مبادرة «معادلة وطن»",
+      "path": "files/strategies/initiative-evidence.pdf",
+      "pages": 15,
+      "size": 2203545
+    },
+    {
+      "section": "strategies",
+      "title": "عرض مبادرة الرياضيات الممتعة",
+      "path": "files/strategies/ijaada-presentation.pdf",
+      "pages": 32,
+      "size": 6411494
+    },
+    {
+      "section": "enrichment",
+      "title": "الخطة الإثرائية: لغتي — الصف الثالث الابتدائي (إعداد أ/ ماجدة المهداوي)",
+      "path": "files/enrichment/enrichment-majda-lughati-grade3.pdf",
+      "pages": 3,
+      "size": 1796045,
+      "teacher": "ماجدة"
+    },
+    {
+      "section": "enrichment",
+      "title": "الخطة الإثرائية: لغتي — الصف الرابع الابتدائي (إعداد أ/ نوير الحربي)",
+      "path": "files/enrichment/enrichment-nuwair-harbi-lughati-grade4.pdf",
+      "pages": 3,
+      "size": 2157051,
+      "teacher": "نوير الحربي"
+    }
+  ],
+  "teachers": {
+    "analysis": [
+      "شفياء القحطاني",
+      "Rawan Al-juaid",
+      "أ. سحر رميدان",
+      "أ. نوير",
+      "ابتسام الخالدي",
+      "ابتسام المجنوني",
+      "أسماء البارقي",
+      "أسماء الحازمي — رياضيات",
+      "جواهر الصيعري",
+      "ريم الشنبري",
+      "ريم الصبحي",
+      "عزة الخثعمي",
+      "علياء الحربي",
+      "فاطمة عسيري",
+      "فاطمة الشهري — رياضيات رابع",
+      "ماجدة",
+      "نجوى الشهراني",
+      "نجوى العنزي",
+      "نوف",
+      "مسعودة المنتشري"
+    ],
+    "strategies": [
+      "نوف",
+      "ابتسام المجنوني",
+      "أسماء البارقي",
+      "أ. سحـر الصيعري",
+      "نوير الحربي",
+      "ابتسام الخالدي",
+      "أسماء الحازمي",
+      "ريم الصبحي",
+      "صفية الحساني",
+      "علياء الحربي",
+      "فاطمة الشهري",
+      "فايزه",
+      "مسعودة",
+      "منيره",
+      "نجوى الشهراني",
+      "ريم الشنبري"
+    ],
+    "enrichment": [
+      "نوف",
+      "ابتسام المجنوني",
+      "أسماء الحازمي",
+      "أسماء البارقي",
+      "كريمة عامر الصيعري",
+      "فايزة سعيد الصيعري",
+      "العنود آل فهاد",
+      "ريم الصبحي",
+      "ريم الشنبري",
+      "علياء الحربي",
+      "فاطمة الشهري",
+      "فاطمة عسيري",
+      "مسعودة المنتشري",
+      "نجوى الشهراني",
+      "نوير الحربي",
+      "Rawan Al-Juaid",
+      "ماجدة"
+    ]
   }
- ],
- "teachers": {
-  "analysis": [
-   "شفياء القحطاني",
-   "Rawan Al-juaid",
-   "أ. سحر رميدان",
-   "أ. نوير",
-   "ابتسام الخالدي",
-   "ابتسام المجنوني",
-   "أسماء البارقي",
-   "أسماء الحازمي — رياضيات",
-   "جواهر الصيعري",
-   "ريم الشنبري",
-   "ريم الصبحي",
-   "عزة الخثعمي",
-   "علياء الحربي",
-   "فاطمة عسيري",
-   "فاطمة الشهري — رياضيات رابع",
-   "ماجدة",
-   "نجوى الشهراني",
-   "نجوى العنزي",
-   "نوف",
-   "مسعودة المنتشري"
-  ],
-  "strategies": [
-   "نوف",
-   "ابتسام المجنوني",
-   "أسماء البارقي",
-   "أ. سحـر الصيعري",
-   "نوير الحربي",
-   "ابتسام الخالدي",
-   "أسماء الحازمي",
-   "ريم الصبحي",
-   "صفية الحساني",
-   "علياء الحربي",
-   "فاطمة الشهري",
-   "فايزه",
-   "مسعودة",
-   "منيره",
-   "نجوى الشهراني",
-   "ريم الشنبري"
-  ],
-  "enrichment": [
-   "نوف",
-   "ابتسام المجنوني",
-   "أسماء الحازمي",
-   "أسماء البارقي",
-   "كريمة عامر الصيعري",
-   "فايزة سعيد الصيعري",
-   "العنود آل فهاد",
-   "ريم الصبحي",
-   "ريم الشنبري",
-   "علياء الحربي",
-   "فاطمة الشهري",
-   "فاطمة عسيري",
-   "مسعودة المنتشري",
-   "نجوى الشهراني",
-   "نوير الحربي",
-   "Rawan Al-Juaid",
-   "ماجدة"
-  ]
- }
 }
