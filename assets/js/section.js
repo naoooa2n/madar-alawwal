@@ -177,9 +177,9 @@
   const INDEX_CFG = {
     strategies: {
       src: "data/strategies-index.json",
-      title: "مجلدات المعلمات",
-      hint: "اختاري المعلمة لعرض استراتيجياتها وصورها ومقاطعها.",
-      heading: (name) => `استراتيجيات التدريس — ${name}`,
+      title: "مجلدات المعلمات والأنشطة الرقمية",
+      hint: "اختاري المعلمة أو النشاط الرقمي لعرض الاستراتيجيات والصور والمقاطع.",
+      heading: (name, item) => item?.pageTitle || `استراتيجيات التدريس — ${name}`,
       meta: (t) => {
         const n = t.photos + t.videos;
         return n
@@ -274,7 +274,7 @@
       }
       body.dataset.teacher = t.name;
       const h1 = document.querySelector(".page-head h1");
-      if (h1) h1.textContent = cfg.heading(t.name);
+      if (h1) h1.textContent = cfg.heading(t.name, t);
       /* معلمة مجلدها في Drive يحتوي ملفًا منشورًا في قسم آخر (غير مكرر) */
       if (t.note) {
         $("#section-content").innerHTML = `<div class="notice">${esc(t.note)}${t.link ? ` <a href="${esc(t.link)}">${esc(t.linkLabel || "عرض")}</a>` : ""}</div>`;

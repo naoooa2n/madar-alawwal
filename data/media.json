@@ -3246,5 +3246,49 @@
   "w": 853,
   "h": 1280,
   "size": 154624
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "مهرجان الرياضيات المرح — الصف الخامس",
+  "title": "نشاط رقمي تفاعلي — شاشة الترحيب",
+  "full": "assets/media/strategies/digital-apps/image-12.jpg",
+  "sm": "assets/media/strategies/digital-apps/image-12.jpg",
+  "w": 752,
+  "h": 634,
+  "size": 53325
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "مهرجان الرياضيات المرح — الصف الخامس",
+  "title": "نشاط رقمي تفاعلي — قائمة ألعاب الرياضيات",
+  "full": "assets/media/strategies/digital-apps/image-13.jpg",
+  "sm": "assets/media/strategies/digital-apps/image-13.jpg",
+  "w": 604,
+  "h": 638,
+  "size": 75145
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أبطال الأرقام — علياء الحربي",
+  "title": "أبطال الأرقام — شاشة البداية (تنفيذ المعلمة علياء الحربي)",
+  "full": "assets/media/strategies/digital-apps/image-14.jpg",
+  "sm": "assets/media/strategies/digital-apps/image-14.jpg",
+  "w": 610,
+  "h": 610,
+  "size": 43268
+ },
+ {
+  "type": "photo",
+  "section": "strategies",
+  "teacher": "أبطال الأرقام — علياء الحربي",
+  "title": "أبطال الأرقام — اختيار كوكب لبدء التحدي",
+  "full": "assets/media/strategies/digital-apps/image-15.jpg",
+  "sm": "assets/media/strategies/digital-apps/image-15.jpg",
+  "w": 488,
+  "h": 642,
+  "size": 67326
  }
 ]
