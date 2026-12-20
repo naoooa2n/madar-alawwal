@@ -111,6 +111,22 @@
    "photos": 8,
    "videos": 0,
    "cover": "https://drive.google.com/thumbnail?id=1LxL2i_6JYA7aMwuz1RqF977TyrsDyHr6&sz=w640"
+  },
+  {
+   "name": "مهرجان الرياضيات المرح — الصف الخامس",
+   "slug": "math-fun-festival",
+   "photos": 2,
+   "videos": 0,
+   "cover": "assets/media/strategies/digital-apps/image-12.jpg",
+   "pageTitle": "نشاط رقمي تفاعلي — مهرجان الرياضيات المرح"
+  },
+  {
+   "name": "أبطال الأرقام — علياء الحربي",
+   "slug": "number-heroes",
+   "photos": 2,
+   "videos": 0,
+   "cover": "assets/media/strategies/digital-apps/image-14.jpg",
+   "pageTitle": "نشاط رقمي تفاعلي — أبطال الأرقام"
   }
  ]
 }
