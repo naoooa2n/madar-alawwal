@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@200;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/main.css?v=20261215n">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261222a">
 </head>
 <body>
   <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
@@ -20,7 +20,7 @@
         <img src="assets/img/moe-logo-light.png" alt="شعار وزارة التعليم" width="480" height="257">
         <span class="brand-text"><span class="brand-name">مَدار الأول</span><span class="brand-sub">المدرسة الأولى الابتدائية والروضة التاسعة بشرورة</span></span>
       </a>
-      <nav class="main-nav" aria-label="الأقسام"><ul><li><a href="" aria-current="page">الرئيسية</a></li><li><a href="plc/">المجتمعات المهنية</a></li><li><a href="plans/">الخطط والسجلات</a></li><li><a href="remedial/">الخطط العلاجية</a></li><li><a href="enrichment/">الخطط الإثرائية</a></li><li><a href="evidence/">الشواهد</a></li><li><a href="analysis/">تحليل النتائج</a></li><li><a href="kindergarten/">روضتي تتقدّم</a></li><li><a href="dispatch/">التفويج والانصراف</a></li><li><a href="archive/">أرشيف الملفات</a></li></ul></nav>
+      <nav class="main-nav" aria-label="الأقسام"><ul><li><a href="" aria-current="page">الرئيسية</a></li><li><a href="dashboard/">لوحة المؤشرات</a></li><li><a href="plc/">المجتمعات المهنية</a></li><li><a href="plans/">الخطط والسجلات</a></li><li><a href="remedial/">الخطط العلاجية</a></li><li><a href="enrichment/">الخطط الإثرائية</a></li><li><a href="evidence/">الشواهد</a></li><li><a href="analysis/">تحليل النتائج</a></li><li><a href="kindergarten/">روضتي تتقدّم</a></li><li><a href="dispatch/">التفويج والانصراف</a></li><li><a href="archive/">أرشيف الملفات</a></li></ul></nav>
     </div>
   </header>
 
@@ -33,7 +33,8 @@
           <h1 id="hero-title">مَدار <span class="accent">الأول</span></h1>
           <p class="lead">تعليم متجدد، وطموح لا يتوقف.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#indicators">عرض المؤشرات</a>
+            <a class="btn btn-primary" href="dashboard/">لوحة المؤشرات</a>
+            <a class="btn btn-ghost" href="#indicators">مؤشرات مدرستي</a>
             <a class="btn btn-ghost" href="#sections">أقسام المنصة</a>
           </div>
         </div>
@@ -52,7 +53,7 @@
         <div class="stats">
           <div class="stat"><b data-count="78.8" data-suffix="%">0%</b><span>الأداء العام</span></div>
           <div class="stat"><b data-count="10">0</b><span>مؤشرات</span></div>
-          <div class="stat"><b data-count="100">0</b><span>ملف</span></div>
+          <div class="stat"><b data-count="106">0</b><span>ملف</span></div>
           <div class="stat"><b data-count="317">0</b><span>صورة</span></div>
           <div class="stat"><b data-count="74">0</b><span>مقطعًا</span></div>
           <div class="stat"><b data-count="5">0</b><span>معايير</span></div>
@@ -133,6 +134,10 @@
       <div class="wrap">
         <div class="section-head"><h2 id="sections-title">أقسام المنصة</h2></div>
         <div class="sections-grid">
+          <a class="card sec-card" href="dashboard/">
+            <span class="ico" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"/></svg></span>
+            <span class="sec-txt"><h3>لوحة المؤشرات الشاملة</h3><span class="chip soon">كل المؤشرات والنتائج</span></span>
+          </a>
           <a class="card sec-card" href="plc/">
             <span class="ico" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg></span>
             <span class="sec-txt"><h3>المجتمعات المهنية</h3><span class="chip soon">5 ملفات</span></span>
@@ -153,6 +158,10 @@
             <span class="ico" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V5M16 20v-7M22 20H2"/></svg></span>
             <span class="sec-txt"><h3>تحليل نتائج اختبارات الفترة الأولى ١٤٤٨هـ</h3><span class="chip soon">34 ملفًا · 9 صور</span></span>
           </a>
+          <a class="card sec-card" href="analysis/period-2/">
+            <span class="ico" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V5M16 20v-7M22 20H2"/></svg></span>
+            <span class="sec-txt"><h3>تحليل نتائج اختبارات الفترة الثانية 1448هـ</h3><span class="chip soon">6 ملفات</span></span>
+          </a>
           <a class="card sec-card" href="kindergarten/">
             <span class="ico" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 20V11l7-5 7 5v9"/><path d="M10 20v-4h4v4"/></svg></span>
             <span class="sec-txt"><h3>روضتي تتقدّم</h3><span class="chip soon">3 تقارير</span></span>
@@ -163,7 +172,7 @@
           </a>
           <a class="card sec-card" href="archive/">
             <span class="ico" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3zM3 7l2-3h14l2 3M10 12h4"/></svg></span>
-            <span class="sec-txt"><h3>أرشيف الملفات</h3><span class="chip soon">100 ملف</span></span>
+            <span class="sec-txt"><h3>أرشيف الملفات</h3><span class="chip soon">106 ملفات</span></span>
           </a>
         </div>
       </div>
@@ -177,7 +186,7 @@
           <span><b>مَدار الأول</b>المدرسة الأولى الابتدائية والروضة التاسعة بشرورة · <bdi>94058</bdi></span></div>
         <p style="margin:0">الإدارة العامة للتعليم بمنطقة نجران<br>مديرة المدرسة: لطيفة الصيعري · وكيلة الشؤون التعليمية: طفلة الكربي</p>
       </div>
-      <div><h2>الأقسام</h2><ul><li><a href="">الرئيسية</a></li><li><a href="plc/">المجتمعات المهنية</a></li><li><a href="plans/">الخطط والسجلات</a></li><li><a href="remedial/">الخطط العلاجية</a></li><li><a href="enrichment/">الخطط الإثرائية</a></li><li><a href="evidence/">الشواهد</a></li><li><a href="analysis/">تحليل النتائج</a></li><li><a href="kindergarten/">روضتي تتقدّم</a></li><li><a href="dispatch/">التفويج والانصراف</a></li><li><a href="archive/">أرشيف الملفات</a></li></ul></div>
+      <div><h2>الأقسام</h2><ul><li><a href="">الرئيسية</a></li><li><a href="dashboard/">لوحة المؤشرات</a></li><li><a href="plc/">المجتمعات المهنية</a></li><li><a href="plans/">الخطط والسجلات</a></li><li><a href="remedial/">الخطط العلاجية</a></li><li><a href="enrichment/">الخطط الإثرائية</a></li><li><a href="evidence/">الشواهد</a></li><li><a href="analysis/">تحليل النتائج</a></li><li><a href="kindergarten/">روضتي تتقدّم</a></li><li><a href="dispatch/">التفويج والانصراف</a></li><li><a href="archive/">أرشيف الملفات</a></li></ul></div>
       <div><h2>الشواهد</h2><ul><li><a href="evidence/gifted/">الموهوبين</a></li><li><a href="evidence/digital/">المهارات الرقمية</a></li><li><a href="evidence/facilities/">الفصول والمعامل</a></li><li><a href="evidence/strategies/">استراتيجيات التدريس</a></li><li><a href="evidence/equity/">تكافؤ فرص التعلم</a></li></ul></div>
       <div class="f-bottom"><span>© 1448هـ مَدار الأول<span class="f-dots" aria-hidden="true"><i></i><i></i><i></i></span></span><span class="credit" dir="ltr" lang="en">DESIGNED BY HUNNYBUNNY</span></div>
     </div>
@@ -220,10 +229,10 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/particles.js?v=20261215n" defer></script>
-  <script src="assets/js/indicators.js?v=20261215n" defer></script>
-  <script src="assets/js/app.js?v=20261215n" defer></script>
-  <script src="assets/js/pdf-viewer.js?v=20261215n" defer></script>
-  <script src="assets/js/motion.js?v=20261215n" defer></script>
+  <script src="assets/js/particles.js?v=20261222a" defer></script>
+  <script src="assets/js/indicators.js?v=20261222a" defer></script>
+  <script src="assets/js/app.js?v=20261222a" defer></script>
+  <script src="assets/js/pdf-viewer.js?v=20261222a" defer></script>
+  <script src="assets/js/motion.js?v=20261222a" defer></script>
 </body>
 </html>

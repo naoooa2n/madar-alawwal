@@ -12,6 +12,7 @@
     "equity": "تكافؤ فرص التعلم",
     "remedial": "الخطط العلاجية للفترة الأولى 1448هـ",
     "analysis": "تحليل نتائج اختبارات الفترة الأولى ١٤٤٨هـ",
+    "analysis2": "تحليل نتائج اختبارات الفترة الثانية 1448هـ",
     "enrichment": "الخطط الإثرائية 1448هـ"
   },
   "files": [
@@ -785,6 +786,54 @@
       "pages": 3,
       "size": 2157051,
       "teacher": "نوير الحربي"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار لغتي — الصف الثاني (2)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-lughati-grade2-2-reem.pdf",
+      "pages": 2,
+      "size": 167471,
+      "teacher": "ريم الشنبري"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار لغتي — الصف الثالث (بنات 1)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-lughati-grade3-girls-nouf.pdf",
+      "pages": 1,
+      "size": 652315,
+      "teacher": "نوف"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار العلوم — الصف الثالث (بنات 1)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-science-grade3-girls-nouf.pdf",
+      "pages": 1,
+      "size": 641854,
+      "teacher": "نوف"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار الدراسات الإسلامية — الصف الثالث (بنات 1)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-islamic-grade3-girls-nouf.pdf",
+      "pages": 1,
+      "size": 649573,
+      "teacher": "نوف"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار لغتي — الصف الخامس (2)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-lughati-grade5-2.pdf",
+      "pages": 1,
+      "size": 464226,
+      "teacher": "ابتسام المجنوني"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار لغتي — الصف السادس (1 و2)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-lughati-grade6.pdf",
+      "pages": 1,
+      "size": 463234,
+      "teacher": "ابتسام المجنوني"
     }
   ],
   "teachers": {
