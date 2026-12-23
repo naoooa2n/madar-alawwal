@@ -47,7 +47,7 @@
     const before = mean(pairs.flatMap((x) => x.prev.map((id) => byId[id]))), after = mean(pairs);
     const tile = (href, label, v, suffix, foot) => `<a class="db-kpi card" href="${href}"><span>${label}</span><b data-count="${r1(v)}" data-suffix="${suffix}">0</b><small>${foot}</small></a>`;
     $("#db-kpis").innerHTML = [
-      tile("../#indicators", "الأداء العام في مدرستي", ind.overall.value, "%", chip(ind.overall.delta, " نقطة")),
+      tile("#indicators", "الأداء العام في مدرستي", ind.overall.value, "%", chip(ind.overall.delta, " نقطة")),
       tile("../kindergarten/", "الأداء العام في روضتي", kg.overall.value, "%", chip(kg.overall.delta, " نقطة")),
       tile("#results", "متوسط التحصيل، الفترة الثانية", mean(p2), "%", chip(r1(after) - r1(before), " عن الأولى")),
       tile("#results", "نسبة النجاح، الفترة الثانية", pass(p2), "%", `<bdi>${need(p2)}</bdi> من <bdi>${count(p2)}</bdi> تحتاج تحسين`),
@@ -58,7 +58,7 @@
   /* ---------- الأولويات ---------- */
   function priorities(ind, kg) {
     const rows = [
-      ...ind.items.filter((i) => i.value < 71).map((i) => ({ src: "مدرستي", name: i.name, v: i.value, d: i.delta, href: "../#indicators" })),
+      ...ind.items.filter((i) => i.value < 71).map((i) => ({ src: "مدرستي", name: i.name, v: i.value, d: i.delta, href: "#indicators" })),
       ...kg.weak.filter((i) => i.value < 71).map((i) => ({ src: "روضتي", name: i.name, v: i.value, href: "../kindergarten/" })),
       ...R.filter((x) => x.period === 2 && x.prev?.length).map((x) => ({ src: "الفترة الثانية", name: name(x), v: avg([x]), d: avg([x]) - mean(x.prev.map((id) => byId[id])), href: "../analysis/period-2/" }))
         .filter((x) => x.d <= -3),
@@ -124,20 +124,19 @@
     rendered(host);
   }
 
-  /* ---------- مدرستي وروضتي ---------- */
-  function platforms(ind, kg) {
-    $("#db-madrasti").innerHTML = [...ind.items].sort((a, b) => b.value - a.value).map((i) => bar(esc(i.name), i.value, chip(i.delta))).join("");
+  /* ---------- روضتي ---------- */
+  function kindergarten(kg) {
     const t = kg.trend, X = (i) => 460 - (i * 420) / (t.length - 1), Y = (v) => 150 - ((v - 80) * 120) / 15;
     $("#db-kg").innerHTML = `<svg class="db-trend" viewBox="0 0 500 190" role="img" aria-label="الأداء العام للروضة من ${t[0][1]}% إلى ${t[t.length - 1][1]}%">
         <line x1="20" x2="480" y1="150" y2="150" class="kg-grid"/>
         <polyline points="${t.map((p, i) => `${X(i)},${Y(p[1])}`).join(" ")}"/>
         ${t.map((p, i) => `<circle cx="${X(i)}" cy="${Y(p[1])}" r="5"/><text x="${X(i)}" y="${Y(p[1]) - 13}" class="v">${p[1]}%</text><text x="${X(i)}" y="174">${p[0]}</text>`).join("")}</svg>
-      ${kg.items.map((i) => bar(esc(i.name), i.value, chip(i.delta))).join("")}`;
+      <div>${kg.items.map((i) => bar(esc(i.name), i.value, chip(i.delta))).join("")}</div>`;
   }
 
   /* ---------- محتوى الأقسام ---------- */
   function content(files, media, sections) {
-    const HREF = { indicators: "#madrasti", attendance: "archive/", kindergarten: "kindergarten/", plc: "plc/", plans: "plans/", dispatch: "dispatch/", remedial: "remedial/", enrichment: "enrichment/", analysis: "analysis/", analysis2: "analysis/period-2/" };
+    const HREF = { indicators: "#indicators", attendance: "archive/", kindergarten: "kindergarten/", plc: "plc/", plans: "plans/", dispatch: "dispatch/", remedial: "remedial/", enrichment: "enrichment/", analysis: "analysis/", analysis2: "analysis/period-2/" };
     $("#db-content").innerHTML = Object.entries(sections).map(([k, label]) => {
       const f = files.filter((x) => x.section === k).length;
       const m = (t) => media.filter((x) => x.section === k && x.type === t).length;
@@ -167,15 +166,19 @@
   }
 
   document.addEventListener("DOMContentLoaded", async () => {
-    let ind, kg, res, fl, media;
+    let kg, res, fl, media;
     try {
-      [ind, kg, res, fl, media] = await Promise.all(["indicators.json", "kindergarten.json", "results.json", "files.json", "media.json"].map(getJSON));
+      [kg, res, fl, media] = await Promise.all(["kindergarten.json", "results.json", "files.json", "media.json"].map(getJSON));
     } catch (_) {
       $("#db-kpis").innerHTML = `<div class="notice">تعذّر تحميل بيانات اللوحة.</div>`;
       return;
     }
     R = res.results; byId = Object.fromEntries(R.map((x) => [x.id, x]));
-    kpis(ind, kg, fl.files, media); priorities(ind, kg); compare(); platforms(ind, kg); content(fl.files, media, fl.sections);
+    /* مؤشرات مدرستي من indicators.js، ويُعاد الحساب عند تعديلها */
+    const live = () => { const ind = window.MadarIndicators.get(); kpis(ind, kg, fl.files, media); priorities(ind, kg); };
+    await window.MadarIndicators.init(); live();
+    document.addEventListener("madar:indicators", () => { live(); rendered($("#db-kpis")); rendered($("#db-prio")); });
+    compare(); kindergarten(kg); content(fl.files, media, fl.sections);
     const draw = () => { filters(); results(res.levels); };
     draw(); tooltips(); rendered($("#main"));
     $("#db-filters").addEventListener("click", (e) => { const b = e.target.closest("[data-period]"); if (b) { state.period = +b.dataset.period; draw(); } });

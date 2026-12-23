@@ -8,11 +8,12 @@
 (function () {
   "use strict";
 
+  const ROOT = document.body.dataset.root || "";
   const STORE_KEY = "madar.indicators.94058";
 
   // نسخة احتياطية مدمجة (تُستخدم عند فتح الصفحة من الجهاز مباشرة file://)
   const FALLBACK = {
-    version: 4,
+    version: 6,
     school: { id: "94058", name: "المدرسة الأولى الابتدائية والروضة التاسعة بشرورة", office: "تعليم نجران" },
     overall: {
       label: "الأداء العام", value: 78.7, before: 78.1, delta: 0.6, updated: "2026-10-13",
@@ -32,7 +33,7 @@
 
   async function loadPublished() {
     try {
-      const res = await fetch("data/indicators.json", { cache: "no-cache" });
+      const res = await fetch(ROOT + "data/indicators.json", { cache: "no-cache" });
       if (res.ok) published = await res.json();
     } catch (_) { /* file:// أو بلا اتصال: نستخدم النسخة المدمجة */ }
   }
@@ -63,7 +64,6 @@
     $("#ic-school-name").textContent = s.name;
     $("#ic-school-id").textContent = s.id;
     $("#ic-label").innerHTML = esc(o.label || "المؤشر العام") + (o.before !== undefined && o.before !== "" && Number.isFinite(+o.before) ? ` · قبل: <bdi>${fmt(o.before)}%</bdi>` : "");
-    const sr = $("#badge-sr"); if (sr) sr.textContent = `${o.label || "المؤشر العام"} للمدرسة ${fmt(o.value)} بالمئة.`;
     const num = $("#ic-number");
     num.dataset.count = fmt(o.value); num.dataset.suffix = "%"; delete num.dataset.counted;
     if (!num.dataset.rvdone) { num.textContent = "0%"; } else { num.textContent = fmt(o.value) + "%"; }
@@ -124,7 +124,23 @@
     }).join("");
   }
 
-  function render() { renderOverall(); renderItems(); document.getElementById("indicators")?.dispatchEvent(new CustomEvent("madar:rendered", { bubbles: true })); $("#indicators-grid").dispatchEvent(new CustomEvent("madar:rendered", { bubbles: true })); }
+  /* الرئيسية: النسبة العامة فقط */
+  function renderHome() {
+    const o = state.overall, sr = $("#badge-sr"), n = $("[data-overall]");
+    if (sr) sr.textContent = `${o.label || "المؤشر العام"} للمدرسة ${fmt(o.value)} بالمئة.`;
+    if (n && n.dataset.count !== fmt(o.value)) {
+      const m = n.cloneNode(); // عنصر جديد حتى لا يكمل العدّاد القديم إلى القيمة السابقة
+      m.dataset.count = fmt(o.value); delete m.dataset.counted; m.textContent = "0%";
+      n.replaceWith(m); m.parentElement.dispatchEvent(new CustomEvent("madar:rendered", { bubbles: true }));
+    }
+  }
+
+  function render() {
+    if (!$("#indicators")) { renderHome(); return; }
+    renderOverall(); renderItems();
+    ["#indicators", "#indicators-grid"].forEach((s) => $(s).dispatchEvent(new CustomEvent("madar:rendered", { bubbles: true })));
+    document.dispatchEvent(new CustomEvent("madar:indicators"));
+  }
 
   /* ---------- نافذة التعديل ---------- */
   function rowTemplate(it) {
@@ -137,22 +153,21 @@
     </div>`;
   }
 
+  /* الحقول بالمعرّف: أسماء حقول الصفوف (value, delta) تتكرر داخل النموذج */
   function openEditor() {
     const dlg = $("#editor");
-    const f = $("#editor-form");
     const o = state.overall;
-    f.value.value = o.value;
-    f.delta.value = o.delta;
-    f.updated.value = o.updated;
-    f.bandLabel.value = o.band.label;
-    f.bandMin.value = o.band.min;
-    f.bandMax.value = o.band.max;
+    $("#f-value").value = o.value;
+    $("#f-delta").value = o.delta;
+    $("#f-updated").value = o.updated;
+    $("#f-bandLabel").value = o.band.label;
+    $("#f-bandMin").value = o.band.min;
+    $("#f-bandMax").value = o.band.max;
     $("#item-rows").innerHTML = (state.items || []).map(rowTemplate).join("");
     dlg.showModal();
   }
 
   function readEditor() {
-    const f = $("#editor-form");
     const num = (x) => (x === "" ? "" : +x);
     const prev = Object.fromEntries((state.items || []).map((it) => [it.id, it]));
     const items = [...$("#item-rows").querySelectorAll(".item-row")].map((row) => ({
@@ -167,10 +182,10 @@
       ...state,
       overall: {
         ...state.overall,
-        value: +f.value.value,
-        delta: +f.delta.value,
-        updated: f.updated.value,
-        band: { label: f.bandLabel.value.trim(), min: +f.bandMin.value, max: +f.bandMax.value },
+        value: +$("#f-value").value,
+        delta: +$("#f-delta").value,
+        updated: $("#f-updated").value,
+        band: { label: $("#f-bandLabel").value.trim(), min: +$("#f-bandMin").value, max: +$("#f-bandMax").value },
       },
       items,
     };
@@ -219,8 +234,7 @@
     $("#editor-close").addEventListener("click", () => $("#editor").close());
     $("#editor-form").addEventListener("submit", (e) => {
       e.preventDefault();
-      const f = e.target;
-      if (+f.bandMin.value > +f.bandMax.value) { toast("الحد الأدنى للنطاق أكبر من الأعلى"); return; }
+      if (+$("#f-bandMin").value > +$("#f-bandMax").value) { toast("الحد الأدنى للنطاق أكبر من الأعلى"); return; }
       state = readEditor(); saveLocal(state); render(); $("#editor").close(); toast("تم الحفظ في هذا المتصفح");
     });
     $("#export-json").addEventListener("click", () => { state = readEditor(); exportJSON(); });
@@ -237,7 +251,7 @@
     if (local && state !== local) localStorage.removeItem(STORE_KEY);
     state.items = (state.items || []).map((it) => ({ id: it.id || uid(), ...it }));
     render();
-    bind();
+    if ($("#editor")) bind();
   }
 
   window.MadarIndicators = { init, get: () => state };

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@200;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/main.css?v=20261223a">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261223b">
 </head>
 <body>
   <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
@@ -34,7 +34,6 @@
           <p class="lead">تعليم متجدد، وطموح لا يتوقف.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="dashboard/">لوحة المؤشرات</a>
-            <a class="btn btn-ghost" href="#indicators">مؤشرات مدرستي</a>
             <a class="btn btn-ghost" href="#sections">أقسام المنصة</a>
           </div>
         </div>
@@ -42,7 +41,7 @@
         <div class="badge-stage">
           <canvas id="badge" aria-hidden="true"></canvas>
           <p class="badge-caption" id="badge-caption" aria-hidden="true"></p>
-          <p class="sr-only" id="badge-sr">الأداء العام للمدرسة 78.7 بالمئة.</p>
+          <p class="sr-only" id="badge-sr">الأداء العام للمدرسة 78.8 بالمئة.</p>
         </div>
       </div>
     </section>
@@ -51,84 +50,13 @@
     <section aria-label="أرقام المدرسة" style="padding-block:0 2.5rem">
       <div class="wrap">
         <div class="stats">
-          <div class="stat"><b data-count="78.8" data-suffix="%">0%</b><span>الأداء العام</span></div>
+          <div class="stat"><b data-overall data-count="78.8" data-suffix="%">0%</b><span>الأداء العام</span></div>
           <div class="stat"><b data-count="10">0</b><span>مؤشرات</span></div>
           <div class="stat"><b data-count="113">0</b><span>ملف</span></div>
           <div class="stat"><b data-count="317">0</b><span>صورة</span></div>
           <div class="stat"><b data-count="74">0</b><span>مقطعًا</span></div>
           <div class="stat"><b data-count="5">0</b><span>معايير</span></div>
         </div>
-      </div>
-    </section>
-
-    <!-- بطاقة المؤشر العام -->
-    <section id="indicators" aria-labelledby="ic-school-name">
-      <div class="wrap">
-        <article class="card indicator-card">
-          <div>
-            <div class="ic-school">
-              <h2 id="ic-school-name">المدرسة الأولى الابتدائية والروضة التاسعة بشرورة</h2>
-              <span class="chip chip-id" title="الرقم الوزاري" id="ic-school-id">94058</span>
-            </div>
-            <p class="ic-label" id="ic-label">الأداء العام</p>
-            <div class="ic-value">
-              <span class="ic-number" id="ic-number" data-count="78.8" data-suffix="%">0%</span>
-              <span class="chip chip-up" id="ic-delta">▲ <bdi>+0.6</bdi> نقطة</span>
-              <span class="chip chip-band" id="ic-band">المتوسط <bdi>(71–89.9%)</bdi></span>
-            </div>
-            <p class="ic-meta">آخر تحديث: <time id="ic-updated" datetime="2026-10-13">2026-10-13</time> <span id="ic-updated-hijri"></span></p>
-          </div>
-
-          <div class="band">
-            <div class="band-title"><span></span><span id="band-band-label">نطاق «المتوسط»</span></div>
-            <div class="band-track" id="band-track" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78.1" aria-label="المؤشر العام">
-              <div class="band-range" id="band-range"></div>
-              <div class="band-fill" id="band-fill" style="width:0"></div>
-              <div class="band-marker" id="band-marker"></div>
-            </div>
-            <div class="band-scale"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
-            <div class="band-legend"><span class="lg-you">موقع المدرسة</span><span class="lg-band">حدود النطاق الحالي</span></div>
-          </div>
-
-          <div class="ic-actions">
-            <button class="btn btn-soft btn-sm" type="button" data-open-editor>تحديث المؤشرات</button>
-            <button class="btn btn-soft btn-sm" type="button" onclick="window.print()">طباعة</button>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- مؤشرات مدرستي الأخرى -->
-    <section aria-labelledby="other-title">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 id="other-title">مؤشرات منصة مدرستي</h2>
-          <div class="hero-actions"><button class="btn btn-soft btn-sm" type="button" data-pdf="files/indicators/madrasti-indicators-2026-10-13.pdf" data-title="تقرير مؤشرات منصة مدرستي">التقرير</button><button class="btn btn-soft btn-sm" type="button" data-open-editor>تعديل</button></div>
-        </div>
-        <div class="band-key" aria-label="ألوان النطاقات"><span class="k-g"><bdi>90–100%</bdi></span><span class="k-o"><bdi>71–89.9%</bdi></span><span class="k-r"><bdi>0–70%</bdi></span></div>
-        <div class="indicators-grid" id="indicators-grid"></div>
-      </div>
-    </section>
-
-    <!-- رصد الحضور -->
-    <section aria-label="رصد الحضور" style="padding-top:0">
-      <div class="wrap">
-        <a class="card kg-promo" href="dashboard/#achievements">
-          <span class="kg-p-num" data-count="100" data-suffix="%">0%</span>
-          <span><h3>رصد الحضور</h3><span class="chips"><span class="chip chip-up">✓ ضمن المدارس الملتزمة</span><span class="chip">الثلاثاء <bdi>22</bdi> ديسمبر 2026</span></span></span>
-          <span class="go" aria-hidden="true">←</span>
-        </a>
-      </div>
-    </section>
-
-    <!-- روضتي تتقدّم -->
-    <section aria-labelledby="kg-home-t" style="padding-top:0">
-      <div class="wrap">
-        <a class="card kg-promo" href="kindergarten/">
-          <span class="kg-p-num" data-count="90.8" data-suffix="%">0%</span>
-          <span><h3 id="kg-home-t">روضتي تتقدّم</h3><span class="chips"><span class="chip">الروضة التاسعة بشرورة</span><span class="chip chip-up">▲ <bdi>+2.1</bdi> نقطة</span><span class="chip">الترتيب <bdi>8</bdi> من <bdi>121</bdi></span></span></span>
-          <span class="go" aria-hidden="true">←</span>
-        </a>
       </div>
     </section>
 
@@ -203,47 +131,9 @@
     </div>
   </footer>
 
-  <!-- نافذة تحديث المؤشرات -->
-  <dialog id="editor" aria-labelledby="editor-title">
-    <form id="editor-form" method="dialog" novalidate>
-      <div class="dlg-head">
-        <h2 id="editor-title">تحديث المؤشرات</h2>
-        <button type="button" class="btn btn-soft btn-icon" id="editor-close" aria-label="إغلاق">✕</button>
-      </div>
-      <div class="dlg-body">
-        <fieldset>
-          <legend>المؤشر العام</legend>
-          <div class="fields">
-            <div class="field"><label for="f-value">النسبة %</label><input id="f-value" name="value" type="number" step="0.1" min="0" max="100" inputmode="decimal" required></div>
-            <div class="field"><label for="f-delta">التغير (نقطة)</label><input id="f-delta" name="delta" type="number" step="0.1" inputmode="decimal"></div>
-            <div class="field"><label for="f-updated">تاريخ التحديث</label><input id="f-updated" name="updated" type="date" required></div>
-            <div class="field"><label for="f-bandLabel">اسم النطاق</label><input id="f-bandLabel" name="bandLabel"></div>
-            <div class="field"><label for="f-bandMin">بداية النطاق %</label><input id="f-bandMin" name="bandMin" type="number" step="0.1" inputmode="decimal"></div>
-            <div class="field"><label for="f-bandMax">نهاية النطاق %</label><input id="f-bandMax" name="bandMax" type="number" step="0.1" inputmode="decimal"></div>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>مؤشرات منصة مدرستي الأخرى</legend>
-          <div class="item-rows" id="item-rows"></div>
-          <p style="margin:.75rem 0 0"><button type="button" class="btn btn-soft btn-sm" id="add-item">＋ إضافة مؤشر</button></p>
-        </fieldset>
-      </div>
-      <div class="dlg-foot">
-        <button type="submit" class="btn btn-primary">حفظ</button>
-        <button type="button" class="btn btn-soft btn-sm" id="export-json" title="ينزّل indicators.json لرفعه في مجلد data بالمستودع">تصدير للنشر</button>
-        <label class="btn btn-soft btn-sm">استيراد<input type="file" id="import-json" accept="application/json,.json" hidden></label>
-        <span class="spacer"></span>
-        <button type="button" class="btn btn-danger btn-sm" id="reset-local">استعادة القيم المنشورة</button>
-      </div>
-    </form>
-  </dialog>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="assets/js/particles.js?v=20261223a" defer></script>
-  <script src="assets/js/indicators.js?v=20261223a" defer></script>
-  <script src="assets/js/app.js?v=20261223a" defer></script>
-  <script src="assets/js/pdf-viewer.js?v=20261223a" defer></script>
-  <script src="assets/js/motion.js?v=20261223a" defer></script>
+  <script src="assets/js/particles.js?v=20261223b" defer></script>
+  <script src="assets/js/indicators.js?v=20261223b" defer></script>
+  <script src="assets/js/app.js?v=20261223b" defer></script>
+  <script src="assets/js/motion.js?v=20261223b" defer></script>
 </body>
 </html>
