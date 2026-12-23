@@ -789,3 +789,5 @@ dialog.pdfv { background: #0B1324; }
 }
 @media (prefers-reduced-motion: reduce) { .db-track i { transition: none; } }
 .db-wins { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1rem; }
+.db-kg { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 1rem 2.5rem; align-items: center; }
+.db-dash .indicator-card { margin-top: 0; }
