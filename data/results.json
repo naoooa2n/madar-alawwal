@@ -1145,6 +1145,99 @@
    "prev": [
     "i3-g1"
    ]
+  },
+  {
+   "id": "l1-2b/2",
+   "period": 2,
+   "subject": "لغتي",
+   "grade": 1,
+   "section": "بنين 2",
+   "students": 28,
+   "max": 60,
+   "total": 1391,
+   "levels": [
+    17,
+    6,
+    2,
+    0,
+    3
+   ],
+   "file": "files/analysis2/analysis2-lughati-grade1-2-banin.pdf",
+   "prev": [
+    "l1-2b"
+   ]
+  },
+  {
+   "id": "m3-girls-1/2",
+   "period": 2,
+   "subject": "الرياضيات",
+   "grade": 3,
+   "section": "بنات 1",
+   "students": 28,
+   "max": 20,
+   "total": 516,
+   "levels": [
+    22,
+    3,
+    2,
+    0,
+    1
+   ],
+   "file": "files/analysis2/analysis2-math-grade3-girls-1.pdf"
+  },
+  {
+   "id": "m3-girls-2/2",
+   "period": 2,
+   "subject": "الرياضيات",
+   "grade": 3,
+   "section": "بنات 2",
+   "students": 27,
+   "max": 20,
+   "total": 462,
+   "levels": [
+    22,
+    0,
+    0,
+    1,
+    4
+   ],
+   "file": "files/analysis2/analysis2-math-grade3-girls-2.pdf"
+  },
+  {
+   "id": "m3-boys-1/2",
+   "period": 2,
+   "subject": "الرياضيات",
+   "grade": 3,
+   "section": "بنين 1",
+   "students": 29,
+   "max": 20,
+   "total": 539,
+   "levels": [
+    23,
+    3,
+    2,
+    0,
+    1
+   ],
+   "file": "files/analysis2/analysis2-math-grade3-boys-1.pdf"
+  },
+  {
+   "id": "m3-boys-2/2",
+   "period": 2,
+   "subject": "الرياضيات",
+   "grade": 3,
+   "section": "بنين 2",
+   "students": 28,
+   "max": 20,
+   "total": 492,
+   "levels": [
+    19,
+    2,
+    1,
+    6,
+    0
+   ],
+   "file": "files/analysis2/analysis2-math-grade3-boys-2.pdf"
   }
  ]
 }
