@@ -427,7 +427,7 @@
       "teacher": "نجوى الشهراني"
     },
     {
-      "title": "تحليل نتائج اختبار لغتي — الصف الثاني (2/1 بنين)",
+      "title": "تحليل نتائج اختبار لغتي — الصف الأول (بنين 2)",
       "path": "files/analysis/analysis-lughati-grade2-1-banin.pdf",
       "section": "analysis",
       "teacher": "ابتسام الخالدي",
@@ -834,6 +834,46 @@
       "pages": 1,
       "size": 463234,
       "teacher": "ابتسام المجنوني"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار لغتي — الصف الأول (بنين 2)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-lughati-grade1-2-banin.pdf",
+      "pages": 1,
+      "size": 697913,
+      "teacher": "ابتسام الخالدي"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار الرياضيات — الصف الثالث (بنات 1)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-math-grade3-girls-1.pdf",
+      "pages": 1,
+      "size": 142332,
+      "teacher": "أسماء البارقي"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار الرياضيات — الصف الثالث (بنات 2)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-math-grade3-girls-2.pdf",
+      "pages": 1,
+      "size": 142258,
+      "teacher": "أسماء البارقي"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار الرياضيات — الصف الثالث (بنين 1)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-math-grade3-boys-1.pdf",
+      "pages": 1,
+      "size": 141718,
+      "teacher": "أسماء البارقي"
+    },
+    {
+      "section": "analysis2",
+      "title": "تحليل نتائج اختبار الرياضيات — الصف الثالث (بنين 2)، الفترة الثانية",
+      "path": "files/analysis2/analysis2-math-grade3-boys-2.pdf",
+      "pages": 1,
+      "size": 138055,
+      "teacher": "أسماء البارقي"
     }
   ],
   "teachers": {
