@@ -788,3 +788,4 @@ dialog.pdfv { background: #0B1324; }
   .db-dumb { grid-template-columns: 1fr auto; } .db-dumb .db-l { grid-column: 1 / -1; } .db-axis .db-l { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .db-track i { transition: none; } }
+.db-wins { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1rem; }

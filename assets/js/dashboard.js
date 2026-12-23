@@ -137,7 +137,7 @@
 
   /* ---------- محتوى الأقسام ---------- */
   function content(files, media, sections) {
-    const HREF = { indicators: "#madrasti", kindergarten: "kindergarten/", plc: "plc/", plans: "plans/", dispatch: "dispatch/", remedial: "remedial/", enrichment: "enrichment/", analysis: "analysis/", analysis2: "analysis/period-2/" };
+    const HREF = { indicators: "#madrasti", attendance: "archive/", kindergarten: "kindergarten/", plc: "plc/", plans: "plans/", dispatch: "dispatch/", remedial: "remedial/", enrichment: "enrichment/", analysis: "analysis/", analysis2: "analysis/period-2/" };
     $("#db-content").innerHTML = Object.entries(sections).map(([k, label]) => {
       const f = files.filter((x) => x.section === k).length;
       const m = (t) => media.filter((x) => x.section === k && x.type === t).length;

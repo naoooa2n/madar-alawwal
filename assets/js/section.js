@@ -25,8 +25,8 @@
 
   function fileItem(f) {
     const href = url(f.path);
-    const isDoc = /\\.(docx?|xlsx?|pptx?)$/i.test(f.path) || f.type === "docx";
-    const label = isDoc ? "DOC" : "PDF";
+    const isDoc = /\.(docx?|xlsx?|pptx?)$/i.test(f.path);
+    const label = /\.xlsx?$/i.test(f.path) ? "XLS" : isDoc ? "DOC" : "PDF";
     const pages = f.pages
       ? `${f.pages} ${f.pages > 10 ? "صفحة" : f.pages > 2 ? "صفحات" : f.pages === 2 ? "صفحتان" : "صفحة"} · `
       : "";

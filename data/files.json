@@ -1,6 +1,7 @@
 {
   "sections": {
     "indicators": "مؤشرات مدرستي",
+    "attendance": "رصد الحضور",
     "kindergarten": "روضتي تتقدّم",
     "plc": "المجتمعات المهنية",
     "plans": "الخطط والسجلات",
@@ -22,6 +23,20 @@
       "path": "files/indicators/madrasti-indicators-2026-10-13.pdf",
       "pages": 1,
       "size": 175867
+    },
+    {
+      "section": "attendance",
+      "title": "المدارس الملتزمة برصد الحضور 100% — الثلاثاء 22 ديسمبر 2026 (بنات)",
+      "path": "files/attendance/attendance-commitment-2026-12-22.xlsx",
+      "type": "xlsx",
+      "size": 17980
+    },
+    {
+      "section": "kindergarten",
+      "title": "نتائج تفعيل منصة روضتي في رياض الأطفال — تعليم نجران",
+      "path": "files/kindergarten/rawdati-activation-najran.pdf",
+      "pages": 1,
+      "size": 374638
     },
     {
       "section": "kindergarten",
