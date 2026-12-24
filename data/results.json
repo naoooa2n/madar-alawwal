@@ -1238,6 +1238,129 @@
     0
    ],
    "file": "files/analysis2/analysis2-math-grade3-boys-2.pdf"
+  },
+  {
+   "id": "l1-1g/2",
+   "period": 2,
+   "subject": "لغتي",
+   "grade": 1,
+   "section": "بنات 1",
+   "students": 28,
+   "max": 60,
+   "total": 1300,
+   "levels": [
+    8,
+    3,
+    8,
+    8,
+    1
+   ],
+   "file": "files/analysis2/analysis2-lughati-grade1-1-banat.pdf",
+   "prev": [
+    "ar1-1"
+   ]
+  },
+  {
+   "id": "l1-1b/2",
+   "period": 2,
+   "subject": "لغتي",
+   "grade": 1,
+   "section": "بنين 1",
+   "students": 28,
+   "max": 20,
+   "total": 483,
+   "levels": [
+    20,
+    4,
+    1,
+    1,
+    2
+   ],
+   "file": "files/analysis2/analysis2-lughati-grade1-1-banin.pdf",
+   "prev": [
+    "l1-1"
+   ]
+  },
+  {
+   "id": "m2-1/2",
+   "period": 2,
+   "subject": "الرياضيات",
+   "grade": 2,
+   "section": "1",
+   "students": 27,
+   "max": 20,
+   "total": 512,
+   "levels": [
+    25,
+    1,
+    1,
+    0,
+    0
+   ],
+   "file": "files/analysis2/analysis2-math-grade2-1.pdf",
+   "prev": [
+    "m2-1"
+   ]
+  },
+  {
+   "id": "m6/2",
+   "period": 2,
+   "subject": "الرياضيات",
+   "grade": 6,
+   "section": "1 و2",
+   "students": 62,
+   "max": 20,
+   "total": 1142,
+   "levels": [
+    51,
+    4,
+    3,
+    3,
+    1
+   ],
+   "file": "files/analysis2/analysis2-math-grade6.pdf"
+  },
+  {
+   "id": "s4/2",
+   "period": 2,
+   "subject": "العلوم",
+   "grade": 4,
+   "section": "",
+   "students": 57,
+   "max": 20,
+   "total": 1098,
+   "levels": [
+    52,
+    1,
+    2,
+    1,
+    1
+   ],
+   "file": "files/analysis2/analysis2-science-grade4.pdf",
+   "prev": [
+    "s4"
+   ]
+  },
+  {
+   "id": "s5/2",
+   "period": 2,
+   "subject": "العلوم",
+   "grade": 5,
+   "section": "",
+   "students": 73,
+   "max": 20,
+   "total": 1403,
+   "levels": [
+    66,
+    2,
+    2,
+    1,
+    2
+   ],
+   "file": "files/analysis2/analysis2-science-grade5.pdf",
+   "prev": [
+    "s5"
+   ]
   }
  ]
 }
