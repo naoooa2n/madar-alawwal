@@ -791,3 +791,13 @@ dialog.pdfv { background: #0B1324; }
 .db-wins { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1rem; }
 .db-kg { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 1rem 2.5rem; align-items: center; }
 .db-dash .indicator-card { margin-top: 0; }
+.db-qr { display: grid; grid-template-columns: auto 1fr; gap: 1.5rem 2rem; align-items: center; }
+.db-qr .hero-actions { margin-top: 1.25rem; }
+.db-qr-code { display: grid; gap: .6rem; justify-items: center; padding: 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: .85rem; cursor: pointer; }
+.db-qr-code img { border-radius: 14px; background: #fff; transition: transform .25s ease; }
+.db-qr-code:hover img, .db-qr-code:focus-visible img { transform: scale(1.04); }
+@media (max-width: 620px) { .db-qr { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .db-qr-code img { transition: none; } }
+.db-weeks { margin-top: 1.25rem; }
+.db-weeks .db-l small { display: block; color: var(--muted); font-size: .78rem; }
+@media (max-width: 620px) { .db-qr .stats { grid-template-columns: 1fr; } }
