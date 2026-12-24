@@ -1,0 +1,11 @@
+{
+  "source": "التقارير الأسبوعية لمنصة مدرستي، الفصل الأول 1448هـ",
+  "weeks": [
+    {"week": 17, "name": "السابع عشر", "dates": "20 – 24 ديسمبر 2026", "lessons": 546, "prepared": 526, "file": "files/preparation/madrasti-weekly-1448-w17.pdf"},
+    {"week": 10, "name": "العاشر", "dates": "25 – 29 أكتوبر 2026", "lessons": 545, "prepared": 470, "file": "files/preparation/madrasti-weekly-1448-w10.pdf"},
+    {"week": 9, "name": "التاسع", "dates": "18 – 22 أكتوبر 2026", "lessons": 545, "prepared": 521, "file": "files/preparation/madrasti-weekly-1448-w09.pdf"},
+    {"week": 8, "name": "الثامن", "dates": "11 – 15 أكتوبر 2026", "lessons": 611, "prepared": 521, "file": "files/preparation/madrasti-weekly-1448-w08.pdf"},
+    {"week": 7, "name": "السابع", "dates": "4 – 8 أكتوبر 2026", "lessons": 638, "prepared": 150, "file": "files/preparation/madrasti-weekly-1448-w07.pdf"},
+    {"week": 6, "name": "السادس", "dates": "27 سبتمبر – 1 أكتوبر 2026", "lessons": 629, "prepared": 551, "file": "files/preparation/madrasti-weekly-1448-w06.pdf"}
+  ]
+}

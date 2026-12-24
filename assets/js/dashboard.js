@@ -1,7 +1,7 @@
 /* =========================================================
    مَدار الأول — لوحة المؤشرات الشاملة
    تجمع بيانات المنصة كلها من مجلد data:
-   indicators.json · kindergarten.json · results.json · files.json · media.json
+   indicators.json · kindergarten.json · results.json · files.json · media.json · preparation.json
    لإضافة نتيجة فصل: سطر جديد في data/results.json (prev = نتائج الفترة الأولى المقابلة).
    ========================================================= */
 (function () {
@@ -124,6 +124,19 @@
     rendered(host);
   }
 
+  /* ---------- تحضير المعلمات: التقارير الأسبوعية ---------- */
+  function preparation({ weeks }) {
+    const pct = (w) => (100 * w.prepared) / w.lessons, last = weeks[0];
+    $("#db-prep").innerHTML = `
+      <div class="stats db-mini">
+        <div class="stat"><b data-count="${r1(pct(last))}" data-suffix="%">0%</b><span>الدروس المعدة، الأسبوع ${esc(last.name)}</span></div>
+        <div class="stat"><b data-count="${last.prepared}">0</b><span>درس معد من <bdi>${last.lessons}</bdi></span></div>
+      </div>
+      <div class="db-weeks">${weeks.map((w) => bar(`الأسبوع ${esc(w.name)}<small>${esc(w.dates)}</small>`, r1(pct(w)),
+        `<button type="button" class="btn btn-soft btn-sm" data-pdf="${esc(w.file)}" data-title="${esc(`تحضير المعلمات — الأسبوع ${w.name}`)}" aria-label="عرض تقرير الأسبوع ${esc(w.name)}">عرض</button>`,
+        `الأسبوع ${w.name}: ${w.prepared} درسًا معدًا من ${w.lessons}`)).join("")}</div>`;
+  }
+
   /* ---------- روضتي ---------- */
   function kindergarten(kg) {
     const t = kg.trend, X = (i) => 460 - (i * 420) / (t.length - 1), Y = (v) => 150 - ((v - 80) * 120) / 15;
@@ -136,7 +149,7 @@
 
   /* ---------- محتوى الأقسام ---------- */
   function content(files, media, sections) {
-    const HREF = { indicators: "#indicators", attendance: "archive/", kindergarten: "kindergarten/", plc: "plc/", plans: "plans/", dispatch: "dispatch/", remedial: "remedial/", enrichment: "enrichment/", analysis: "analysis/", analysis2: "analysis/period-2/" };
+    const HREF = { indicators: "#indicators", attendance: "archive/", curriculum: "dashboard/#curriculum", preparation: "dashboard/#preparation", kindergarten: "kindergarten/", plc: "plc/", plans: "plans/", dispatch: "dispatch/", remedial: "remedial/", enrichment: "enrichment/", analysis: "analysis/", analysis2: "analysis/period-2/" };
     $("#db-content").innerHTML = Object.entries(sections).map(([k, label]) => {
       const f = files.filter((x) => x.section === k).length;
       const m = (t) => media.filter((x) => x.section === k && x.type === t).length;
@@ -166,9 +179,9 @@
   }
 
   document.addEventListener("DOMContentLoaded", async () => {
-    let kg, res, fl, media;
+    let kg, res, fl, media, prep;
     try {
-      [kg, res, fl, media] = await Promise.all(["kindergarten.json", "results.json", "files.json", "media.json"].map(getJSON));
+      [kg, res, fl, media, prep] = await Promise.all(["kindergarten.json", "results.json", "files.json", "media.json", "preparation.json"].map(getJSON));
     } catch (_) {
       $("#db-kpis").innerHTML = `<div class="notice">تعذّر تحميل بيانات اللوحة.</div>`;
       return;
@@ -178,7 +191,7 @@
     const live = () => { const ind = window.MadarIndicators.get(); kpis(ind, kg, fl.files, media); priorities(ind, kg); };
     await window.MadarIndicators.init(); live();
     document.addEventListener("madar:indicators", () => { live(); rendered($("#db-kpis")); rendered($("#db-prio")); });
-    compare(); kindergarten(kg); content(fl.files, media, fl.sections);
+    compare(); preparation(prep); kindergarten(kg); content(fl.files, media, fl.sections);
     const draw = () => { filters(); results(res.levels); };
     draw(); tooltips(); rendered($("#main"));
     $("#db-filters").addEventListener("click", (e) => { const b = e.target.closest("[data-period]"); if (b) { state.period = +b.dataset.period; draw(); } });

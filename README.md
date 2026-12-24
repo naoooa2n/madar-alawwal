@@ -18,6 +18,7 @@
 ├── data/indicators.json     قيم المؤشرات المنشورة
 ├── data/results.json        نتائج اختبارات الفترتين لكل مادة وصف
 ├── data/kindergarten.json   مؤشرات الروضة في اللوحة
+├── data/preparation.json    نسب تحضير المعلمات الأسبوعية (سطر لكل تقرير، الأحدث أولًا)
 ├── data/files.json          قائمة الملفات (العنوان، القسم، المسار)
 └── data/media.json          قائمة الصور والفيديو
 ```

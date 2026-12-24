@@ -2,6 +2,8 @@
   "sections": {
     "indicators": "مؤشرات مدرستي",
     "attendance": "رصد الحضور",
+    "curriculum": "متابعة تنفيذ المنهج",
+    "preparation": "متابعة تحضير المعلمات في منصة مدرستي",
     "kindergarten": "روضتي تتقدّم",
     "plc": "المجتمعات المهنية",
     "plans": "الخطط والسجلات",
@@ -30,6 +32,55 @@
       "path": "files/attendance/attendance-commitment-2026-12-22.xlsx",
       "type": "xlsx",
       "size": 17980
+    },
+    {
+      "section": "curriculum",
+      "title": "متابعة تنفيذ المنهج — الفصل الأول 1448هـ",
+      "path": "files/curriculum/curriculum-followup-1448-t1.pdf",
+      "pages": 12,
+      "size": 197524
+    },
+    {
+      "section": "preparation",
+      "title": "التقرير الأسبوعي — الأسبوع السابع عشر (20 – 24 ديسمبر 2026)",
+      "path": "files/preparation/madrasti-weekly-1448-w17.pdf",
+      "pages": 3,
+      "size": 378270
+    },
+    {
+      "section": "preparation",
+      "title": "التقرير الأسبوعي — الأسبوع العاشر (25 – 29 أكتوبر 2026)",
+      "path": "files/preparation/madrasti-weekly-1448-w10.pdf",
+      "pages": 3,
+      "size": 374149
+    },
+    {
+      "section": "preparation",
+      "title": "التقرير الأسبوعي — الأسبوع التاسع (18 – 22 أكتوبر 2026)",
+      "path": "files/preparation/madrasti-weekly-1448-w09.pdf",
+      "pages": 3,
+      "size": 372216
+    },
+    {
+      "section": "preparation",
+      "title": "التقرير الأسبوعي — الأسبوع الثامن (11 – 15 أكتوبر 2026)",
+      "path": "files/preparation/madrasti-weekly-1448-w08.pdf",
+      "pages": 3,
+      "size": 370696
+    },
+    {
+      "section": "preparation",
+      "title": "التقرير الأسبوعي — الأسبوع السابع (4 – 8 أكتوبر 2026)",
+      "path": "files/preparation/madrasti-weekly-1448-w07.pdf",
+      "pages": 3,
+      "size": 374768
+    },
+    {
+      "section": "preparation",
+      "title": "التقرير الأسبوعي — الأسبوع السادس (27 سبتمبر – 1 أكتوبر 2026)",
+      "path": "files/preparation/madrasti-weekly-1448-w06.pdf",
+      "pages": 3,
+      "size": 368340
     },
     {
       "section": "kindergarten",
