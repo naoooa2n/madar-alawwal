@@ -755,7 +755,9 @@ dialog.pdfv { background: #0B1324; }
 .db-filters .filters { margin: 0; }
 .db-filters select { width: auto; font: inherit; font-size: .9rem; min-height: 40px; padding: .3rem .8rem; border-radius: 999px; border: 1px solid rgba(148,163,184,.3); }
 .db-filters option { background: var(--surface); color: var(--ink); }
-.db-mini .stat b { background: none; color: #fff; }
+.stats.db-mini .stat b { background: none; color: #fff; }
+.stats.db-mini-flex { display: flex; flex-wrap: wrap; }
+.db-mini-flex .stat { flex: 1 1 150px; align-content: start; }
 .db-stack { display: flex; gap: 2px; height: 24px; }
 .db-stack i { min-width: 4px; } .db-stack i:first-child { border-radius: 0 4px 4px 0; } .db-stack i:last-child { border-radius: 4px 0 0 4px; }
 .lv0 { background: #5EEAD4; } .lv1 { background: #2BB8A3; } .lv2 { background: #178576; } .lv3 { background: #145F57; } .lv4 { background: #EF4444; }

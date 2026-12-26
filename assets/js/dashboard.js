@@ -149,7 +149,7 @@
 
   /* ---------- محتوى الأقسام ---------- */
   function content(files, media, sections) {
-    const HREF = { indicators: "#indicators", attendance: "archive/", curriculum: "dashboard/#curriculum", preparation: "dashboard/#preparation", kindergarten: "kindergarten/", plc: "plc/", plans: "plans/", dispatch: "dispatch/", remedial: "remedial/", enrichment: "enrichment/", analysis: "analysis/", analysis2: "analysis/period-2/" };
+    const HREF = { indicators: "#indicators", attendance: "archive/", curriculum: "dashboard/#curriculum", ejada: "dashboard/#ejada", preparation: "dashboard/#preparation", kindergarten: "kindergarten/", plc: "plc/", plans: "plans/", dispatch: "dispatch/", remedial: "remedial/", enrichment: "enrichment/", analysis: "analysis/", analysis2: "analysis/period-2/" };
     $("#db-content").innerHTML = Object.entries(sections).map(([k, label]) => {
       const f = files.filter((x) => x.section === k).length;
       const m = (t) => media.filter((x) => x.section === k && x.type === t).length;
