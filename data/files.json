@@ -3,6 +3,7 @@
     "indicators": "مؤشرات مدرستي",
     "attendance": "رصد الحضور",
     "curriculum": "متابعة تنفيذ المنهج",
+    "ejada": "متابعة مشروع إجادة",
     "preparation": "متابعة تحضير المعلمات في منصة مدرستي",
     "kindergarten": "روضتي تتقدّم",
     "plc": "المجتمعات المهنية",
@@ -39,6 +40,13 @@
       "path": "files/curriculum/curriculum-followup-1448-t1.pdf",
       "pages": 12,
       "size": 197524
+    },
+    {
+      "section": "ejada",
+      "title": "متابعة مشروع إجادة 1448هـ",
+      "path": "files/ejada/ejada-followup-1448.pdf",
+      "pages": 6,
+      "size": 666849
     },
     {
       "section": "preparation",
