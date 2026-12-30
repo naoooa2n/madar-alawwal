@@ -33,11 +33,15 @@
     /* Word/Excel لا تُعرض داخل الموقع — زر التنزيل وحده */
     const viewBtn = isDoc ? ""
       : `<button type="button" class="btn btn-soft btn-sm" data-pdf="${esc(f.path)}" data-title="${esc(f.title)}">عرض</button>`;
+    /* original: الملف الأصلي كما أُرسل (PowerPoint مثلًا) بجانب نسخة العرض */
+    const origBtn = f.original
+      ? `<a class="btn btn-soft btn-sm" href="${url(f.original)}" download="${esc(f.title)}${f.original.slice(f.original.lastIndexOf("."))}">الملف الأصلي</a>`
+      : "";
     return `<article class="card file">
       <span class="badge" aria-hidden="true">${label}</span>
       <div class="meta"><h3>${esc(f.title)}</h3>
         <small>${pages}${kb(f.size)}</small></div>
-      <div class="acts">${viewBtn}
+      <div class="acts">${viewBtn}${origBtn}
         <a class="btn btn-primary btn-sm" href="${href}" download>تنزيل</a>
       </div></article>`;
   }
